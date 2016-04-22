@@ -2,4 +2,4 @@
 
 [Composition JSON schema description](composition_json)
 
-[Creating a new component in HSLayers NG](creating_component)
+[How to create a new custom component in HSLayers NG](Creating a custom component)
