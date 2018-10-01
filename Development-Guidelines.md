@@ -14,13 +14,21 @@ git checkout -b feature_branch
 ```sh
 git commit -am "Add new supercool feature"
 ```
-3. if other changes happened on `develop` branch meanwhile, you need to rebase:
+3. if other changes happened on `develop` branch meanwhile, you need to **rebase**:
 ```sh
 git fetch -all
 git rebase develop
 ```
-4. in case of any conflicts, resolve them during the rebase and then push the changes:
+**Do not skip the rebase.** It is important to do a rebase first instead of merging to keep the commit history clean.
+
+4. **resolve** any conflicts during the rebase and then push the changes:
 ```sh
 git push -u origin feature_branch
 ```
-5. create a pull request for the `feature_branch` to merge into `develop`
+5. merge `feature_branch` into `develop`
+  * either by directly merging:
+```sh
+git checkout develop
+git merge feature_branch
+```
+  * or by creating a **pull request** for your branch if you want to have your work approved by others
