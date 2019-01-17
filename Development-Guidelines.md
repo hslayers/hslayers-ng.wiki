@@ -17,7 +17,7 @@ git commit -am "Add new supercool feature"
 ```
 4. if other changes happened on `develop` branch meanwhile, you need to **rebase**:
 ```sh
-git fetch -all
+git fetch --all
 git rebase develop
 ```
 **Do not skip the rebase.** It is important to do a rebase first instead of merging to keep the commit history clean.
