@@ -8,7 +8,7 @@ Compile uwsg with cgi support as described here https://uwsgi-docs.readthedocs.i
 
 (Doesn't have to be /tmp, but absolute path is necessary)
 
-Create a cgi.ini file for uwsgi configuration with contents:
+Create a cgi.ini file for uwsgi configuration with content:
 
 ```[uwsgi]
 #plugins = cgi
