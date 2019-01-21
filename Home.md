@@ -5,3 +5,5 @@
 [How to create a new custom component in HSLayers NG](Creating-a-custom-component)
 
 [HSLayers NG application initialization](HS-App-initialization)
+
+[Hsproxy configuration]
