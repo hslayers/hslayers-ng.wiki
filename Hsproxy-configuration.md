@@ -14,7 +14,7 @@ Create a cgi.ini file for uwsgi configuration with content:
 socket = /tmp/uwsgi.sock
 cgi = /cgi-bin=/srv/http/cgi-bin
 chmod-socket = 664
-uid = http
+uid = http #Might be different
 gid = http
 ```
 
