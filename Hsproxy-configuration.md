@@ -41,4 +41,5 @@ restart nginx
 http://localhost/cgi-bin/hsproxy.cgi should give you 
 
 Some unexpected error occurred. Error text was: 'NoneType' object has no attribute 'split' hsproxy.cgi 152
-Thats good!
+
+Thats fine!
