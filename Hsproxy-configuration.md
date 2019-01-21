@@ -21,6 +21,7 @@ Create a cgi.ini file for uwsgi configuration with contents:
 `chmod-socket = 664`
 
 `uid = http`
+
 `gid = http`
 
 
@@ -35,9 +36,13 @@ Launch uwsgi
 Add config to server section of nginx.conf
 
 `location /cgi-bin/ {`
+
     `include uwsgi_params;`
+
     `uwsgi_modifier1 9;`
+
     `uwsgi_pass unix:///tmp/uwsgi.sock;`
+
 `}       `    
  
 restart nginx
