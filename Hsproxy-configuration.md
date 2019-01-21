@@ -10,9 +10,9 @@ Compile uwsg with cgi support as described here https://uwsgi-docs.readthedocs.i
 
 Create a cgi.ini file for uwsgi configuration with contents:
 
-`[uwsgi]
+`[uwsgi]`
 
-#plugins = cgi`
+`#plugins = cgi`
 
 `socket = /tmp/uwsgi.sock`
 
