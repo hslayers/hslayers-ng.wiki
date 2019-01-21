@@ -4,7 +4,7 @@ Hsproxy is a cgi python script, which helps to overcome CORS restrictions in wms
 
 Compile uwsg with cgi support as described here https://uwsgi-docs.readthedocs.io/en/latest/CGI.html
 
-`curl http://uwsgi.it/install | bash -s cgi /tmp/uwsgi`
+@curl http://uwsgi.it/install | bash -s cgi /tmp/uwsgi@
 
 (Doesn't have to be /tmp, but absolute path is necessary)
 
