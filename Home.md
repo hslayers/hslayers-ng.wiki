@@ -6,4 +6,4 @@
 
 [HSLayers NG application initialization](HS-App-initialization)
 
-[HSProxy configuration](Hsproxy configuration)
+[HSProxy configuration](Hsproxy-configuration)
