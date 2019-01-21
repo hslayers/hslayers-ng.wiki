@@ -25,7 +25,7 @@ Download hsproxy.cgi script and put it into /srv/http/cgi-bin:
 
 Launch uwsgi
 
-`sudo ./uwsgi --ini cgi.ini `
+`sudo /tmp/uwsgi --ini cgi.ini `
 
 Add config to server section of nginx.conf
 
