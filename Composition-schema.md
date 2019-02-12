@@ -191,7 +191,17 @@ This is basic definition of composition json object also published in https://ra
           "visibility": {
             "$id": "#/properties/layers/items/properties/visibility",
             "type": "boolean",
-            "title": "The Visibility Schema",
+            "title": "Visibility",
+            "default": false,
+            "examples": [
+              true
+            ]
+          },
+          "base": {
+            "$id": "#/properties/layers/items/properties/base",
+            "type": "boolean",
+            "title": "Base layer",
+            "description": "Is the layer one of the base layers",
             "default": false,
             "examples": [
               true
@@ -203,7 +213,7 @@ This is basic definition of composition json object also published in https://ra
               "string",
               "integer"
             ],
-            "title": "The Opacity Schema",
+            "title": "Opacity",
             "default": "",
             "examples": [
               "1"
@@ -223,7 +233,7 @@ This is basic definition of composition json object also published in https://ra
           "title": {
             "$id": "#/properties/layers/items/properties/title",
             "type": "string",
-            "title": "The Title Schema",
+            "title": "Title",
             "default": "",
             "examples": [
               "Třídy ochrany půdy"
@@ -233,7 +243,8 @@ This is basic definition of composition json object also published in https://ra
           "className": {
             "$id": "#/properties/layers/items/properties/className",
             "type": "string",
-            "title": "The Classname Schema",
+            "title": "Classname",
+            "description": "Big type of layer. Currently all raster layers are wms layers and Vector layers are subdivided by protocol property",
             "default": "",
             "enum": [
               "HSLayers.Layer.WMS",
@@ -247,7 +258,8 @@ This is basic definition of composition json object also published in https://ra
           "singleTile": {
             "$id": "#/properties/layers/items/properties/singleTile",
             "type": "boolean",
-            "title": "The Singletile Schema",
+            "title": "Single tile requests",
+            "description": "Use single request to WMS provider to get map for the whole screen",
             "default": false,
             "examples": [
               true
@@ -265,7 +277,8 @@ This is basic definition of composition json object also published in https://ra
           "wmsMaxScale": {
             "$id": "#/properties/layers/items/properties/wmsMaxScale",
             "type": "number",
-            "title": "The Wmsmaxscale Schema",
+            "title": "Wmsmaxscale",
+            "description": "Deprecated maxScale property used in old OpenLayers2. Is here just for historical reasons",
             "default": 0,
             "examples": [
               0
