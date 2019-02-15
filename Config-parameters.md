@@ -1,7 +1,18 @@
-advanced_form
+## Default map
 
 box_layers
 
+default_layers
+
+default_view
+
+##Layer manager
+
+layer_order
+
+open_lm_after_comp_loaded
+
+## Cesium 3D maps
 cesiumAccessToken
 
 cesiumAnimation
@@ -20,33 +31,25 @@ cesiumTime
 
 cesiumTimeline
 
-comp_keywords
-
-compositions_catalogue_url
-
-connectTypes
-
-createExtraMenu
+creditContainer
 
 createWorldTerrainOptions
 
-creditContainer
+imageryProvider
 
-crossfilterable_layers
+terrain_provider
 
-datasources
+terrain_providers
 
-default_layers
+terrainExaggeration
 
-default_view
+## Status manager and Compositions catalogue
 
-design
+advanced_form
 
-draggable_windows
+comp_keywords
 
-dsPaging
-
-dss_disallow_add
+compositions_catalogue_url
 
 hostname
 
@@ -68,15 +71,41 @@ hostname.user.editable
 
 hostnames
 
-imageryProvider
+project_name
+
+status_manager_url
+
+## Datasources 
+
+connectTypes
+
+datasources
+
+dsPaging
+
+dss_disallow_add
+
+## GUI
+
+createExtraMenu
+
+design
+
+draggable_windows
 
 infopanel_template
 
-layer_order
-
 layout_template
 
-paths
+overlay_template
+
+right_panel_template
+
+sidenav_template
+
+toolbar_template
+
+## Sharing
 
 permalinkLocation
 
@@ -84,38 +113,26 @@ permalinkLocation.origin
 
 permalinkLocation.pathname
 
-open_lm_after_comp_loaded
+shortenUrl
 
-overlay_template
+social_hashtag
 
-project_name
+## Senslog
+
+senslog_url
+
+user_name
+
+## Other
+
+crossfilterable_layers
+
+paths
 
 queryPoint
 
 query.multi
 
-right_panel_template
-
 search_provider
-
-senslog_url
-
-shortenUrl
-
-sidenav_template
-
-social_hashtag
-
-status_manager_url
-
-terrain_provider
-
-terrain_providers
-
-terrainExaggeration
-
-toolbar_template
-
-user_name
 
 wirecloud_data_consumer
