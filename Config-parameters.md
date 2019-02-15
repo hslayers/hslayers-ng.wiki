@@ -6,7 +6,7 @@ default_layers
 
 default_view
 
-##Layer manager
+## Layer manager
 
 layer_order
 
