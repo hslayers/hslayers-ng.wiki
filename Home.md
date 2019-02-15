@@ -1,4 +1,5 @@
 [Configuration parameters](Config-parameters)
+
 [Development Guidelines](Development-Guidelines)
 
 [Composition JSON schema description](Composition-schema)
