@@ -12,4 +12,4 @@
 
 [HSProxy configuration](Hsproxy-configuration)
 
-[Bundling a hslayers-ng app](Bundling)
+[Bundling](Bundling)
