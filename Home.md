@@ -1,3 +1,4 @@
+[Get started](Getting-started)
 [Configuration parameters](Config-parameters)
 
 [Development Guidelines](Development-Guidelines)
