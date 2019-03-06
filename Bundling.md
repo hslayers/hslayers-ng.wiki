@@ -35,7 +35,7 @@ b.transform('exposify', {
 b.transform('deamdify', {global: true});
 b.bundle().pipe(bundleFs);
 ```
-This can saved in build.js file and then be called with 
+This can be saved in build.js file and then called with 
 `node build.js`     
 
 Inside the script one needs to specify the main startup script for the application - app.js in this case. Browserify then will traverse all its dependencies and bundle them. It will also expose some of the libraries as globals (angular for example).
