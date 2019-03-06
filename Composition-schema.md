@@ -527,7 +527,108 @@ This is basic definition of composition json object also published in https://ra
 Example
 
 ```
-{"abstract":"Na map\u011b jsou zobrazen\u00e9 t\u0159\u00eddy ochrany p\u016fdy v Libereck\u00e9m kraji","title":"T\u0159\u00eddy ochrany p\u016fdy","extent":["14.62","50.58","15.42","50.82"],"user":{"email":"dmitrii@seznam.cz","name":"Dmitrij Ko\u017euch"},"groups":{"guest":"r"},"scale":1,"projection":"epsg:3857","center":[1672068,6568819],"units":"m","layers":[{"metadata":{},"visibility":true,"opacity":"1","title":"T\u0159\u00eddy ochrany p\u016fdy","className":"HSLayers.Layer.WMS","singleTile":true,"wmsMaxScale":0,"legends":["https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fpuda.map%26version%3D1.3.0%26service%3DWMS%26request%3DGetLegendGraphic%26sld_version%3D1.1.0%26layer%3Dtridyochrany%26format%3Dimage%2Fpng%26STYLE%3Ddefault"],"maxResolution":null,"minResolution":0,"url":"https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fpuda.map%26","params":{"LAYERS":"tridyochrany","FORMAT":"image\/png","FROMCRS":"EPSG:3857","VERSION":"1.3.0"},"ratio":1.5,"dimensions":{}},{"metadata":{},"visibility":true,"opacity":1,"title":"St\u00ednovan\u00fd model reli\u00e9fu","className":"HSLayers.Layer.WMS","singleTile":true,"maxResolution":null,"minResolution":0,"url":"https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Forto.map","params":{"LAYERS":"stinovany_relief","FORMAT":"image\/png","ABSTRACT":"St\u00ednovan\u00fd model reli\u00e9fu Libereck\u00e9ho kraje"},"ratio":1.5},{"metadata":{},"visibility":true,"opacity":1,"title":"Administrativn\u00ed \u010dlen\u011bn\u00ed","className":"HSLayers.Layer.WMS","singleTile":true,"maxResolution":null,"minResolution":0,"url":"https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fadministrativni_cleneni.map","params":{"LAYERS":"administrativni_celky_hranice","FORMAT":"image\/png","ABSTRACT":"Administrativn\u00ed \u010dlen\u011bn\u00ed Libereck\u00e9ho kraje"},"ratio":1.5},{"metadata":{},"visibility":true,"opacity":1,"title":"Jednoduch\u00e1 podkladov\u00e1 mapa","className":"HSLayers.Layer.WMS","singleTile":true,"maxResolution":null,"minResolution":0,"url":"https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fzabaged_2017_wms.map","params":{"LAYERS":"podkladova_mapa","FORMAT":"image\/png","ABSTRACT":"Jednoduch\u00e1 podkladov\u00e1 mapa Libereck\u00e9ho kraje"},"ratio":1.5},{"metadata":{},"visibility":true,"opacity":1,"title":"S\u00eddla","className":"HSLayers.Layer.WMS","singleTile":true,"maxResolution":null,"minResolution":0,"url":"https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fadministrativni_cleneni.map","params":{"LAYERS":"definicni_body_administrativnich_celku","FORMAT":"image\/png","ABSTRACT":"Administrativn\u00ed \u010dlen\u011bn\u00ed Libereck\u00e9ho kraje"},"ratio":1.5}],"current_base_layer":null}
+{
+	"abstract": "Na map\u011b jsou zobrazen\u00e9 t\u0159\u00eddy ochrany p\u016fdy v Libereck\u00e9m kraji",
+	"title": "T\u0159\u00eddy ochrany p\u016fdy",
+	"extent": ["14.62", "50.58", "15.42", "50.82"],
+	"user": {
+		"email": "dmitrii@seznam.cz",
+		"name": "Dmitrij Ko\u017euch"
+	},
+	"groups": {
+		"guest": "r"
+	},
+	"scale": 1,
+	"projection": "epsg:3857",
+	"center": [1672068, 6568819],
+	"units": "m",
+	"layers": [{
+		"metadata": {},
+		"visibility": true,
+		"opacity": "1",
+		"title": "T\u0159\u00eddy ochrany p\u016fdy",
+		"className": "HSLayers.Layer.WMS",
+		"singleTile": true,
+		"wmsMaxScale": 0,
+		"legends": ["https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fpuda.map%26version%3D1.3.0%26service%3DWMS%26request%3DGetLegendGraphic%26sld_version%3D1.1.0%26layer%3Dtridyochrany%26format%3Dimage%2Fpng%26STYLE%3Ddefault"],
+		"maxResolution": null,
+		"minResolution": 0,
+		"url": "https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fpuda.map%26",
+		"params": {
+			"LAYERS": "tridyochrany",
+			"FORMAT": "image\/png",
+			"FROMCRS": "EPSG:3857",
+			"VERSION": "1.3.0"
+		},
+		"ratio": 1.5,
+		"dimensions": {}
+	}, {
+		"metadata": {},
+		"visibility": true,
+		"opacity": 1,
+		"title": "St\u00ednovan\u00fd model reli\u00e9fu",
+		"className": "HSLayers.Layer.WMS",
+		"singleTile": true,
+		"maxResolution": null,
+		"minResolution": 0,
+		"url": "https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Forto.map",
+		"params": {
+			"LAYERS": "stinovany_relief",
+			"FORMAT": "image\/png",
+			"ABSTRACT": "St\u00ednovan\u00fd model reli\u00e9fu Libereck\u00e9ho kraje"
+		},
+		"ratio": 1.5
+	}, {
+		"metadata": {},
+		"visibility": true,
+		"opacity": 1,
+		"title": "Administrativn\u00ed \u010dlen\u011bn\u00ed",
+		"className": "HSLayers.Layer.WMS",
+		"singleTile": true,
+		"maxResolution": null,
+		"minResolution": 0,
+		"url": "https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fadministrativni_cleneni.map",
+		"params": {
+			"LAYERS": "administrativni_celky_hranice",
+			"FORMAT": "image\/png",
+			"ABSTRACT": "Administrativn\u00ed \u010dlen\u011bn\u00ed Libereck\u00e9ho kraje"
+		},
+		"ratio": 1.5
+	}, {
+		"metadata": {},
+		"visibility": true,
+		"opacity": 1,
+		"title": "Jednoduch\u00e1 podkladov\u00e1 mapa",
+		"className": "HSLayers.Layer.WMS",
+		"singleTile": true,
+		"maxResolution": null,
+		"minResolution": 0,
+		"url": "https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fzabaged_2017_wms.map",
+		"params": {
+			"LAYERS": "podkladova_mapa",
+			"FORMAT": "image\/png",
+			"ABSTRACT": "Jednoduch\u00e1 podkladov\u00e1 mapa Libereck\u00e9ho kraje"
+		},
+		"ratio": 1.5
+	}, {
+		"metadata": {},
+		"visibility": true,
+		"opacity": 1,
+		"title": "S\u00eddla",
+		"className": "HSLayers.Layer.WMS",
+		"singleTile": true,
+		"maxResolution": null,
+		"minResolution": 0,
+		"url": "https%3A%2F%2Fgeoportal.kraj-lbc.cz%2Fcgi-bin%2Fmapserv%3Fmap%3D%2Fdata%2Fgis%2FMapServer%2Fprojects%2Fwms%2Fatlas%2Fadministrativni_cleneni.map",
+		"params": {
+			"LAYERS": "definicni_body_administrativnich_celku",
+			"FORMAT": "image\/png",
+			"ABSTRACT": "Administrativn\u00ed \u010dlen\u011bn\u00ed Libereck\u00e9ho kraje"
+		},
+		"ratio": 1.5
+	}],
+	"current_base_layer": null
+}
 
 
 ```
