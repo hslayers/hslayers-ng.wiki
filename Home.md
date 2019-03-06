@@ -9,3 +9,5 @@
 [HSLayers NG application initialization](HS-App-initialization)
 
 [HSProxy configuration](Hsproxy-configuration)
+
+[Bundling a hslayers-ng app] (Bundling)
