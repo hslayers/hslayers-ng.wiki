@@ -522,11 +522,14 @@ This is basic definition of composition json object also published in https://ra
       ]
     }
   }
-}```
-
-Example
+}
 
 ```
+
+### Example
+
+```
+
 {
 	"abstract": "Na map\u011b jsou zobrazen\u00e9 t\u0159\u00eddy ochrany p\u016fdy v Libereck\u00e9m kraji",
 	"title": "T\u0159\u00eddy ochrany p\u016fdy",
@@ -628,7 +631,4 @@ Example
 		"ratio": 1.5
 	}],
 	"current_base_layer": null
-}
-
-
-```
+}```
