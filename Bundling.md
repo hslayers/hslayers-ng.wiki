@@ -49,7 +49,7 @@ Deamdify tranforms hslayers-ng AMD modules into nodejs style modules, so the res
 Exposify with the help of `global: true` option allows the bundle to use jQuery object from the container site because jQuery in most cases is already present in many CMSes and otherwise would be included twice - inside cms and also through browserifys bundling process, because Bootstrap, which is a dependency of hslayers-ng, also requires jQuery. Including jQuery twice would break Bootstraps modal dialog functionality. 
 
 
-## Hslayers as standalone directory 
+## Hslayers as a standalone directory 
 
 The above build script uses hslayers-ng installed through npm, but in some cases, when one needs to have more flexibility to change hslayers code, developing on a trunk or forked version or hslayers is preferred. In that case 
 
@@ -60,5 +60,5 @@ needs to be substituted with
 `var common_paths = require('../hslayers-ng/common_paths');`
 
 
-Or other path to hslayers-ng. In this example hslayers resides in a directory at the same level as the container application, thus must be accesible on the webserver to load the html templates. Its also possible to use a symlink to hslayers-ng and tin that case './hslayers-ng/common_paths' could be used.
+or other path to hslayers-ng. In this example hslayers resides in a directory at the same level as the container application, thus must be accesible on the webserver to load the html templates. Its also possible to use a symlink to hslayers-ng and tin that case './hslayers-ng/common_paths' could be used.
  
