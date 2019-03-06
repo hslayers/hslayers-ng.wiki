@@ -631,4 +631,5 @@ This is basic definition of composition json object also published in https://ra
 		"ratio": 1.5
 	}],
 	"current_base_layer": null
-}```
+}
+```
