@@ -339,3 +339,7 @@ String to specify which search provider should be used. Can contain values: "sdi
 **wirecloud_data_consumer**
 
 DEPRECATED. Function which gets executed on data_received_slot event. At the moment handling of that isnt done in hslayers, but in app.js instead. 
+
+**proxyPrefix**
+
+Path or URL of proxy service which has to end woth '?'. Default: /cgi-bin/hsproxy.cgi?
