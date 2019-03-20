@@ -75,3 +75,9 @@ like this:
 Resolves: #123
 See also: #456, #789
 ```
+
+## Npm publishing
+
+The easy way of doing it is to use release-it which is also included in devDependencies. Just run:
+
+`release-it`
