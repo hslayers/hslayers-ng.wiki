@@ -10,6 +10,8 @@
 
 [HSLayers NG application initialization](HS-App-initialization)
 
+[Isolating bootstrap styles](Bootstrap-isolation)
+
 [HSProxy configuration](Hsproxy-configuration)
 
 [Bundling](Bundling)
