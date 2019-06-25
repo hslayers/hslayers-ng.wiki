@@ -2,7 +2,7 @@ If you are creating your own app.js and not using the provided bundled one, the 
 
 Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not polute the container application with boostrap styles.
 
-> node node_modules/hslayers-ng/scripts/bootstrap-isolate.js
+`node node_modules/hslayers-ng/scripts/bootstrap-isolate.js`
 
 
 Example webpack configuration files are provided at https://github.com/hslayers/examples/tree/webpack/full
