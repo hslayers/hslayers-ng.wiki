@@ -1,13 +1,13 @@
 If you are creating your own app.js and not using the provided bundled one, the source will need to be compiled using webpack.
+
+Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not polute the container application with boostrap styles.
+
+> node node_modules/hslayers-ng/scripts/bootstrap-isolate.js
+
+
 Example webpack configuration files are provided at https://github.com/hslayers/examples/tree/webpack/full
 
 ```
-import 'bootstrap/dist/css/bootstrap.min.css';
-import 'openlayers/css/ol.css';
-import 'hslayers-ng/css/app.css';
-import 'hslayers-ng/css/whhg-font/css/whhg.css';
-
-import ol from 'ol';
 import toolbar from 'toolbar';
 import print from 'print';
 import query from 'query';
@@ -19,6 +19,11 @@ import ds from 'datasource_selector';
 import sidebar from 'sidebar';
 import ows from 'ows';
 import bootstrapBundle from 'bootstrap/dist/js/bootstrap.bundle';
+import { Tile, Group } from 'ol/layer';
+import { TileWMS, WMTS, OSM, XYZ } from 'ol/source';
+import {ImageWMS, ImageArcGISRest} from 'ol/source';
+import View from 'ol/View';
+import {transform, transformExtent} from 'ol/proj';
 
 var module = angular.module('hs', [
     'hs.layermanager',
@@ -47,15 +52,15 @@ module.directive(
 module.value('config', {
     /* Here goes layer definitions which can be ordinary OL layers with extra parameters which are interpreted by HsLayers or some special layer types which are unique to HsLayers */
     default_layers: [
-        new ol.layer.Tile({
-            source: new ol.source.OSM(),
+        new Tile({
+            source: new OSM(),
             title: "Base layer",
             base: true,
             path: 'Roads/Additional Cycling routes'
         })
     ],
-    default_view: new ol.View({
-        center: ol.proj.transform([6.1319, 49.6116], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
+    default_view: new View({
+        center: transform([6.1319, 49.6116], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
         zoom: 13,
         units: "m"
     })
