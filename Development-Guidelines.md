@@ -1,4 +1,4 @@
-##
+##Component and naming style guide
 
 Hslayers-ng should follow the AngularJS style guide:
 
