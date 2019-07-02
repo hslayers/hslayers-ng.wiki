@@ -1,3 +1,9 @@
+##
+
+Hslayers-ng should follow the AngularJS style guide:
+
+https://github.com/toddmotto/angularjs-styleguide
+
 ## Git workflow ([detailed explanation](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow))
 * two main branches - _master_ and _develop_ - and _feature_ branches
   * master for stable releases only
