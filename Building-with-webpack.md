@@ -92,4 +92,4 @@ module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service', 'hs.c
 
 To build execute in terminal:
 
-`webpack --config webpack.dev.conf --progress`
+`webpack --config webpack.dev.js --progress`
