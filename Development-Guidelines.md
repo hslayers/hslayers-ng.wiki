@@ -87,3 +87,5 @@ See also: #456, #789
 The easy way of doing it is to use release-it which is also included in devDependencies. Just run:
 
 `release-it`
+
+If you want to develop hslayers-ng and have a project which uses hslayers-ng at the same time, do a symlink to you local hslayers repository. Execute `npm link` inside hslayers-ng directory and then `npm link hslayers-ng` inside your projects directory.
