@@ -14,6 +14,4 @@
 
 [HSProxy configuration](Hsproxy-configuration)
 
-[Bundling with browserify (hslayers <1.0.0)](Bundling)
-
 [Bundling with webpack](Building-with-webpack)
