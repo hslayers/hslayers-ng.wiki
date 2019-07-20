@@ -8,17 +8,16 @@ Before building [create an isolated bootstrap css file](Bootstrap-isolation) to 
 Example webpack configuration files are provided at https://github.com/hslayers/examples/tree/webpack/full :
 
 ```
-import toolbar from 'toolbar';
-import print from 'print';
-import query from 'query';
-import search from 'search';
-import measure from 'measure';
-import permalink from 'permalink';
-import info from 'info';
-import ds from 'datasource_selector';
-import sidebar from 'sidebar';
-import ows from 'ows';
-import bootstrapBundle from 'bootstrap/dist/js/bootstrap.bundle';
+import 'toolbar.module';
+import 'print.module';
+import 'query.module';
+import 'search.module';
+import 'measure.module';
+import 'permalink.module';
+import 'info.module';
+import 'datasource-selector.module';
+import 'sidebar.module';
+import 'add-layers.module';
 import { Tile, Group } from 'ol/layer';
 import { TileWMS, WMTS, OSM, XYZ } from 'ol/source';
 import {ImageWMS, ImageArcGISRest} from 'ol/source';
@@ -40,7 +39,7 @@ module.directive(
         function(config, Core) {
             return {
                 /* A different layout of the application can be achieved by changing the main template*/
-                template: require('hslayers.html'),
+                template: Core.hslayersNgTemplate,
                 link: function(scope, element) {
                     Core.fullScreenMap(element);
                 }
@@ -67,10 +66,9 @@ module.value('config', {
 });
 
 /* The main code which does extra things apart from HsLayers components is located in the controller function below*/
-module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service', 'hs.compositions.service_parser', '$timeout',
+module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
     /* The order of function parameters must match the array of component names above */
-    function($scope, Core, $compile, hsmap, composition_parser, $timeout) {
-        $scope.hsl_path = config.hsl_path; //Get this from hslayers.js file
+    function($scope, Core, $compile, hsmap) {
         /* Core component is responsible for bootstrapping the application and managing top level interface such as panels and toolbar */
         $scope.Core = Core;
 
