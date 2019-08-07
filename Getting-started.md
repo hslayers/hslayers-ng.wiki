@@ -1,6 +1,6 @@
-# Hslayers-ng mapping library
+# HSLayers-NG mapping library
 
-Hslayers-ng is a library which extends OpenLayers 3 functionality by providing a foundation to build map GUI and extra components such as layer manager, permalink generating, styling of vector features, including OpenGIS® Web Map Service Interface Standard (WMS) layers to the map in a user friendly way etc.  
+HSLayers-NG is a library which extends OpenLayers 3 functionality by providing a foundation to build map GUI and extra components such as layer manager, permalink generating, styling of vector features, including OpenGIS® Web Map Service Interface Standard (WMS) layers to the map in an user friendly way etc.  
 
 Check out the examples to get an idea:  
 http://ng.hslayers.org/examples/
@@ -9,7 +9,9 @@ http://sdi4apps.eu/spoi/
 
 ## Getting Started
 
-npm install hslayers-ng
+After successfully installing [Node](https://nodejs.org/en/) along with [npm](https://www.npmjs.com/), run the following in terminal:
+
+`npm install hslayers-ng`
 
 ### Configure the application
 
@@ -19,16 +21,17 @@ Copy the application configuration (template) files to the actual files.
 cp node_modules/hslayers-ng/app.js.template app.js
 cp node_modules/hslayers-ng/hslayers.js.template hslayers.js
 ```
+* **TIP:** _On Windows, the `cp` command is not recognised by the native cmd environment. You can use either [Cygwin](https://www.cygwin.com/), PowerShell or Git Bash instead of cmd to run the commands._
 
-hslayers.js file contains the paths for the different modules and is the starting 
+hslayers.js file contains the paths for different modules and it is the starting 
 point of the js application.
-Inside it set the hsl_path variable on top of the file to your hslayers-ng directory. 
+Inside it set the `hsl_path` variable on top of the file to your hslayers-ng directory. 
 ```
 var hsl_path = 'node_modules/hslayers-ng/';
 ```
 The path should be relative to your www root or the html file where you load hslayers.js file.
 
-app.js file is where you specify which hslayers modules will be loaded for your speciffic 
+app.js file is where you specify which hslayers modules will be loaded for your specific 
 application, which map layers will be displayed and other configuration parameters. 
 You can also write some startup code here to load some map service or open some initial panels etc.
 
