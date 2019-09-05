@@ -36,7 +36,7 @@ git push -u origin feature_branch
   * either by directly merging:
 ```sh
 git checkout develop
-git merge feature_branch
+git merge --ff-only feature_branch
 ```
   * or by creating a **pull request** for your branch if you want to have your work approved by others
 
