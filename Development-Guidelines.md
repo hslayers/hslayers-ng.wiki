@@ -1,6 +1,6 @@
 ## Component and naming style guide
 
-Hslayers-ng should follow the AngularJS style guide:
+HSLayers-NG should follow the AngularJS style guide:
 
 https://github.com/toddmotto/angularjs-styleguide
 
@@ -82,6 +82,10 @@ Resolves: #123
 See also: #456, #789
 ```
 
+## A note about libraries used
+Currently, HSLayers-NG depends on quite some large general-purpose libraries, which tend to influence each other. For this reason, try to omit future use of jQuery and Bootstrap, as we are trying to eliminate them from our dependency tree.
+
+***
 ## Npm publishing
 
 The easy way of doing it is to use release-it which is also included in devDependencies. Just run:
