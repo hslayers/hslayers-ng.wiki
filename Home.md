@@ -1,17 +1,29 @@
-[Get started](Getting-started)
+# HSLayers-NG mapping library
 
-[Configuration parameters](Config-parameters)
+HSLayers-NG is a library which extends OpenLayers 3 functionality by providing a foundation to build map GUI and extra components such as layer manager, permalink generating, styling of vector features, including OpenGIS® Web Map Service Interface Standard (WMS) layers to the map in an user friendly way etc.  
 
-[Development Guidelines](Development-Guidelines)
+Check out the examples to get an idea:  
+* http://ng.hslayers.org/examples/
+* http://opentransportnet.eu/create-maps
+* http://sdi4apps.eu/spoi/
 
-[Composition JSON schema description](Composition-schema)
+# Wiki pages
+1. [Get started](Getting-started)
 
-[How to create a new custom component in HSLayers NG](Creating-a-custom-component)
+2. [Configuration parameters](Config-parameters)
 
-[HSLayers NG application initialization](HS-App-initialization)
+3. [HSLayers NG application initialization](HS-App-initialization)
 
-[Isolating bootstrap styles](Bootstrap-isolation)
+4. [Bundling with webpack](Building-with-webpack)
 
-[HSProxy configuration](Hsproxy-configuration)
+5. [Isolating bootstrap styles](Bootstrap-isolation)
 
-[Bundling with webpack](Building-with-webpack)
+6. [Set up a development environment](Set-up-a-dev-environment)
+
+7. [Development Guidelines](Development-Guidelines)
+
+8. [Composition JSON schema description](Composition-schema)
+
+9. [How to create a new custom component in HSLayers NG](Creating-a-custom-component)
+
+10. [HSProxy configuration](Hsproxy-configuration)
