@@ -92,4 +92,4 @@ The easy way of doing it is to use release-it which is also included in devDepen
 
 `release-it`
 
-If you want to develop hslayers-ng and have a project which uses hslayers-ng at the same time, do a symlink to you local hslayers repository. Execute `npm link` inside hslayers-ng directory and then `npm link hslayers-ng` inside your projects directory.
+If you want to develop hslayers-ng and have a project which uses hslayers-ng at the same time, do a symlink to you local hslayers repository. Execute `npm link` inside hslayers-ng directory and then `npm link hslayers-ng` inside your projects directory. See [[Set up a dev environment]] for more dev tips.
