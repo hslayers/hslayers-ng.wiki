@@ -22,7 +22,7 @@ If you have isolated the Bootstrap styles already (see [[Bootstrap isolation]]),
 
 Then the webpack starts listening to any saved changes you make in your files and will pack them into a static code in the `/static/` subdirectory. First compilation usually takes some time, but then it is lightning-fast.
 
-* TIP: _If you encounter any troubles with non-found modules or so, try manually deleting `hslayers-ng` from the `node_modules` of your project._
+* TIP: _If you encounter any troubles with non-found modules or so, try manually deleting `hslayers-ng` from the `node_modules` of your project and then run `npm link hslayers-ng`again._
 
 ## Reviewing changes
 To see the results of your work, run the HTTP server which will serve the bundled files.
