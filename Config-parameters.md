@@ -267,8 +267,29 @@ Set this to false for webpack usage where css is imported/required specifically 
 
 Dictionary for overriding of side panel widths for each of the main components. Example:
 {
-    'compositions': 500
+    compositions: 500
 }
+
+**panelsEnabled**
+
+Dictionary for overriding panel visibility. If module is loaded, then panel is visible by default:
+{
+    compositions: true,
+    toolbar: false,
+    mobile_settings: false,
+    draw: false,
+    ows: true,
+    layermanager: true,
+    print: true,
+    saveMap: true,
+    language: true,
+    permalink: true,
+    compositionLoadingProgress: false 
+}
+
+**sizeMode**
+
+Possible values fullscreen, container. Default fullscreen
 
 **useIsolatedBootstrap**
 
