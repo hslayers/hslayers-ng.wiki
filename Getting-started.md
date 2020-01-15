@@ -1,11 +1,15 @@
 # HSLayers-NG mapping library
 
-HSLayers-NG is a library which extends OpenLayers 6 functionality by providing a foundation to build map GUI and extra components such as layer manager, permalink generating, styling of vector features, including OpenGIS® Web Map Service Interface Standard (WMS) layers to the map in an user friendly way etc.  
+HSLayers-NG is a library which extends OpenLayers 6 functionality by providing a foundation to build map GUI and extra components such as layer manager, permalink generating, styling of vector features, including OpenGIS® Web Map Service Interface Standard (WMS) layers to the map in an user friendly way and more.  
 
 Check out the examples to get an idea:  
 * http://ng.hslayers.org/examples/
 * http://opentransportnet.eu/create-maps
 * http://sdi4apps.eu/spoi/
+
+## Before You Start
+HSLayers-NG is built on top of two major things: [OpenLayers](openlayers.org) library and [AngularJS](angularjs.org) framework. So in order to work with HSLayers you should have some understanding of both.
+OpenLayers has a nice [tutorial workshop](https://openlayers.org/workshop/) to start with.
 
 ## Getting Started
 
@@ -168,7 +172,7 @@ There are two kinds of tests in the hslayers-ng: Unit tests and End to End tests
 ### Running Unit Tests
 
 The hslayers-ng app comes preconfigured with unit tests. These are written in
-[Jasmine][jasmine], which we run with the [Karma Test Runner][karma]. We provide a Karma
+[Jasmine](https://jasmine.github.io/), which we run with the [Karma Test Runner](http://karma-runner.github.io/latest/index.html). We provide a Karma
 configuration file to run them.
 
 * the configuration is found at `test/karma.conf.js`
@@ -185,8 +189,8 @@ watch the source and test files for changes and then re-run the tests whenever a
 This is the recommended strategy; if your unit tests are being run every time you save a file then
 you receive instant feedback on any changes that break the expected code functionality.
 
-You can also ask Karma to do a single run of the tests and then exit.  This is useful if you want to
-check that a particular version of the code is operating as expected.  The project contains a
+You can also ask Karma to do a single run of the tests and then exit. This is useful if you want to
+check that a particular version of the code is operating as expected. The project contains a
 predefined script to do this:
 
 ```
@@ -195,8 +199,8 @@ npm run test-single-run
 
 ### End to end testing
 
-The hslayers-ng app comes with end-to-end tests, again written in [Jasmine][jasmine]. These tests
-are run with the [Protractor][protractor] End-to-End test runner.  It uses native events and has
+The hslayers-ng app comes with end-to-end tests, again written in [Jasmine](https://jasmine.github.io/). These tests
+are run with the [Protractor](http://www.protractortest.org/#/) End-to-End test runner.  It uses native events and has
 special features for Angular applications.
 
 * the configuration is found at `test/protractor-conf.js`
@@ -247,9 +251,9 @@ translations.js which contains the strings and also translating functionality is
 ```
 translations: hsl_path + 'examples/pilsen_traffic/translations' 
 ```
-## Updating Angular
+## Updating AngularJS
 
-You can update the dependencies by running:
+You can update all dependencies by running:
 
 ```
 npm update
