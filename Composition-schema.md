@@ -1,3 +1,5 @@
+Presentation about map compositions: https://tinyurl.com/thc3hxw
+
 This is basic definition of composition json object also published in https://raw.githubusercontent.com/hslayers/hslayers-ng/develop/components/compositions/schema.json :
 
 ```
