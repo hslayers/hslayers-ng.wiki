@@ -11,7 +11,7 @@ To configure hslayers-ng based map project, various configuration options can be
         ...
 ```
 
-The following page describes all the configuration options grouped by theme. 
+The following page describes all the configuration options grouped by theme.
 
 ## Map
 
@@ -44,7 +44,7 @@ new ol.layer.Tile({
 
 **default_view**
 
-OpenLayers view which specifies default map center, projection, zoom etc. Example: 
+OpenLayers view which specifies default map center, projection, zoom etc. Example:
 ```
 new ol.View({
     center: ol.proj.transform([17.474129, 52.574000], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
@@ -56,6 +56,15 @@ new ol.View({
 **mapControls**
 
 Override list of OpenLayers controls to use on the map.
+
+**zoomWithModifierKey**
+
+_Version added: 1.12.0_
+
+_OPTIONAL_ Boolean.
+
+- true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.
+- false: default. No additional key is required. Map zooms on mouse-scroll event only.
 
 ## Layer Manager
 
@@ -107,11 +116,11 @@ Boolean parameter to turn on or off Cesium timeline.
 
 **creditContainer**
 
-optional Element | String The DOM element or ID that will contain the CreditDisplay. If not specified, the credits are added to the bottom of the widget itself.
+_OPTIONAL_ Element | String The DOM element or ID that will contain the CreditDisplay. If not specified, the credits are added to the bottom of the widget itself.
 
 **createWorldTerrainOptions**
 
-optional Object. If no terrain_provider config parameter is present, then createWorldTerrainOptions object is used in Cesium.createWorldTerrain function to create terrain layer. See: https://cesiumjs.org/Cesium/Build/Documentation/createWorldTerrain.html
+_OPTIONAL_ Object. If no terrain_provider config parameter is present, then createWorldTerrainOptions object is used in Cesium.createWorldTerrain function to create terrain layer. See: https://cesiumjs.org/Cesium/Build/Documentation/createWorldTerrain.html
 
 **imageryProvider**
 
@@ -119,7 +128,7 @@ _OPTIONAL_ Cesium.ImageryProvider object. The imagery provider to use instead of
 
 **terrain_provider**
 
-_OPTIONAL_ Object. This is passed to viewer.terrainProvider configuration option. See: https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html and https://cesiumjs.org/Cesium/Build/Documentation/TerrainProvider.html . Example: 
+_OPTIONAL_ Object. This is passed to viewer.terrainProvider configuration option. See: https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html and https://cesiumjs.org/Cesium/Build/Documentation/TerrainProvider.html . Example:
 ```
 new Cesium.CesiumTerrainProvider({
         url : Cesium.IonResource.fromAssetId(3956),
@@ -169,7 +178,7 @@ String URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/met
 
 **hostname.status_manager.url**
 
-URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used. 
+URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.
 
 **hostname.user.url**
 
@@ -189,16 +198,16 @@ String variable of project name which is used as a project GET parameter queries
 
 **status_manager_url**
 
-URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used. 
+URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.
 
-## Datasources 
+## Datasources
 
 **connectTypes**
 
 Array of possible dataset types in own panel. Default value is `["", "WMS", "KML", "GeoJSON"]`.
 
 **datasources**
-Array of datasource catalogues which are used in Datasource explorer panel. Example: 
+Array of datasource catalogues which are used in Datasource explorer panel. Example:
 ```
 [
     {
@@ -261,7 +270,7 @@ Boolean parameter to specify if panels can be dragged out of sidepanel.
 
 **importCss**
 
-Boolean parameter True by default to specify if import css files (openlayers.css, bootstrap.min.css, icon fonts). 
+Boolean parameter True by default to specify if import css files (openlayers.css, bootstrap.min.css, icon fonts).
 Set this to false for webpack usage where css is imported/required specifically outside hsl.
 
 **panelWidths**
@@ -289,7 +298,7 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
     language: true,
     permalink: true,
     feature_crossfilter: true,
-    compositionLoadingProgress: false 
+    compositionLoadingProgress: false
 }
 ```
 
@@ -317,7 +326,7 @@ Path name of application on the server which permalink points to.
 
 **shortenUrl**
 
-By default tinyurl is used, but user provided function in config.shortenUrl can be used. Example: 
+By default tinyurl is used, but user provided function in config.shortenUrl can be used. Example:
 ```
 function(url) {
     return new Promise(function(resolve, reject){
@@ -340,7 +349,7 @@ String. Hashtag or any other text to append to title generated for sharing in so
 
 **senslog**
 
-Object containing senslog configuration. 
+Object containing senslog configuration.
 ```
 Example: {
         url: 'http://foodie.lesprojekt.cz:8080',
@@ -354,12 +363,12 @@ Example: {
 
 **crossfilterable_layers**
 
-_DEPRECATED_. Array of layers to be crossfilterable. Each element is an object which contains layer indexes and feature property to group/count the features. Example: 
+_DEPRECATED_. Array of layers to be crossfilterable. Each element is an object which contains layer indexes and feature property to group/count the features. Example:
 ```
 [{
     layer_ix: 1,
     attributes: ["http://gis.zcu.cz/poi#category_osm"]
-}] 
+}]
 ```
 
 **locationButtonVisible**
