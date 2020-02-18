@@ -306,6 +306,9 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
 
 Possible values: 'fullscreen', 'container'. Default 'fullscreen'.
 
+**sidebarClosed**
+Boolean parameter to specify whether sidebar should be openend or closed on start
+
 **useIsolatedBootstrap**
 
 Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].
