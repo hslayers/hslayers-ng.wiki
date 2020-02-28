@@ -264,6 +264,18 @@ Hide all GUI elements leaving only the map itself.
 
 String. Set this to 'md' to use Material Design instead of Bootstrap.
 
+**Theme**
+
+Object. In case of Bootstrap design there is a possibilty to default your own style of some components (sidebar only atm).
+
+`    theme: {`
+        `sidebar: {`
+            `background:'your-color',`
+            `itemColor: 'your-color',`
+            `activeItemColor: 'your-color'   `
+        `}`
+    `},`
+
 **draggable_windows**
 
 Boolean parameter to specify if panels can be dragged out of sidepanel.
