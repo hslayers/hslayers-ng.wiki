@@ -72,9 +72,6 @@ module.value('config', {
 module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
     /* The order of function parameters must match the array of component names above */
     function($scope, Core, $compile, hsmap) {
-        /* Core component is responsible for bootstrapping the application and managing top level interface such as panels and toolbar */
-        $scope.Core = Core;
-
         /* We can listen to event emited by components such as layer manager and hide a layer which was added by code or by user for example*/
         $scope.$on('layermanager.updated', function(data, layer) {
             if (layer.get('base') != true && layer.get('always_visible') != true) {
