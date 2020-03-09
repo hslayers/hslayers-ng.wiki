@@ -1,6 +1,6 @@
 If you are creating your own app.js and not using the provided bundled one, the source will need to be compiled using webpack.
 
-Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not polute the container application with boostrap styles. Execute the following comand in terminal:
+Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not pollute the container application with boostrap styles. Execute the following comand in terminal:
 
 `node node_modules/hslayers-ng/scripts/bootstrap-isolate.js`
 
@@ -62,8 +62,11 @@ module.value('config', {
         center: transform([6.1319, 49.6116], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
         zoom: 13,
         units: "m"
-    })
-});
+    }),
+    panelsEnabled: {
+       composition_browser: false,
+       permalink: false
+    });
 
 /* The main code which does extra things apart from HsLayers components is located in the controller function below*/
 module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
@@ -78,11 +81,6 @@ module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
                 layer.setVisible(true);
             }
         });
-
-        /* To hide certain panels even if they are loaded as a dependency to other component use panelEnabled function */
-        Core.panelEnabled('compositions', false);
-        Core.panelEnabled('permalink', false);
-
     }
 ]);
 
