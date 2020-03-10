@@ -264,17 +264,21 @@ Hide all GUI elements leaving only the map itself.
 
 String. Set this to 'md' to use Material Design instead of Bootstrap.
 
-**Theme**
+**theme**
 
-Object. In case of Bootstrap design there is a possibilty to default your own style of some components (sidebar only atm).
+_Version added: 1.13.0_
 
-`    theme: {`
-        `sidebar: {`
-            `background:'your-color',`
-            `itemColor: 'your-color',`
-            `activeItemColor: 'your-color'   `
-        `}`
-    `},`
+Object. In case of Bootstrap design there is a possibility to define custom style of some components (only sidebar at the moment).
+
+```
+theme: {
+    sidebar: {
+        background:'your-color',
+        itemColor: 'your-color',
+        activeItemColor: 'your-color'
+    }
+}
+```
 
 **draggable_windows**
 
@@ -319,7 +323,10 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
 Possible values: 'fullscreen', 'container'. Default 'fullscreen'.
 
 **sidebarClosed**
-Boolean parameter to specify whether sidebar should be openend or closed on start
+
+_Version added: 1.12.0_
+
+Boolean Parameter to specify whether sidebar should be opened or closed on startup
 
 **useIsolatedBootstrap**
 
