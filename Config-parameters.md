@@ -203,7 +203,10 @@ URL or path of status manager. Usually it is on the same server and then '/wwwli
 ## Datasources
 
 **allowAddExternalDatasets**
-Setting for allowing adding of user provided wms, vector file or other data to map. Is used to control display of OWS panel in addLayers module. Previously this was set using Core.singleDatasources property which is deprecated.
+
+_Version added: 1.14.0_
+
+Boolean. Default: true. Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.
 
 **connectTypes**
 
