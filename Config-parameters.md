@@ -399,6 +399,10 @@ _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object w
 }]
 ```
 
+**defaultDrawLayerPath**
+
+Default layer path (container) for newly added drawing layers
+
 **locationButtonVisible**
 
 Boolean. Show or hide geolocation button on map.
