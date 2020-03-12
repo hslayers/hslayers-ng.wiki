@@ -401,7 +401,9 @@ _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object w
 
 **defaultDrawLayerPath**
 
-Default layer path (container) for newly added drawing layers
+_Version added: 1.14.0_
+
+Default layer path (container) for newly added drawing layers.
 
 **locationButtonVisible**
 
