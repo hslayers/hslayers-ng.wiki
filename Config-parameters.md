@@ -427,3 +427,5 @@ Whether to use proxy or not. Might be useful in Cordova apps, where proxying is 
 **proxyPrefix**
 url to use for proxy. By default it's "/cgi-bin/hsproxy.cgi?", in which case url=... parameter is added to the get request.
 If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/"
+
+**inlineLegend **
