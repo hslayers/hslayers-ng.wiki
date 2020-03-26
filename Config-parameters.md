@@ -429,3 +429,4 @@ url to use for proxy. By default it's "/cgi-bin/hsproxy.cgi?", in which case url
 If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/"
 
 **inlineLegend **
+When set to false the legend is not displayed in layer editor. Default: false
