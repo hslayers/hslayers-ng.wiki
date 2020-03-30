@@ -248,6 +248,24 @@ Boolean parameter to specify, that datasets must not be allowed to be added to m
 
 ## GUI
 
+**componentsEnabled**
+
+_Version added: 1.15.0_
+
+Object. Allows to display/hide individual GUI components.
+```
+{
+    guiOverlay: Boolean, //all GUI components at once
+    sidebar: Boolean, //sidebar with UI panels. Visible panels can be set with panelsEnabled object
+    toolbar: Boolean, //all toolbars at once: draw, search and measure
+    drawToolbar: Boolean, //toolbar to draw/edit features
+    searchToolbar: Boolean, //toolbar with search field
+    measureToolbar: Boolean, //toolbar to measure distances/areas
+    geolocationButton: Boolean, //button which allows to geolocate the user and optionally follow his/her position
+    mapControls: Boolean //buttons to zoom in/out and the scale
+}
+```
+
 **createExtraMenu**
 
 A function which manipulates sidebar items and creates extra menu items by using AngularJS $compile function. Example:
@@ -264,7 +282,7 @@ function ($compile, $scope, element) {
 
 **pureMap**
 
-Hide all GUI elements leaving only the map itself.
+Hide all GUI elements leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.
 
 **design**
 
@@ -289,6 +307,11 @@ theme: {
 **draggable_windows**
 
 Boolean parameter to specify if panels can be dragged out of sidepanel.
+
+**locationButtonVisible**
+
+_DEPRECATED_.
+Boolean. Show or hide geolocation button on map. This parameter is deprecated. Use `componentsEnabled.geolocationButton` parameter instead.
 
 **importCss**
 
@@ -404,10 +427,6 @@ _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object w
 _Version added: 1.14.0_
 
 Default layer path (container) for newly added drawing layers.
-
-**locationButtonVisible**
-
-Boolean. Show or hide geolocation button on map.
 
 **queryPoint**
 
