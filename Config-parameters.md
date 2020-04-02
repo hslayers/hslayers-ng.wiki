@@ -216,6 +216,13 @@ Array of possible dataset types in own panel. Default value is `["", "WMS", "KML
 Array of datasource catalogues which are used in Datasource explorer panel. Example:
 ```
 [
+     {
+        title: "Layman",
+        url: `${window.location.protocol}//${window.location.hostname}/layman/client`,
+        user: 'browser',
+        type: "layman",
+        liferayProtocol: 'http'
+    },
     {
         title: "Datasets",
         url: "http://otn-dev.intrasoft-intl.com/otnServices-1.0/platform/ckanservices/datasets",
