@@ -302,7 +302,7 @@ _Version added: 1.13.0_
 Object. In case of Bootstrap design there is a possibility to define custom style of some components (only sidebar at the moment).
 
 ```
-theme: {
+{
     sidebar: {
         background:'your-color',
         itemColor: 'your-color',
