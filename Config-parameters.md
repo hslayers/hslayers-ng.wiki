@@ -228,7 +228,8 @@ Array of datasource catalogues which are used in Datasource explorer panel. Exam
         url: "http://otn-dev.intrasoft-intl.com/otnServices-1.0/platform/ckanservices/datasets",
         language: 'eng',
         type: "ckan",
-        download: true
+        download: true,
+        paging: {itemsPerPage: 10}
     }, {
         title: "Services",
         url: "http://cat.ccss.cz/csw/",
@@ -247,6 +248,8 @@ Array of datasource catalogues which are used in Datasource explorer panel. Exam
 
 **dsPaging**
 
+_DEPRECATED_ since 1.15.2.
+Use datasource endpoints paging.itemsPerPage property.
 How many items to display in dataset list.
 
 **dss_disallow_add**
