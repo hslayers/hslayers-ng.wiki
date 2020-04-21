@@ -348,6 +348,8 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
     draw: false,
     datasource_selector: true,
     layermanager: true,
+    legend: true,
+    info: true,
     print: true,
     saveMap: true,
     language: true,
@@ -411,13 +413,14 @@ String. Hashtag or any other text to append to title generated for sharing in so
 **senslog**
 
 Object containing senslog configuration.
+Example:
 ```
-Example: {
-        url: 'http://foodie.lesprojekt.cz:8080',
-        user_id: 6, //Needed for senslogOT
-        group: 'test', //Needed for MapLogOT
-        user: 'test' //Needed for MapLogOT
-    }
+{
+    url: 'http://foodie.lesprojekt.cz:8080',
+    user_id: 6, //Needed for senslogOT
+    group: 'test', //Needed for MapLogOT
+    user: 'test' //Needed for MapLogOT
+}
 ```
 
 ## Other
