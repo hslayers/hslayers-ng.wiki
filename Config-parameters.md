@@ -272,7 +272,7 @@ Object. Allows to display/hide individual GUI components.
     searchToolbar: Boolean, //toolbar with search field
     measureToolbar: Boolean, //toolbar to measure distances/areas
     geolocationButton: Boolean, //button which allows to geolocate the user and optionally follow his/her position
-    defaultViewButton: Boolean, //Button to zoom and pan to initial extent
+    defaultViewButton: Boolean, //button to zoom and pan to an initial extent
     mapControls: Boolean //buttons to zoom in/out and the scale
 }
 ```
