@@ -8,9 +8,6 @@ Expose panelVisible function:
 $scope.panelVisible = layoutService.panelVisible;
 ```
 
-
-$scope.panelVisible = layoutService.panelVisible;
-
 ``` 
 $scope.$on("scope_loaded", function (event, args) {`
             `if (args == 'Sidebar') {`
