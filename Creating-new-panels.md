@@ -1,5 +1,6 @@
 inject 'hs.layout.service' in app.js controller as layoutService 
 and 'hs.sidebar.service' as sidebarService
+Optionally inject also 'gettext' module if you want the button to be translated
 
 Expose panelVisible function:
 
