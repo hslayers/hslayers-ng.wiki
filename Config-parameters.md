@@ -57,14 +57,14 @@ new ol.View({
 
 Override list of OpenLayers controls to use on the map.
 
-**zoomWithModifierKey**
+**zoomWithModifierKeyOnly**
 
 _Version added: 1.12.0_
 
 _OPTIONAL_ Boolean.
 
 - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.
-- false: default. No additional key is required. Map zooms on mouse-scroll event only.
+- false: default. No additional key is required. Map zooms on sole mouse-scroll event.
 
 ## Layer Manager
 
