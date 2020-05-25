@@ -21,7 +21,7 @@ Create new directory for your app, eg. 'first-app', navigate to it and run the f
 
 Create empty html page and include the bundle script file in your html head
 
-```<script src="node_modules/hslayers-ng/dist/hslayers-ng.js"></script>```
+```<script src="node_modules/hslayers-ng/dist/hslayers-ng.main.js"></script>```
 
 ### Configure the application
 
@@ -72,19 +72,19 @@ Now browse to the app at `http://localhost:8000/`. You can see a live example of
 
 #### Custom config entry module
 To have more customization options which require programming you can also write your own entry module which in this example is named app.js, but can have any other file name. 
-App.js file is where you specify which hslayers modules will be loaded for your speciffic 
+app.js file is where you specify which HSLayers modules will be loaded for your specific 
 application, which map layers will be displayed and other configuration parameters. 
 You can also write some startup code here to load a map service, open some initial panels etc.
 
 Some example html files are provided in https://github.com/hslayers/examples repository. The template app.js uses 
 png icons for layer groups which are included in https://github.com/hslayers/examples/tree/master/full directory.
 
-Hslayers exposes Openlayers as global 'ol' variable and 'angular', which are used in defining modules, layers and configuration.
+HSLayers exposes OpenLayers as global 'ol' variable and 'angular', which are used in defining modules, layers and configuration.
 
 Following example uses html:
 
 ```
- <script src="node_modules/hslayers-ng/dist/hslayers-ng.js"></script>
+ <script src="node_modules/hslayers-ng/dist/hslayers-ng.main.js"></script>
  <script src="app.js"></script>
  <div hs ng-app="hs" ng-controller="Main" style="position: relative;"></div>
 ```
@@ -157,7 +157,7 @@ module.controller('Main', ['$scope', 'Core', 'hs.compositions.service_parser', '
 ]);
 ```
 
-For webpack bundling instructions see: https://github.com/hslayers/hslayers-ng/wiki/Building-with-webpack
+For webpack bundling instructions see: [[Building-with-webpack]]
 
 ### Proxy
 
@@ -195,7 +195,7 @@ If you are using nginx, see [HsProxy configuration with uwsgi](Hsproxy-configura
 
 ### Run the Application
 
-If you dont plan to develop hslayers-ng, dont want to run tests and and server files through npm managed 
+If you dont plan to develop hslayers-ng, don't want to run tests and server files through npm managed 
 http server, then you can skip all the following `npm` related steps.
 
 We have preconfigured the project with a simple development web server, but you can always use a different web server.  
