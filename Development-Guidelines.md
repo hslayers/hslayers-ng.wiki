@@ -86,10 +86,17 @@ See also: #456, #789
 Currently, HSLayers-NG depends on quite some large general-purpose libraries, which tend to influence each other. For this reason, try to omit future use of jQuery and Bootstrap, as we are trying to eliminate them from our dependency tree.
 
 ***
-## Npm publishing
+## GitHub releasing and NPM publishing
 
-The easy way of doing it is to use release-it which is also included in devDependencies. Just run:
+The easy way of making a new public release is to use release-it which is also included in devDependencies. In order to automatically create a release with bundled files as assets on GitHub, you must provide a GitHub access token first.
 
-`release-it`
+Copy `.env.example` file and rename it to `.env`. Then obtain a GitHub access token as described [here](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) and fill it in the `.env` file.
 
+Then just run:
+
+`npm run release`
+
+Without further settings, this will create new release on GitHub and publish the new version to [npm](https://www.npmjs.com/package/hslayers-ng).
+
+***
 If you want to develop hslayers-ng and have a project which uses hslayers-ng at the same time, do a symlink to you local hslayers repository. Execute `npm link` inside hslayers-ng directory and then `npm link hslayers-ng` inside your projects directory. See [[Set up a dev environment]] for more dev tips.
