@@ -209,19 +209,7 @@ Now browse to the app at `http://localhost:8000/`.
 
 
 ### Running Unit Tests
-
-The hslayers-ng app comes preconfigured with unit tests. These are written in
-[Jasmine][jasmine], which we run with the [Karma Test Runner][karma]. We provide a Karma
-configuration file to run them.
-
-* the configuration is found at `test/karma.conf.js`
-* the unit tests are found in `test/unit/` and also in components directories.
-
-The easiest way to run the unit tests is to use the supplied npm script:
-
-```
-npm test
-```
+See [[Testing]].
 
 ## Translating
 Run 
