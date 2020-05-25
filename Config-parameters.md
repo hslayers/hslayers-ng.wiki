@@ -57,14 +57,14 @@ new ol.View({
 
 Override list of OpenLayers controls to use on the map.
 
-**zoomWithModifierKey**
+**zoomWithModifierKeyOnly**
 
 _Version added: 1.12.0_
 
 _OPTIONAL_ Boolean.
 
 - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.
-- false: default. No additional key is required. Map zooms on mouse-scroll event only.
+- false: default. No additional key is required. Map zooms on sole mouse-scroll event.
 
 ## Layer Manager
 
@@ -202,6 +202,12 @@ URL or path of status manager. Usually it is on the same server and then '/wwwli
 
 ## Datasources
 
+**allowAddExternalDatasets**
+
+_Version added: 1.14.0_
+
+Boolean. Default: true. Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.
+
 **connectTypes**
 
 Array of possible dataset types in own panel. Default value is `["", "WMS", "KML", "GeoJSON"]`.
@@ -210,12 +216,20 @@ Array of possible dataset types in own panel. Default value is `["", "WMS", "KML
 Array of datasource catalogues which are used in Datasource explorer panel. Example:
 ```
 [
+     {
+        title: "Layman",
+        url: `${window.location.protocol}//${window.location.hostname}/layman/client`,
+        user: 'browser',
+        type: "layman",
+        liferayProtocol: 'http'
+    },
     {
         title: "Datasets",
         url: "http://otn-dev.intrasoft-intl.com/otnServices-1.0/platform/ckanservices/datasets",
         language: 'eng',
         type: "ckan",
-        download: true
+        download: true,
+        paging: {itemsPerPage: 10}
     }, {
         title: "Services",
         url: "http://cat.ccss.cz/csw/",
@@ -234,6 +248,8 @@ Array of datasource catalogues which are used in Datasource explorer panel. Exam
 
 **dsPaging**
 
+_DEPRECATED_ since 1.15.2.
+Use datasource endpoints paging.itemsPerPage property.
 How many items to display in dataset list.
 
 **dss_disallow_add**
@@ -241,6 +257,25 @@ How many items to display in dataset list.
 Boolean parameter to specify, that datasets must not be allowed to be added to map.
 
 ## GUI
+
+**componentsEnabled**
+
+_Version added: 1.15.0_
+
+Object. Allows to display/hide individual GUI components.
+```
+{
+    guiOverlay: Boolean, //all GUI components at once
+    sidebar: Boolean, //sidebar with UI panels. Visible panels can be set with panelsEnabled object
+    toolbar: Boolean, //all toolbars at once: draw, search and measure
+    drawToolbar: Boolean, //toolbar to draw/edit features
+    searchToolbar: Boolean, //toolbar with search field
+    measureToolbar: Boolean, //toolbar to measure distances/areas
+    geolocationButton: Boolean, //button which allows to geolocate the user and optionally follow his/her position
+    defaultViewButton: Boolean, //button to zoom and pan to an initial extent
+    mapControls: Boolean //buttons to zoom in/out and the scale
+}
+```
 
 **createExtraMenu**
 
@@ -258,15 +293,36 @@ function ($compile, $scope, element) {
 
 **pureMap**
 
-Hide all GUI elements leaving only the map itself.
+Hide all GUI elements leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.
 
 **design**
 
 String. Set this to 'md' to use Material Design instead of Bootstrap.
 
+**theme**
+
+_Version added: 1.13.0_
+
+Object. In case of Bootstrap design there is a possibility to define custom style of some components (only sidebar at the moment).
+
+```
+{
+    sidebar: {
+        background:'your-color',
+        itemColor: 'your-color',
+        activeItemColor: 'your-color'
+    }
+}
+```
+
 **draggable_windows**
 
 Boolean parameter to specify if panels can be dragged out of sidepanel.
+
+**locationButtonVisible**
+
+_DEPRECATED_.
+Boolean. Show or hide geolocation button on map. This parameter is deprecated. Use `componentsEnabled.geolocationButton` parameter instead.
 
 **importCss**
 
@@ -293,6 +349,8 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
     draw: false,
     datasource_selector: true,
     layermanager: true,
+    legend: true,
+    info: true,
     print: true,
     saveMap: true,
     language: true,
@@ -305,6 +363,12 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
 **sizeMode**
 
 Possible values: 'fullscreen', 'container'. Default 'fullscreen'.
+
+**sidebarClosed**
+
+_Version added: 1.12.0_
+
+Boolean Parameter to specify whether sidebar should be opened or closed on startup
 
 **useIsolatedBootstrap**
 
@@ -350,13 +414,14 @@ String. Hashtag or any other text to append to title generated for sharing in so
 **senslog**
 
 Object containing senslog configuration.
+Example:
 ```
-Example: {
-        url: 'http://foodie.lesprojekt.cz:8080',
-        user_id: 6, //Needed for senslogOT
-        group: 'test', //Needed for MapLogOT
-        user: 'test' //Needed for MapLogOT
-    }
+{
+    url: 'http://foodie.lesprojekt.cz:8080',
+    user_id: 6, //Needed for senslogOT
+    group: 'test', //Needed for MapLogOT
+    user: 'test' //Needed for MapLogOT
+}
 ```
 
 ## Other
@@ -371,9 +436,11 @@ _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object w
 }]
 ```
 
-**locationButtonVisible**
+**defaultDrawLayerPath**
 
-Boolean. Show or hide geolocation button on map.
+_Version added: 1.14.0_
+
+Default layer path (container) for newly added drawing layers.
 
 **queryPoint**
 
@@ -393,3 +460,6 @@ Whether to use proxy or not. Might be useful in Cordova apps, where proxying is 
 **proxyPrefix**
 url to use for proxy. By default it's "/cgi-bin/hsproxy.cgi?", in which case url=... parameter is added to the get request.
 If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/"
+
+**inlineLegend**
+When set to false the legend is not displayed in layer editor. Default: false

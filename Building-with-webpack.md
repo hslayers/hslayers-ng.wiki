@@ -1,6 +1,6 @@
 If you are creating your own app.js and not using the provided bundled one, the source will need to be compiled using webpack.
 
-Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not polute the container application with boostrap styles. Execute the following comand in terminal:
+Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not pollute the container application with boostrap styles. Execute the following comand in terminal:
 
 `node node_modules/hslayers-ng/scripts/bootstrap-isolate.js`
 
@@ -62,27 +62,22 @@ module.value('config', {
         center: transform([6.1319, 49.6116], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
         zoom: 13,
         units: "m"
-    })
-});
+    }),
+    panelsEnabled: {
+       composition_browser: false,
+       permalink: false
+    });
 
 /* The main code which does extra things apart from HsLayers components is located in the controller function below*/
 module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
     /* The order of function parameters must match the array of component names above */
     function($scope, Core, $compile, hsmap) {
-        /* Core component is responsible for bootstrapping the application and managing top level interface such as panels and toolbar */
-        $scope.Core = Core;
-
         /* We can listen to event emited by components such as layer manager and hide a layer which was added by code or by user for example*/
         $scope.$on('layermanager.updated', function(data, layer) {
             if (layer.get('base') != true && layer.get('always_visible') != true) {
                 layer.setVisible(true);
             }
         });
-
-        /* To hide certain panels even if they are loaded as a dependency to other component use panelEnabled function */
-        Core.panelEnabled('compositions', false);
-        Core.panelEnabled('permalink', false);
-
     }
 ]);
 
