@@ -442,6 +442,15 @@ _Version added: 1.14.0_
 
 Default layer path (container) for newly added drawing layers.
 
+**popUpDisplay**
+
+_Version added: 1.23.0_
+
+String. When the feature pop-ups should be displayed.
+* 'hover' - whenever mouse hovers the feature
+* 'click' - when user clicks on the feature
+* 'none' - no pop-ups ever. Default
+
 **queryPoint**
 
 How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'
