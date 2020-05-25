@@ -22,8 +22,10 @@ Check out the examples to get an idea:
 
 7. [Development Guidelines](Development-Guidelines)
 
-8. [Composition JSON schema description](Composition-schema)
+8. [Testing](Testing)
 
-9. [How to create a new custom component in HSLayers NG](Creating-a-custom-component)
+9. [Composition JSON schema description](Composition-schema)
 
-10. [HSProxy configuration](Hsproxy-configuration)
+10. [How to create a new custom component in HSLayers NG](Creating-a-custom-component)
+
+11. [HSProxy configuration](Hsproxy-configuration)
