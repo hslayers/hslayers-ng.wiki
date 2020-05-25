@@ -1,11 +1,11 @@
 If you are creating your own app.js and not using the provided bundled one, the source will need to be compiled using webpack.
 
-Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not pollute the container application with boostrap styles. Execute the following comand in terminal:
+Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not pollute the container application with Bootstrap styles. Execute the following command in terminal:
 
 `node node_modules/hslayers-ng/scripts/bootstrap-isolate.js`
 
 
-Example webpack configuration files are provided at https://github.com/hslayers/examples/tree/webpack/full :
+Example webpack configuration files are provided at https://github.com/hslayers/examples/tree/webpack/full .
 
 ```
 import 'toolbar.module';
@@ -86,3 +86,9 @@ module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
 To build execute in terminal:
 
 `webpack --config webpack.dev.js --progress`
+
+if webpack is installed globally or
+
+`npx webpack --config webpack.dev.js --progress`
+
+if webpack is your devDependency.
