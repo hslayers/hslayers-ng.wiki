@@ -86,8 +86,24 @@ See also: #456, #789
 Currently, HSLayers-NG depends on quite some large general-purpose libraries, which tend to influence each other. For this reason, try to omit future use of jQuery and Bootstrap, as we are trying to eliminate them from our dependency tree.
 
 ***
-## GitHub releasing and NPM publishing
+## Release workflow
+We make public releases to GitHub and [npm](https://www.npmjs.com/package/hslayers-ng).
 
+### Before releasing
+If there is a demand for a new release, the **developer** then
+1. provides a complete list of changes for the new release
+2. creates a Pull request from `develop` to `master`
+3. notifies one of the testers about it
+
+The **tester** then
+1. creates a ticket with list of features for testing in Trello (as a check-list)
+2. does the actual testing – see [[Testing]]
+3. moves the Trello ticket to "Done"
+4. approves the Pull request
+
+Either of those can make the actual public release then.
+
+### Creating the release
 The easy way of making a new public release is to use release-it which is also included in devDependencies. In order to automatically create a release with bundled files as assets on GitHub, you must provide a GitHub access token first.
 
 Copy `.env.example` file and rename it to `.env`. Then obtain a GitHub access token as described [here](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line) and fill it in the `.env` file.
@@ -96,7 +112,12 @@ Then just run:
 
 `npm run release`
 
-Without further settings, this will create new release on GitHub and publish the new version to [npm](https://www.npmjs.com/package/hslayers-ng).
+Note: never forget to run `npm run build` or similar command before release!
+
+Without further settings, this will create new release on GitHub and publish the new version in npm.
+
+### After releasing
+When the changes goes public, the **tester** makes a fresh install of hslayers-ng from npm and checks that everything works as expected.
 
 ***
 If you want to develop hslayers-ng and have a project which uses hslayers-ng at the same time, do a symlink to you local hslayers repository. Execute `npm link` inside hslayers-ng directory and then `npm link hslayers-ng` inside your projects directory. See [[Set up a dev environment]] for more dev tips.
