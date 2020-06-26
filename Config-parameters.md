@@ -338,7 +338,7 @@ Dictionary for overriding of side panel widths for each of the main components. 
 }
 ```
 
-**panelsEnabled**
+**<a name="panelsenabled"></a>panelsEnabled**
 
 Dictionary for overriding panel visibility. If module is loaded, then panel is visible by default:
 ```
