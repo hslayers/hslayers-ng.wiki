@@ -266,7 +266,7 @@ Object. Allows to display/hide individual GUI components.
 ```
 {
     guiOverlay: Boolean, //all GUI components at once
-    sidebar: Boolean, //sidebar with UI panels. Visible panels can be set with [panelsEnabled](#panelsenabled) object
+    sidebar: Boolean, //sidebar with UI panels. Visible panels can be set with panelsEnabled object
     toolbar: Boolean, //all toolbars at once: draw, search and measure
     drawToolbar: Boolean, //toolbar to draw/edit features
     searchToolbar: Boolean, //toolbar with search field
