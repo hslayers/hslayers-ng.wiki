@@ -352,11 +352,13 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
     legend: true,
     info: true,
     print: true,
+    routing: false,
     saveMap: true,
     language: true,
     permalink: true,
     feature_crossfilter: true,
-    compositionLoadingProgress: false
+    compositionLoadingProgress: false,
+    tracking: false
 }
 ```
 
