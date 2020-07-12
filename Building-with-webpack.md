@@ -18,8 +18,8 @@ import 'info.module';
 import 'datasource-selector.module';
 import 'sidebar.module';
 import 'add-layers.module';
-import { Tile, Group } from 'ol/layer';
-import { TileWMS, WMTS, OSM, XYZ } from 'ol/source';
+import {Tile, Group} from 'ol/layer';
+import {TileWMS, WMTS, OSM, XYZ} from 'ol/source';
 import {ImageWMS, ImageArcGISRest} from 'ol/source';
 import View from 'ol/View';
 import {transform, transformExtent} from 'ol/proj';
@@ -29,26 +29,26 @@ var module = angular.module('hs', [
     'hs.query',
     'hs.print',
     ...
-    //**  List of Hslayers components
+    //**  List of HsLayers-ng components
 ]);
 
 /* Here goes code to modify the UI for extra functionality */
 module.directive(
-    'hs', [
-        'config', 'Core',
-        function(config, Core) {
+    'hs',
+        (HsCore) => {
+            'ngInject';
             return {
-                /* A different layout of the application can be achieved by changing the main template*/
-                template: Core.hslayersNgTemplate,
+                /* A different layout of the application can be achieved by changing the main template */
+                template: HsCore.hslayersNgTemplate,
                 link: function(scope, element) {
-                    Core.fullScreenMap(element);
+                    HsCore.fullScreenMap(element);
                 }
             };
         }
-    ]);
+    );
 
 /* Here goes configuration of layers, viewport and HsLayers components */
-module.value('config', {
+module.value('HsConfig', {
     /* Here goes layer definitions which can be ordinary OL layers with extra parameters which are interpreted by HsLayers or some special layer types which are unique to HsLayers */
     default_layers: [
         new Tile({
@@ -69,9 +69,8 @@ module.value('config', {
     });
 
 /* The main code which does extra things apart from HsLayers components is located in the controller function below*/
-module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
-    /* The order of function parameters must match the array of component names above */
-    function($scope, Core, $compile, hsmap) {
+module.controller('Main',
+    function($scope, $compile, HsMapService) {
         /* We can listen to event emited by components such as layer manager and hide a layer which was added by code or by user for example*/
         $scope.$on('layermanager.updated', function(data, layer) {
             if (layer.get('base') != true && layer.get('always_visible') != true) {
@@ -79,7 +78,7 @@ module.controller('Main', ['$scope', 'Core', '$compile', 'hs.map.service',
             }
         });
     }
-]);
+);
 
 ```
 
