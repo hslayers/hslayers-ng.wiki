@@ -8,7 +8,9 @@ Check out the examples to get an idea:
 * http://sdi4apps.eu/spoi/
 
 ## Before You Start
-HSLayers-NG is built on top of two major things: [OpenLayers](openlayers.org) library and [AngularJS](angularjs.org) framework. So in order to work with HSLayers you should have some understanding of both.
+**This page describes how to create a HSLayers-NG based application with hslayers-ng 2.0 and newer. For a guide for older, but still supported version 1.x see [[Getting started (for HSLayers NG 1.x)]].**
+
+HSLayers-NG is built on top of two major things: [OpenLayers](openlayers.org) library and [Angular](angular.io) framework. So in order to work with HSLayers-NG you should have some understanding of both.
 OpenLayers has a nice [tutorial workshop](https://openlayers.org/workshop/) to start with.
 
 ## Create your first HSLayers-NG application
@@ -60,7 +62,7 @@ It returns a JSON object that describes the application's looks, behaviour and d
 That is it. Now you can finish creating the app by including the map DIV container in your html. Place it where the map should appear.
 
 ```
-<div hs ng-app="hs" ng-controller="Main" style="position: relative;"></div>
+<hs ng-controller="Main" style="position: relative;"></hs>
 ```
 
 Now you can deploy your application through any web server. If you want to try locally you can use simple web server provided by the npm package [http-server](https://www.npmjs.com/package/http-server) by running
@@ -71,12 +73,12 @@ Now browse to the app at `http://localhost:8000/`. You can see a live example of
 
 
 #### Custom config entry module
-To have more customization options which require programming you can also write your own entry module which in this example is named app.js, but can have any other file name. 
-app.js file is where you specify which HSLayers modules will be loaded for your specific 
+To have more customization options which require programming you can also write your own entry module which in this example is named app-js.ts, but can have any other file name. 
+app-js.ts file is where you specify which HSLayers modules will be loaded for your specific 
 application, which map layers will be displayed and other configuration parameters. 
 You can also write some startup code here to load a map service, open some initial panels etc.
 
-Some example html files are provided in https://github.com/hslayers/examples repository. The template app.js uses 
+Some example html files are provided in https://github.com/hslayers/examples repository. The template app-js.ts uses 
 png icons for layer groups which are included in https://github.com/hslayers/examples/tree/master/full directory.
 
 HSLayers exposes OpenLayers as global 'ol' variable and 'angular', which are used in defining modules, layers and configuration.
@@ -86,13 +88,13 @@ Following example uses html:
 ```
  <script src="node_modules/hslayers-ng/dist/hslayers-ng.main.js"></script>
  <script src="app.js"></script>
- <div hs ng-app="hs" ng-controller="Main" style="position: relative;"></div>
+ <hs ng-controller="Main" style="position: relative;"></hs>
 ```
 
-And app.js with explanations:
+And app-js.ts with explanations:
 
 ```
-var module = angular.module('hs', [
+angular.module('hs', [
     'hs.sidebar',
     'hs.toolbar',
     'hs.layermanager',
@@ -106,55 +108,52 @@ var module = angular.module('hs', [
     'gettext',
     'hs.compositions',
     'hs.info'
-]);
-
-module.directive('hs', ['config', 'Core', function (config, Core) {
+])
+.directive('hs', (HsCore) => {
+    'ngInject';
     return {
-        template: Core.hslayersNgTemplate,
+        template: HsCore.hslayersNgTemplate,
         link: function (scope, element) {
-            Core.fullScreenMap(element);
+            HsCore.fullScreenMap(element);
         }
     };
-}]);
-
-module.value('config', {
+})
+.value('HsConfig', {
     open_lm_after_comp_loaded: true,
     layer_order: '-position',
     box_layers: [
-        new ol.layer.Group({
+        new Group({
             'img': 'osm.png',
             title: 'Base layer',
             layers: [
-                new ol.layer.Tile({
-                    source: new ol.source.OSM(),
+                new Tile({
+                    source: new OSM(),
                     title: "OpenStreetMap",
                     base: true,
                     visible: true,
                     removable: false
                 }),
-                new ol.layer.Tile({
+                new Tile({
                     title: "OpenCycleMap",
                     visible: false,
                     base: true,
-                    source: new ol.source.OSM({
+                    source: new OSM({
                         url: 'http://{a-c}.tile.opencyclemap.org/cycle/{z}/{x}/{y}.png'
                     })
                 })
             ],
         })
     ],
-    default_view: new ol.View({
-        center: ol.proj.transform([17.474129, 52.574000], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
+    default_view: new View({
+        center: fromLonLat([17.474129, 52.574000]),
         zoom: 4,
         units: "m"
     })
+})
+.controller('Main', function ($scope, HsCompositionParserService, HsConfig, HsLayoutService) {
+    'ngInject';
+    layoutService.sidebarRight = false;
 });
-
-module.controller('Main', ['$scope', 'Core', 'hs.compositions.service_parser', 'config', 'hs.layout.service',
-    function ($scope, Core, composition_parser, config, layoutService) {
-        layoutService.sidebarRight = false;
-    }
-]);
 ```
 
 For webpack bundling instructions see: [[Building-with-webpack]]
@@ -212,6 +211,8 @@ Now browse to the app at `http://localhost:8000/`.
 See [[Testing]].
 
 ## Translating
+**Warning: This part of the page is outdated**
+
 Run 
 ```
 grunt nggettext_extract
@@ -229,7 +230,7 @@ translations.js which contains the strings and also translating functionality is
 ```
 translations: hsl_path + 'examples/pilsen_traffic/translations' 
 ```
-## Updating AngularJS
+## Updating AngularJS and Angular
 
 You can update all dependencies by running:
 
