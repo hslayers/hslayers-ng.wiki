@@ -56,3 +56,9 @@ Many helper functions were present in the AngularJS, which are no longer availab
 * angular.merge(x, y) -> HsUtilsService.structuredClone(x, y)
 * angular.extend(x, y) -> x = {...x, ...y}
 * angular.element() -> ?
+
+## Rewrite all controllers to components
+Use named exports instead of default ones.
+
+## rewrite all services/providers to classes
+Use named exports instead of default ones.
