@@ -46,16 +46,18 @@ In order to successfully upgrade your HSLayers-NG application from version 1.x t
 
 ## Replacing AngularJS wrappers
 Many helper functions were present in the AngularJS, which are no longer available. Use following reference table to refactor.
-* angular.isArray(x) -> Array.isArray(x)
-* angular.isObject(x) -> HsUtilsService.isPOJO(x)
-* angular.isString(x) -> typeof x === 'string'
-* angular.isDefined(x) -> x !== undefined
-* angular.isUndefined(x) -> x === undefined
-* angular.forEach(x, () => {}) -> either x.forEach(() => {}) if x is array, or Object.entries(x).forEach(() => {}) if x is object
-* angular.toJson(x) => JSON.stringify(x)
-* angular.merge(x, y) -> HsUtilsService.structuredClone(x, y)
-* angular.extend(x, y) -> x = {...x, ...y}
-* angular.element() -> ?
+AngularJS | Angular
+--------- | -------
+`angular.isArray(x)` | `Array.isArray(x)`
+`angular.isObject(x)` | `HsUtilsService.isPOJO(x)`
+`angular.isString(x)` | `typeof x === 'string'`
+`angular.isDefined(x)` | `x !== undefined`
+`angular.isUndefined(x)` | `x === undefined`
+`angular.forEach(x, () => {})` | either `x.forEach(() => {})` if x is array, or `Object.entries(x).forEach(() => {})` if x is object
+`angular.toJson(x)` | `JSON.stringify(x)`
+`angular.merge(x, y)` | `HsUtilsService.structuredClone(x, y)`
+`angular.extend(x, y)` | `x = {...x, ...y}`
+`angular.element() `| ?
 
 ## Rewrite all controllers to components
 Use named exports instead of default ones.
