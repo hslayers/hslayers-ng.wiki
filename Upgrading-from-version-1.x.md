@@ -9,7 +9,7 @@ In order to successfully upgrade your HSLayers-NG application from version 1.x t
 4. rewrite all services/providers to classes
 5. upgrade hslayers-ng package
 6. rewrite module definitions
-7. rewrite components and services
+7. rewrite components, services and templates
 
 ## Introducing TypeScript
 * Install TypeScript and its loader as a devDependency of yours
@@ -62,5 +62,27 @@ AngularJS | Angular
 ## Rewrite all controllers to components
 Use named exports instead of default ones.
 
-## rewrite all services/providers to classes
+## Rewrite all services/providers to classes
 Use named exports instead of default ones.
+
+## Upgrade hslayers-ng package
+`npm i hslayers-ng@^2.0.0`
+
+## Rewrite module definitions
+...
+
+## Rewrite components, services and templates
+
+### Rewrite ng template syntax
+AngularJS | Angular
+--------- | -------
+`ng-class=` | `[ngClass]=`
+`ng-click=` | `(click)=`
+`ng-if=` | `*ngIf=`
+`ng-mouseleave=` | `(mouseleave)=`
+`ng-mouseover=` | `(mouseover)=`
+`ng-repeat='value in array'` | `*ngFor='let value of array'`
+`ng-show=` | `[hidden]=` with negated condition
+`translate` | `i18n` ?
+
+etc. See [https://angular.io/guide/ajs-quick-reference](https://angular.io/guide/ajs-quick-reference)
