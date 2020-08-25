@@ -83,6 +83,8 @@ AngularJS | Angular
 `ng-mouseover=` | `(mouseover)=`
 `ng-repeat='value in array'` | `*ngFor='let value of array'`
 `ng-show=` | `[hidden]=` with negated condition
+`data-target=` | `[attr.data-target]=` without curly braces
+`$index` | `let item of items; let i = index` and use `i`
 `translate` | `i18n` ?
 
 etc. See [https://angular.io/guide/ajs-quick-reference](https://angular.io/guide/ajs-quick-reference)
