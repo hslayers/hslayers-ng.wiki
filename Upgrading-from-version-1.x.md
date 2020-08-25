@@ -3,13 +3,34 @@ The version 1.x of HSLayers-NG was built using AngularJS framework. Version 2.x 
 In order to successfully upgrade your HSLayers-NG application from version 1.x to 2.x, you need to upgrade your AngularJS stuff to the new Angular. This pages provides a guide how to do it smoothly and painlessly.
 
 # Upgrade steps in recommended order
-1. add TypeScript
-2. replace AngularJS wrappers
-3. rewrite all controllers to components
-4. rewrite all services/providers to classes
+1. replace AngularJS wrappers
+2. rewrite all controllers to components
+3. rewrite all services/providers to classes
+4. add TypeScript
 5. upgrade hslayers-ng package
 6. rewrite module definitions
 7. rewrite components, services and templates
+
+## Replacing AngularJS wrappers
+Many helper functions were present in the AngularJS, which are no longer available. Use following reference table to refactor.
+AngularJS | Angular
+--------- | -------
+`angular.isArray(x)` | `Array.isArray(x)`
+`angular.isObject(x)` | `HsUtilsService.isPOJO(x)`
+`angular.isString(x)` | `typeof x === 'string'`
+`angular.isDefined(x)` | `x !== undefined`
+`angular.isUndefined(x)` | `x === undefined`
+`angular.forEach(x, () => {})` | either `x.forEach(() => {})` if x is array, or `Object.entries(x).forEach(() => {})` if x is object
+`angular.toJson(x)` | `JSON.stringify(x)`
+`angular.merge(x, y)` | `HsUtilsService.structuredClone(x, y)`
+`angular.extend(x, y)` | `x = {...x, ...y}`
+`angular.element() `| ?
+
+## Rewrite all controllers to components
+Use named exports instead of default ones.
+
+## Rewrite all services/providers to classes
+Use named exports instead of default ones.
 
 ## Introducing TypeScript
 * Install TypeScript and its loader as a devDependency of yours
@@ -44,29 +65,8 @@ In order to successfully upgrade your HSLayers-NG application from version 1.x t
 ```
 * Rename all your *.js files to *.ts
 
-## Replacing AngularJS wrappers
-Many helper functions were present in the AngularJS, which are no longer available. Use following reference table to refactor.
-AngularJS | Angular
---------- | -------
-`angular.isArray(x)` | `Array.isArray(x)`
-`angular.isObject(x)` | `HsUtilsService.isPOJO(x)`
-`angular.isString(x)` | `typeof x === 'string'`
-`angular.isDefined(x)` | `x !== undefined`
-`angular.isUndefined(x)` | `x === undefined`
-`angular.forEach(x, () => {})` | either `x.forEach(() => {})` if x is array, or `Object.entries(x).forEach(() => {})` if x is object
-`angular.toJson(x)` | `JSON.stringify(x)`
-`angular.merge(x, y)` | `HsUtilsService.structuredClone(x, y)`
-`angular.extend(x, y)` | `x = {...x, ...y}`
-`angular.element() `| ?
-
-## Rewrite all controllers to components
-Use named exports instead of default ones.
-
-## Rewrite all services/providers to classes
-Use named exports instead of default ones.
-
 ## Upgrade hslayers-ng package
-`npm i hslayers-ng@^2.0.0`
+`npm i hslayers-ng@^2.x`
 
 ## Rewrite module definitions
 ...
