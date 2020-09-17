@@ -23,6 +23,7 @@ AngularJS | Angular
 `angular.forEach(x, () => {})` | either `x.forEach(() => {})` if x is array, or `Object.entries(x).forEach(() => {})` if x is object
 `angular.toJson(x)` | `JSON.stringify(x)`
 `angular.merge(x, y)` | `HsUtilsService.structuredClone(x, y)`
+`angular.copy(x, y)` | `y = HsUtilsService.structuredClone(x)`
 `angular.extend(x, y)` | `x = {...x, ...y}`
 `angular.element() `| ?
 
