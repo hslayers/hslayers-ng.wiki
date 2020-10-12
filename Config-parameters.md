@@ -274,6 +274,7 @@ Object. Allows to display/hide individual GUI components.
     geolocationButton: Boolean, //button which allows to geolocate the user and optionally follow his/her position
     defaultViewButton: Boolean, //button to zoom and pan to an initial extent
     mapControls: Boolean //buttons to zoom in/out and the scale
+    basemapGallery: Boolean //Move basemaps liust into separate GUI component located in the map
 }
 ```
 
@@ -439,10 +440,16 @@ _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object w
 ```
 
 **defaultDrawLayerPath**
-
-_Version added: 1.14.0_
-
+mapInteractionsEnabled
+_Version added: 1.14.0_mapInteractionsEnabled
+mapInteractionsEnabled
 Default layer path (container) for newly added drawing layers.
+
+**preserveLastSketchPoint**
+
+_Version added: 2.4.0_
+
+Determines whether the last point of drawed(sketch) feature should be preserved or not. If yes minimum of 3 saved vertexes are necessary to finish drawing of polygon (2 otherwise)
 
 **popUpDisplay**
 
