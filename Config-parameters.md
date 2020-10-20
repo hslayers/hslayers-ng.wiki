@@ -213,7 +213,8 @@ Boolean. Default: true. Setting which allows adding of user provided WMS, vector
 Array of possible dataset types in own panel. Default value is `["", "WMS", "KML", "GeoJSON"]`.
 
 **datasources**
-Array of datasource catalogues which are used in Datasource explorer panel. Example:
+
+Array of datasource catalogues which are used in Datasource browser panel. Example:
 ```
 [
      {
@@ -292,13 +293,15 @@ function ($compile, $scope, element) {
 }
 ```
 
+**design**
+
+EXPERIMENTAL! String. Set this to 'md' to use Material Design instead of Bootstrap.
+
+**mapInteractionsEnabled**
+
 **pureMap**
 
 Hide all GUI elements leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.
-
-**design**
-
-String. Set this to 'md' to use Material Design instead of Bootstrap.
 
 **theme**
 
@@ -318,7 +321,7 @@ Object. In case of Bootstrap design there is a possibility to define custom styl
 
 **draggable_windows**
 
-Boolean parameter to specify if panels can be dragged out of sidepanel.
+Boolean parameter to specify if panels can be dragged out of side-panel.
 
 **locationButtonVisible**
 
@@ -327,12 +330,12 @@ Boolean. Show or hide geolocation button on map. This parameter is deprecated. U
 
 **importCss**
 
-Boolean parameter True by default to specify if import css files (openlayers.css, bootstrap.min.css, icon fonts).
+Boolean. True by default to specify if import css files (openlayers.css, bootstrap.min.css, icon fonts).
 Set this to false for webpack usage where css is imported/required specifically outside hsl.
 
 **panelWidths**
 
-Dictionary for overriding of side panel widths for each of the main components. Example:
+Dictionary for overriding of side-panel widths for each of the main components. Example:
 ```
 {
     compositions: 500
@@ -440,16 +443,16 @@ _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object w
 ```
 
 **defaultDrawLayerPath**
-mapInteractionsEnabled
-_Version added: 1.14.0_mapInteractionsEnabled
-mapInteractionsEnabled
+
+_Version added: 1.14.0_
+
 Default layer path (container) for newly added drawing layers.
 
 **preserveLastSketchPoint**
 
 _Version added: 2.4.0_
 
-Determines whether the last point of drawed(sketch) feature should be preserved or not. If yes minimum of 3 saved vertexes are necessary to finish drawing of polygon (2 otherwise)
+Determines whether the last point of drawn (sketch) feature should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise)
 
 **popUpDisplay**
 
@@ -474,7 +477,7 @@ String to specify which search provider should be used. Can contain values: 'sdi
 
 **useProxy**
 
-Boolean. Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.
+Boolean. Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed. Default: true
 
 **proxyPrefix**
 
