@@ -370,6 +370,10 @@ Dictionary for overriding panel visibility. If module is loaded, then panel is v
 
 Possible values: 'fullscreen', 'container'. Default 'fullscreen'.
 
+**sidebarPosition**
+
+_OPTIONAL_ String One of 'left', 'right' (default) or 'invisible'.
+
 **sidebarClosed**
 
 _Version added: 1.12.0_
