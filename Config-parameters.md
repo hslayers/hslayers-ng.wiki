@@ -253,6 +253,7 @@ _DEPRECATED_ since 1.15.2.
 Use datasource endpoints paging.itemsPerPage property.
 How many items to display in dataset list.
 
+_REMOVED_ since 2.5.0.
 **dss_disallow_add**
 
 Boolean parameter to specify, that datasets must not be allowed to be added to map.
