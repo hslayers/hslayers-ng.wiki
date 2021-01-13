@@ -1,3 +1,8 @@
+# In version 2.x and higher
+TODO
+
+# In version 1.x
+
 inject 'hs.layout.service' in app.js controller as layoutService 
 and 'hs.sidebar.service' as sidebarService
 Optionally inject also 'gettext' module if you want the button to be translated
