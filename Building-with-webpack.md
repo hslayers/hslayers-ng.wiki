@@ -1,3 +1,5 @@
+HSLayes-NG versions 1 and 2 used [Webpack](https://webpack.js.org/) to create distributable bundles. HSLayers-NG version 3 and above uses [Angular CLI](https://cli.angular.io/). **If you use HSLayers-NG version 3 or higher, refer to [[Building with Angular CLI]].**
+
 If you are creating your own app.js and not using the provided bundled one, the source will need to be compiled using webpack.
 
 Before building [create an isolated bootstrap css file](Bootstrap-isolation) to not pollute the container application with Bootstrap styles. Execute the following command in terminal:
