@@ -97,7 +97,9 @@ Import AngularJS manually:
 `import * as angular from 'angular';`
 
 Add a default export:
-`export default angular.module('yourModuleDefinitionComesHere')` 
+`export default angular.module('yourModuleDefinitionComesHere')`
+
+For the rest of the files see [release notes 2.0.0](https://github.com/hslayers/hslayers-ng/releases/tag/2.0.0).
 
 # Upgrading to 2.3.0 or higher
 If you upgrade directly to `^hslayers-ng@2.3.0` you need to align your webpack.config.js in a following way:
