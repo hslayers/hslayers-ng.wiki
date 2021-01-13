@@ -49,7 +49,7 @@ Use named exports instead of default ones.
         exclude: /node_modules\/(?!(hslayers-ng)\/).*/,
       },
 ```
--  * new extensions `extensions: ['.ts', '.js'],`
+-  * new extensions `extensions: ['.ts', '.js'],` under the `resolve` option
 -  * for html loading ng-cache-loader needs to be removed because it makes Angular 9 templates unusable and html-loader needs to be case sensitive not to lowercase angular attributes such as "ngIf" (see webpack.dev.js ):
 ```        test: /\.html$/,
         exclude: path.resolve(__dirname, 'src/index.html'),
@@ -89,3 +89,59 @@ AngularJS | Angular
 `translate` | `i18n` ?
 
 etc. See [https://angular.io/guide/ajs-quick-reference](https://angular.io/guide/ajs-quick-reference)
+
+### Rewrite app.js
+Finally upgrade your `app.js` file (now `app.ts`). Name it `app-js.ts` and remove all imports of hslayers-ng modules from the top of the file.
+
+Import AngularJS manually:
+`import * as angular from 'angular';`
+
+Add a default export:
+`export default angular.module('yourModuleDefinitionComesHere')` 
+
+# Upgrading to 2.3.0 or higher
+If you upgrade directly to `^hslayers-ng@2.3.0` you need to align your webpack.config.js in a following way:
+```resolve: { symlinks: true,
+    extensions: ['.ts', '.js'],
+    modules: [
+      path.join(__dirname),
+      path.join(__dirname, "../node_modules"),
+      path.resolve(path.join(__dirname, "../node_modules", "hslayers-ng"))
+    ].concat(hslPaths.paths)}
+```
+becomes
+```
+resolve: { symlinks: true,
+    extensions: ['.tsx', '.ts', '.js'],
+    modules: [
+      path.join(__dirname),
+      path.resolve(path.join(__dirname, "../node_modules"))
+    ]}
+```
+and you can safely remove the import of `hslPaths`.
+
+# Upgrading to 2.5.0 or higher
+If you upgrade directly to `^hslayers-ng@2.5.0` you also need to enable SASS:
+`npm i -D sass sass-loader`
+
+and edit your webpack.config.js to use it:
+
+`const fs = require('fs');`
+```
+{
+        test: /\.scss$/,
+        use: [
+          'style-loader',
+          'css-loader',
+          {
+            loader: 'sass-loader',
+            options: {
+              additionalData: fs.existsSync('./custom.scss')
+                ? `@use "hsl-custom.scss" as *;`
+                : '',
+            },
+          },
+        ],
+      },
+```
+From this version on, the `scripts/bootstrap-isolate.js` is no longer needed (see [release notes 2.5.0](https://github.com/hslayers/hslayers-ng/releases/tag/2.5.0)).
