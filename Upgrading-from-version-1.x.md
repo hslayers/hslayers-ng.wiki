@@ -105,17 +105,18 @@ If you upgrade directly to `^hslayers-ng@2.3.0` you need to align your webpack.c
     extensions: ['.ts', '.js'],
     modules: [
       path.join(__dirname),
-      path.join(__dirname, "../node_modules"),
-      path.resolve(path.join(__dirname, "../node_modules", "hslayers-ng"))
+      path.join(__dirname, "./node_modules"),
+      path.resolve(path.join(__dirname, "./node_modules", "hslayers-ng"))
     ].concat(hslPaths.paths)}
 ```
 becomes
 ```
 resolve: { symlinks: true,
-    extensions: ['.tsx', '.ts', '.js'],
+    extensions: ['.ts', '.js'],
     modules: [
       path.join(__dirname),
-      path.resolve(path.join(__dirname, "../node_modules"))
+      path.resolve(path.join(__dirname, "./node_modules")),
+      path.resolve(path.join(__dirname, "./node_modules", "hslayers-ng")),
     ]}
 ```
 and you can safely remove the import of `hslPaths`.
