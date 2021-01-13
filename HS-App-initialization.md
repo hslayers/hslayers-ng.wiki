@@ -1,3 +1,5 @@
+**OUTDATED DOCUMENTATION**: valid for HSLayers-NG version 1 and 2
+
 # App initialization
 
 HS layers app is in most cases initialized by Core HS directive
@@ -41,5 +43,3 @@ Similarly any other element can be used. Element property of options object is u
          element: "#id"}
       );
     }
-
-More options will be added in future
