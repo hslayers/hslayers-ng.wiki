@@ -8,7 +8,9 @@
 
 [Building with Angular CLI](https://github.com/hslayers/hslayers-ng/wiki/Building-with-Angular-CLI)
 
-[Config parameters](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters)
+[App config parameters](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters)
+
+[Layer config parameters](https://github.com/hslayers/hslayers-ng/wiki/Layer-parameters)
 
 [Composition schema](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
 
