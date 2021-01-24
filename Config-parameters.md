@@ -267,20 +267,22 @@ _Version added: 1.15.0_
 Object. Allows to display/hide individual GUI components.
 ```
 {
-    guiOverlay: Boolean, //all GUI components at once
-    sidebar: Boolean, //sidebar with UI panels. Visible panels can be set with panelsEnabled object
-    toolbar: Boolean, //all toolbars at once: draw, search and measure
-    drawToolbar: Boolean, //toolbar to draw/edit features
-    searchToolbar: Boolean, //toolbar with search field
-    measureToolbar: Boolean, //toolbar to measure distances/areas
-    geolocationButton: Boolean, //button which allows to geolocate the user and optionally follow his/her position
-    defaultViewButton: Boolean, //button to zoom and pan to an initial extent
-    mapControls: Boolean //buttons to zoom in/out and the scale
-    basemapGallery: Boolean //Move basemaps liust into separate GUI component located in the map
+    guiOverlay: true, //all GUI components at once
+    sidebar: true, //sidebar with UI panels. Visible panels can be set with panelsEnabled object
+    toolbar: true, //all toolbars at once: draw, search and measure
+    drawToolbar: true, //toolbar to draw/edit features
+    searchToolbar: true, //toolbar with search field
+    measureToolbar: true, //toolbar to measure distances/areas
+    geolocationButton: true, //button which allows to geolocate the user and optionally follow his/her position
+    defaultViewButton: true, //button to zoom and pan to an initial extent
+    mapControls: true //buttons to zoom in/out and the scale
+    basemapGallery: false //Move basemaps list into separate GUI component located in the map
 }
 ```
 
 **createExtraMenu**
+
+_REMOVED in 3.0_
 
 A function which manipulates sidebar items and creates extra menu items by using AngularJS $compile function. Example:
 ```
@@ -326,8 +328,9 @@ Boolean parameter to specify if panels can be dragged out of side-panel.
 
 **locationButtonVisible**
 
-_DEPRECATED_.
-Boolean. Show or hide geolocation button on map. This parameter is deprecated. Use `componentsEnabled.geolocationButton` parameter instead.
+_REMOVED in 3.0_.
+
+This parameter was removed. Use `componentsEnabled.geolocationButton` parameter instead.
 
 **importCss**
 
@@ -345,7 +348,7 @@ Dictionary for overriding of side-panel widths for each of the main components. 
 
 <a name="panelsenabled"></a>**panelsEnabled**
 
-Dictionary for overriding panel visibility. If module is loaded, then panel is visible by default:
+Dictionary for overriding panel visibility. Only some panels are visible by default:
 ```
 {
     composition_browser: true,
