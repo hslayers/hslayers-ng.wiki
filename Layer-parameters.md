@@ -1,3 +1,4 @@
+## Layer
 We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module-ol_layer_Layer-Layer.html) definition object with the following parametres:
 
 * abstract
@@ -53,13 +54,14 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * queryFilter
 * removable: Boolean
 * saveState
-* show_in_manager
+* show_in_manager: Boolean
 * sublayers
 * subLayers
 * thumbnail
 * title: String
 * virtualAttributes: Array
 
+## Feature
 Additionally, we extend OpenLayers' [Feature](https://openlayers.org/en/latest/apidoc/module-ol_Feature-Feature.html) with these parametres:
 * features: Array<Feature> - Array of features when the source is clustered, undefined otherwise
 * highlighted: Boolean
@@ -71,3 +73,7 @@ Additionally, we extend OpenLayers' [Feature](https://openlayers.org/en/latest/a
 * title: String
 * unit_id
 * wp: Waypoint
+
+## Source
+Additionally, we extend OpenLayers' [Source](https://openlayers.org/en/latest/apidoc/module-ol_source_Source-Source.html) with these parametres:
+* loaded: Boolean
