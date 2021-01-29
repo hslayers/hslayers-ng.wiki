@@ -12,7 +12,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * `base: Boolean` - layer will act as base layer for the map
 * `BoundingBox: Array<Object>` (TODO: rename to boundingBox)
 * `cluster: Boolean` - layer containing features will be grouped into clusters based on the viewing distance
-* `Copyright` (TODO: rename to copyright)
+* `Copyright` (TODO: Remove since Attribution does the same thing)
 * `customInfoTemplate` (TODO: describe)
 * `declutter: Boolean` - layer containing features that will overlap will be hidden based on the viewing distance
 * `definition: Object` - object of type (TODO: describe)
