@@ -10,7 +10,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
   * `OnlineResource: String` - URL to resource domain (TODO: rename to onlineResource)
   * `Title: String` - attribution title (TODO: rename to title)
 * `base: Boolean` - layer will act as base layer for the map
-* `BoundingBox: Array<Object>` (TODO: rename to boundingBox)
+* `BoundingBox: Array<Object> | Array<number>` (TODO: rename to boundingBox)
 * `cluster: Boolean` - layer containing features will be grouped into clusters based on the viewing distance
 * `Copyright` (TODO: Remove since Attribution does the same thing)
 * `customInfoTemplate` (TODO: describe)
