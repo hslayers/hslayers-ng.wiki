@@ -45,7 +45,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
       this.setOrUpdate(layer, 'MetadataURL')
 * _`manuallyAdded: Boolean`_ (readonly) (TODO: Remove this and connected functionality)
 * `MaxScaleDenominator: Number` (TODO: rename to maxResolutionDenominator)
-* `metadata: String` - URL to layers metadata
+* `metadata: Object` - URL to layers metadata
 * `Metadata: String` - URL to layers metadata (TODO: merge into 'metadata')
 * `MetadataURL: String` - URL to layers metadata (TODO: merge into 'metadata')
 * `minimumTerrainLevel: Number` - Used in cesium to display layer only from certain terrain level (we can use minResolution because the surface can be looked uppon from an angle)
