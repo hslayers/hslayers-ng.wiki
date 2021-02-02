@@ -44,7 +44,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
       this.setOrUpdate(layer, 'Legends', legends);
       this.setOrUpdate(layer, 'MetadataURL')
 * _`manuallyAdded: Boolean`_ (readonly) (TODO: Remove this and connected functionality)
-* `MaxScaleDenominator: number` (TODO: rename to maxResolutionDenominator)
+* `MaxScaleDenominator: Number` (TODO: rename to maxResolutionDenominator)
 * `metadata: String` - URL to layers metadata
 * `Metadata: String` - URL to layers metadata (TODO: merge into 'metadata')
 * `MetadataURL: String` - URL to layers metadata (TODO: merge into 'metadata')
