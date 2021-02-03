@@ -62,7 +62,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * `popupClass`
 * `position` (TODO: remove)
 * `queryable: Boolean`
-* `queryCapabilities`
+* `queryCapabilities: Boolean`
 * `queryFilter`
 * `removable: Boolean`
 * `saveState` (TODO: remove to reduce complexity. We can check if the layer should not be saved during page reloads by comparing references to the actuall layer objects in our internal layers (query point layer, measuring layer etc.)
