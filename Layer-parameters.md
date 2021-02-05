@@ -18,7 +18,13 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * `definition: Object` - object of type (TODO: describe)
   * `format: String`
   * `url: String`
-* `dimensions: Object` - object of type (TODO: describe)
+* `dimensions: Object` - object of type
+  * `time: Object` - object of type
+    * `value: Date` (TODO: can't be Date because of "Expression has changed after it was checked" error)
+    * `values`
+    * `type`: 'date' | 'datetime'
+    * `format`
+    * `default`
 * `dimensions_time: Object | Array<Object>` (TODO: remove in favor of dimensions.time which is more in line with WMS-T spec)
 * `editor: Object` - object of type
   * `editable: Boolean`
