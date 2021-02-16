@@ -37,9 +37,6 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * _`hsLaymanSynchronizing: Boolean`_ (readonly) Used internally to display loading icon while features are synchronized with Laymans WFS endpoint.
 * `infoFormat` 
 * `inlineLegend: Boolean` - layer legend will be visible inside layer editor tab
-* `Layer`- names of sublayers in case of WMS (sub-layer) (TODO: rename to sublayers and remove layer.hasSublayers since it shadows this functionality, see  this.setOrUpdate(layer, 'Layer', layers);
-      this.setOrUpdate(layer, 'Legends', legends);
-      this.setOrUpdate(layer, 'MetadataURL')
 * `laymanLayerDescriptor: HsLaymanLayerDescriptor`
 * `legends: Array<String>` - array of legend URLs (Explore how it relates to styles and if we need a more complex structure because legends map to wms layer styles where there can be more than one and with a specific name. see:  this.setOrUpdate(layer, 'Layer', layers);
       this.setOrUpdate(layer, 'Legends', legends);
