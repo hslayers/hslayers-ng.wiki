@@ -3,12 +3,12 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 
 * `abstract: String` - abstract information about the layer
 * `active: Boolean` (TODO: describe)
-* `attribution: Object` - object of type (TODO: rename to attribution)
-  * `LogoURL: Object` - containing image format and URL path to the image (TODO: logoUrl)
-    * `Format: String` - image format (TODO: rename to format)
-    * `OnlineResource: String` - image URL path (TODO: rename to onlineResource)
-  * `OnlineResource: String` - URL to resource domain (TODO: rename to onlineResource)
-  * `Title: String` - attribution title (TODO: rename to title)
+* `attribution: Object` - object of type
+  * `logoUrl: Object` - containing image format and URL path to the image
+    * `format: String` - image format
+    * `onlineResource: String` - image URL path
+  * `onlineResource: String` - URL to resource domain
+  * `title: String` - attribution title
 * `base: Boolean` - layer will act as base layer for the map
 * `cluster: Boolean` - layer containing features will be grouped into clusters based on the viewing distance
 * `customInfoTemplate: String` (TODO: describe)
@@ -57,8 +57,8 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * `queryCapabilities: Boolean`
 * `queryFilter`
 * `removable: Boolean`
-* `showInLayerManager: Boolean` - layer is visible inside Layermanager panel (TODO: rename to showInLayerManager)
-* `sublayers: Array<Object>` - array of layer sub-layers (TODO: Leave it but merge 'Layers' attribute into this because they seem to be doing the same thing)
+* `showInLayerManager: Boolean` - layer is visible inside Layermanager panel
+* `sublayers: Array<Object>` - array of layer sub-layers
 * `thumbnail: Object` - object of type
 * `title: String` - layer title
 * `virtualAttributes: Object`
@@ -72,7 +72,7 @@ Additionally, we extend OpenLayers' [Feature](https://openlayers.org/en/latest/a
 * `name: String`
 * `record`
 * `title: String`
-* `unitId: String | Number` - sensor unit identity (TODO: rename to unitId)
+* `unitId: String | Number` - sensor unit identity
 * `wp: Waypoint`
 
 ## Source
