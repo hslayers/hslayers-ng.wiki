@@ -140,7 +140,7 @@ and edit your webpack.config.js to use it:
             loader: 'sass-loader',
             options: {
               additionalData: fs.existsSync('./custom.scss')
-                ? `@use "hsl-custom.scss" as *;`
+                ? `@use "custom.scss" as *;`
                 : '',
             },
           },
