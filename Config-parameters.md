@@ -163,7 +163,7 @@ String URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/met
 Object used to build GUI where the user can change the source for compositions catalogue or add his own.
 
 **hostname.default**
-
+p
 Object default endpoint of the application if multiple endpoints are available (for compositions catalogue, etc.)
 
 **hostname.default.url**
@@ -308,6 +308,8 @@ Hide all GUI elements leaving only the map itself. This is a shorthand for `comp
 
 **theme**
 
+_DEPRECATED, replaced by SASS variables. See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles)._
+
 _Version added: 1.13.0_
 
 Object. In case of Bootstrap design there is a possibility to define custom style of some components (only sidebar at the moment).
@@ -333,6 +335,8 @@ _REMOVED in 3.0_.
 This parameter was removed. Use `componentsEnabled.geolocationButton` parameter instead.
 
 **importCss**
+
+_DEPRECATED_
 
 Boolean. True by default to specify if import css files (openlayers.css, bootstrap.min.css, icon fonts).
 Set this to false for webpack usage where css is imported/required specifically outside hsl.
@@ -365,6 +369,7 @@ Dictionary for overriding panel visibility. Only some panels are visible by defa
     language: true,
     permalink: true,
     feature_crossfilter: true,
+    feature_table: true,
     compositionLoadingProgress: false,
     tracking: false
 }
@@ -385,6 +390,8 @@ _Version added: 1.12.0_
 Boolean Parameter to specify whether sidebar should be opened or closed on startup
 
 **useIsolatedBootstrap**
+
+_DEPRECATED_
 
 Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].
 
