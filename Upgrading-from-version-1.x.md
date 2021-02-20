@@ -1,6 +1,6 @@
-The version 1.x of HSLayers-NG was built using AngularJS framework. Version 2.x is using a more modern and newer Angular framework. Although these two are direct successors, there are many differences between them.
+The version 1.x of HSLayers-NG was built using AngularJS framework. Version 2.x is using a more modern and newer Angular framework (in fact, it uses both of these frameworks running side-by-side). Although these two are direct successors, there are many differences between them.
 
-In order to successfully upgrade your HSLayers-NG application from version 1.x to 2.x, you need to upgrade your AngularJS stuff to the new Angular. This pages provides a guide how to do it smoothly and painlessly.
+In order to successfully upgrade your HSLayers-NG application from version 1.x to 2.x, you need to upgrade your AngularJS stuff to the new Angular. This page provides a guide how to do it smoothly and painlessly.
 
 # Upgrade steps in recommended order
 1. replace AngularJS wrappers
