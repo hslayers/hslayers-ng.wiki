@@ -259,6 +259,11 @@ _REMOVED_ since 2.5.0.
 Boolean parameter to specify, that datasets must not be allowed to be added to map.
 
 ## GUI
+**assetsPath**
+
+string. Configures assets location
+
+` window.HSL_PATH + 'assets',`
 
 **componentsEnabled**
 
