@@ -507,3 +507,18 @@ If other proxy service is used non-encoded url will be added directly to the pro
 **inlineLegend**
 
 When set to false the legend is not displayed in layer editor. Default: false
+
+**translationOverrides**
+
+_Version added: 2.5.0_
+
+Works like so:
+```
+translationOverrides: {
+    "lv": {
+      "open": "atvērt",
+      "SENSORS": {
+        "Humidity": "Mitrums",
+        "Radiation": "Radiāciju",
+
+```
