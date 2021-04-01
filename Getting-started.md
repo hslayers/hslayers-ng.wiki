@@ -74,23 +74,21 @@ Now browse to the app at `http://localhost:8000/`. You can see a live example of
 
 
 ### Using Hslayers-NG components in existing Angular application
-To have more customization options which require programming you can also write your own entry module which in this example is named app.module.ts, but can have any other file name. 
-app.module.ts file is where you specify which HSLayers modules will be loaded for your specific 
-application, which map layers will be displayed and other configuration parameters. 
-You can also write some startup code here to load a map service, open some initial panels etc.
-
 Some example html files are provided in https://github.com/hslayers/examples repository.
 
-Import HslayersModule in your AppModule
+First you need to install hslayers library instead of hslayers-ng-app:
+```
+npm i hslayers-ng
+```
+
+Once installed you need to import our main HslayersModule in your AppModule
 ```
 import {HslayersModule} from 'hslayers-ng';
 @NgModule({
   imports: [BrowserModule, HslayersModule],
   declarations: [AppComponent],
-  exports: [],
-  bootstrap: [AppComponent],
 })
-export class AppModule {}
+export class YourAppModule {}
 ```
 
 Add hslayers to your components html (app.component.html) with some optional styling used to position it in the page.
@@ -123,7 +121,6 @@ export class AppComponent {
           popUp: {
             attributes: ['name'],
           },
-...
         })
       ]
     })
