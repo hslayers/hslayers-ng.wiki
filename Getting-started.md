@@ -8,7 +8,7 @@ Check out the examples to get an idea:
 * http://sdi4apps.eu/spoi/
 
 ## Before You Start
-**This page describes how to create a HSLayers-NG based application with hslayers-ng 3.0. For a guide for older, but still supported version 1.x see [[Getting started (for HSLayers NG 1.x)]]. If you are looking for an upgrade guide then check [[Upgrading from version 1.x]] and [[Upgrading from version 2.x]].**
+**This page describes how to create a HSLayers-NG based application with hslayers-ng 3.0 and newer. For a guide for older, no-longer actively maintained, versions see [[Getting started (for HSLayers NG 1.x)]] and [[Getting started (for HSLayers NG 2.x)]]. If you are looking for an upgrade guide then check [[Upgrading from version 1.x]] and [[Upgrading from version 2.x]].**
 
 HSLayers-NG is built on top of two major things: [OpenLayers](https://openlayers.org) library and [Angular](https://angular.io) framework. So in order to work with HSLayers-NG you should have some understanding of both.
 OpenLayers has a nice [tutorial workshop](https://openlayers.org/workshop/) to start with.
@@ -17,7 +17,7 @@ OpenLayers has a nice [tutorial workshop](https://openlayers.org/workshop/) to s
 
 If you have not already done it before, install [Node](https://nodejs.org/en/) along with [npm](https://www.npmjs.com/).
 
-## Installation
+### Installation
 
 Create new directory for your app, eg. 'first-app', navigate to it and run the following in terminal:
 
@@ -37,7 +37,7 @@ Include hslayers-ng-app bundle scripts after `<hslayers-app>`:
 <script src="node_modules/hslayers-ng-app/runtime.js" defer></script><script src="node_modules/hslayers-ng-app/polyfills-es5.js" nomodule defer></script><script src="node_modules/hslayers-ng-app/polyfills.js" defer></script><script src="node_modules/hslayers-ng-app/main.js" defer></script>
 ```
 
-## Configuration
+### Configuration
 
 A global hslayersNgConfig function, which returns a configuration object, NEEDS TO BE CREATED BEFORE loading the main.js script (insert it before the bundle script in the html). It returns a JSON object that describes the application's looks, behavior and data to display. See [Configuration options](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters) for the list of available config options. HSLayers-ng exposes OpenLayers as global 'ol' variable, which is used in defining layers and configuration.
 
