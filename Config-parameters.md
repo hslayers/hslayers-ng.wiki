@@ -68,6 +68,8 @@ _OPTIONAL_ Boolean.
 
 ## Layer Manager
 
+**layerTooltipDelay**
+
 **layer_order**
 
 '1' for ascending order, '-1' for descending. Layers are ordered by position in the layer array (default_layers config option).
