@@ -41,9 +41,7 @@ Include hslayers-ng-app bundle scripts:
 
 A global hslayersNgConfig function needs to be created. It returns a JSON object which describes the application's looks, behavior and data to display. See [Configuration options](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters) for the list of available config options. HSLayers-ng exposes OpenLayers as global 'ol' variable, which is used in defining layers and configuration.
 
-[![Edit in Codepen](https://raw.githubusercontent.com/wiki/hslayers/hslayers-ng/assets/codepen.svg?raw=true =24x)](https://codepen.io/raitisbe/pen/yLgzmgr)
-
-<img src="https://raw.githubusercontent.com/wiki/hslayers/hslayers-ng/assets/codepen.svg?raw=true" width="24" height="24">
+<a href="https://codepen.io/raitisbe/pen/yLgzmgr"> <img src="https://raw.githubusercontent.com/wiki/hslayers/hslayers-ng/assets/codepen.svg?raw=true" width="24" height="24"></a>
 ```
 <script>
     function hslayersNgConfig(ol) {
