@@ -32,15 +32,17 @@ Include hslayers-ng styles in page `<head>`:
 <link rel="stylesheet" href="node_modules/hslayers-ng-app/styles.css">
 ```
 
-Include hslayers-ng-app bundle scripts after `<hslayers-app>`:
+Include hslayers-ng-app bundle scripts:
 ```
 <script src="node_modules/hslayers-ng-app/runtime.js" defer></script><script src="node_modules/hslayers-ng-app/polyfills-es5.js" nomodule defer></script><script src="node_modules/hslayers-ng-app/polyfills.js" defer></script><script src="node_modules/hslayers-ng-app/main.js" defer></script>
 ```
 
 ### Configuration
 
-A global hslayersNgConfig function, which returns a configuration object, NEEDS TO BE CREATED BEFORE loading the main.js script (insert it before the bundle script in the html). It returns a JSON object that describes the application's looks, behavior and data to display. See [Configuration options](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters) for the list of available config options. HSLayers-ng exposes OpenLayers as global 'ol' variable, which is used in defining layers and configuration.
+A global hslayersNgConfig function needs to be created. It returns a JSON object which describes the application's looks, behavior and data to display. See [Configuration options](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters) for the list of available config options. HSLayers-ng exposes OpenLayers as global 'ol' variable, which is used in defining layers and configuration.
 
+![alt text](https://github.com/hslayers/hslayers-ng/blob/master/assets/codepen.svg?raw=true) 
+(https://codepen.io/raitisbe/pen/yLgzmgr)
 ```
 <script>
     function hslayersNgConfig(ol) {
