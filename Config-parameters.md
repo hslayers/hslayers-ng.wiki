@@ -265,6 +265,9 @@ Boolean parameter to specify, that datasets must not be allowed to be added to m
 
 string. Configures assets location
 
+For simple apps use `assetsPath: 'https://unpkg.com/hslayers-ng-app@3.1.0/assets/`' or alike (replace 3.1.0 with the actual version of HSL you are using)
+
+In discontinued HSLayers-NG versions 1 and 2 this was set via:
 ` window.HSL_PATH + 'assets',`
 
 **componentsEnabled**
