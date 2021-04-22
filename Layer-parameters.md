@@ -11,7 +11,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
   * `title: String` - attribution title
 * `base: Boolean` - layer will act as base layer for the map
 * `cluster: Boolean` - layer containing features will be grouped into clusters based on the configurable [distance](https://openlayers.org/en/latest/apidoc/module-ol_source_Cluster-Cluster.html#setDistance) between features
-* `customInfoTemplate: String` - BROKEN - Html template to use instead of the default query panel template for displaying getFeatureInfo results and selected vector feactures attributes.
+* `customInfoTemplate: String` - BROKEN - Html template to use instead of the default `info` panel template for displaying getFeatureInfo results and selected vector feactures attributes.
 * `declutter: Boolean` - Hide overlaping features in a vector layer
 * `definition: Object` - An object used to describe how a vector layers features should be populated, which is used when encoding the layers into [composition format](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
   * `format: String` - Can contain 'hs.format.WFS', 'ol.format.KML', 'ol.format.GeoJSON', 'ol.format.GPX', 'hs.format.Sparql'
@@ -54,7 +54,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
     * `displayFunction?: Function` - alternative function to format the attribute value
     * `label?: String` - alternative label to display instead of the attribute name
 * `popupClass`: String - If getFeatureInfo format (INFO_FORMAT WMS sources param) includes 'html' then the results will be added to a popup element and and it's class set to 'ol-popup ' + popupClass. This can be used to style/resize the popup differently for each layer. 
-* `queryable: Boolean` - Set to false to not open `query` panel on vector layers feature selection.
+* `queryable: Boolean` - Set to false to not open `info` panel on vector layers feature selection.
 * `queryCapabilities: Boolean`: Set to true to disable background querying of WMS layers capabilities, to keep hard-coded overrides, reduce requests to server or other reasons.
 * `queryFilter`: Function(map:ol​/Map, layer, pixel) - Function which must be undefined or return true to execute getFeature requests for speciffic layers and pixels. map.getCoordinateFromPixel(pixel) can be used to disable GetFeatureInfo requests at certain coordinates.
 * `removable: Boolean` - Needs to be true for the layer to be removable by clicking `Remove all layers` button in the UI. Default true for all layers added by user using the UI. Default false for all layers added by applications configuration provided through HsConfig or hslayersNgConfig.
@@ -71,7 +71,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
    }    
 }
 ```
-* `virtualAttributes: Object`: An object where its keys represent dynamic feature attribute names and values are callback functions which take feature as parameter and must return a static value or HTML code used as feature attributes value. These key-value pairs are shwon in `query` panel and `feature list` panel. Example to output features area in hectares: 
+* `virtualAttributes: Object`: An object where its keys represent dynamic feature attribute names and values are callback functions which take feature as parameter and must return a static value or HTML code used as feature attributes value. These key-value pairs are shwon in `info` panel and `feature list` panel. Example to output features area in hectares: 
 ```
 layer.set('virtualAttributes', {
         area: function(feature: Feature){
