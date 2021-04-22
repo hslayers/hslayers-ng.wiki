@@ -360,7 +360,7 @@ Dictionary for overriding of side-panel widths for each of the main components. 
 }
 ```
 
-###panelsEnabled
+### panelsEnabled
 
 Dictionary for overriding panel visibility. Only some panels are visible by default:
 ```
