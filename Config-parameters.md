@@ -15,11 +15,11 @@ The following page describes all the configuration options grouped by theme.
 
 ## Map
 
-**box_layers**
+### box_layers
 
 An array of ol.layer.Group objects, which is used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.
 
-**default_layers**
+### default_layers
 
 Array of layers which are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc. Example:
 ```
@@ -42,7 +42,7 @@ new ol.layer.Tile({
 })
 ```
 
-**default_view**
+### default_view
 
 OpenLayers view which specifies default map center, projection, zoom etc. Example:
 ```
@@ -53,11 +53,11 @@ new ol.View({
 })
 ```
 
-**mapControls**
+### mapControls
 
 Override list of OpenLayers controls to use on the map.
 
-**zoomWithModifierKeyOnly**
+### zoomWithModifierKeyOnly
 
 _Version added: 1.12.0_
 
@@ -68,67 +68,67 @@ _OPTIONAL_ Boolean.
 
 ## Layer Manager
 
-**layerTooltipDelay**
+### layerTooltipDelay
 
-**layer_order**
+### layer_order
 
 '1' for ascending order, '-1' for descending. Layers are ordered by position in the layer array (default_layers config option).
 
-**open_lm_after_comp_loaded**
+### open_lm_after_comp_loaded
 
 Set to true to open layer manager when map composition is loaded.
 
 ## Cesium 3D Maps
 
-**cesiumAccessToken**
+### cesiumAccessToken
 
 Access token for Cesium. Register for it here: https://cesium.com/ion/assets/
 
-**cesiumAnimation**
+### cesiumAnimation
 
 Boolean property to specify if Cesium should animate 3D objects.
 
-**cesiumBase**
+### cesiumBase
 
 Directory of Cesium library. Example: ./node_modules/cesium/Build/Cesium/
 
-**cesiumBingKey**
+### cesiumBingKey
 
 API key for Bing maps used as Cesium base layer. See: https://www.bingmapsportal.com/
 
-**cesiumDebugShowFramesPerSecond**
+### cesiumDebugShowFramesPerSecond
 
 Boolean property to turn on or off FPS counter which is used for performance benchmarking.
 
-**cesiumInfoBox**
+### cesiumInfoBox
 
 Boolean property to specify whether to show 'get feature info' results in Cesium interface.
 
-**cesiumShadows**
+### cesiumShadows
 
 Boolean property to specify whether to show shadows for objects and terrain.
 
-**cesiumTime**
+### cesiumTime
 
 Cesium.JulianDate class object which specifies default time value to set Cesium viewer.clockViewModel.currentTime to. See: https://cesiumjs.org/Cesium/Build/Documentation/JulianDate.html
 
-**cesiumTimeline**
+### cesiumTimeline
 
 Boolean parameter to turn on or off Cesium timeline.
 
-**creditContainer**
+### creditContainer
 
 _OPTIONAL_ Element | String The DOM element or ID that will contain the CreditDisplay. If not specified, the credits are added to the bottom of the widget itself.
 
-**createWorldTerrainOptions**
+### createWorldTerrainOptions
 
 _OPTIONAL_ Object. If no terrain_provider config parameter is present, then createWorldTerrainOptions object is used in Cesium.createWorldTerrain function to create terrain layer. See: https://cesiumjs.org/Cesium/Build/Documentation/createWorldTerrain.html
 
-**imageryProvider**
+### imageryProvider
 
 _OPTIONAL_ Cesium.ImageryProvider object. The imagery provider to use instead of default Bing maps. This value is only valid if Cesium's options.baseLayerPicker is set to false. See: https://cesiumjs.org/Cesium/Build/Documentation/ImageryProvider.html
 
-**terrain_provider**
+### terrain_provider
 
 _OPTIONAL_ Object. This is passed to viewer.terrainProvider configuration option. See: https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html and https://cesiumjs.org/Cesium/Build/Documentation/TerrainProvider.html . Example:
 ```
@@ -138,83 +138,83 @@ new Cesium.CesiumTerrainProvider({
     })
 ```
 
-**terrain_providers**
+### terrain_providers
 
 _OPTIONAL_ Array of TerrainProvider objects between which user will be able to choose in layer manager. See terrain_provider config option.
 
-**terrainExaggeration**
+### terrainExaggeration
 
 _OPTIONAL_ Number A scalar used to exaggerate the terrain. Default value is 1.0. Note that terrain exaggeration will not modify any other primitive as they are positioned relative to the ellipsoid.
 
 ## Status Manager and Compositions Catalogue
 
-**advanced_form**
+### advanced_form
 
 Boolean parameter to use advanced form of status creator to save compositions.
 
-**comp_keywords**
+### comp_keywords
 
 Boolean parameter to show drop-down for filtering of compositions based on keywords.
 
-**compositions_catalogue_url**
+### compositions_catalogue_url
 
 String URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
 
-**hostname**
+### hostname
 
 Object used to build GUI where the user can change the source for compositions catalogue or add his own.
 
-**hostname.default**
+### hostname.default
 p
 Object default endpoint of the application if multiple endpoints are available (for compositions catalogue, etc.)
 
-**hostname.default.url**
+### hostname.default.url
 
 String, Fully qualified domain name part of the URL used as the remote endpoint.
 
-**hostname.compositions_catalogue**
+### hostname.compositions_catalogue
 
 String URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
 
-**hostname.status_manager**
+### hostname.status_manager
 
-**hostname.status_manager.url**
+### hostname.status_manager.url
 
 URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.
 
-**hostname.user.url**
+### hostname.user.url
 
-**hostname.user.type**
+### hostname.user.type
 
 String, the type of the hostname (denoting for which purposes it should be used) – e.g. compositions_catalogue (for compositions catalogue), status_manager (for status manages), default (fallback for the previous two), user (overriding the defaults).
 
-**hostname.user.editable**
+### hostname.user.editable
 
 Boolean parameter denoting whether the user should be able to delete or change this hostname object from the list of hostnames.
 
-**hostnames**
+### hostnames
 
-**project_name**
+### project_name
 
 String variable of project name which is used as a project GET parameter queries to status manager when loading compositions list and making updates and deletes.
 
-**status_manager_url**
+### status_manager_url
 
 URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.
 
 ## Datasources
 
-**allowAddExternalDatasets**
+### allowAddExternalDatasets
 
 _Version added: 1.14.0_
 
 Boolean. Default: true. Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.
 
-**connectTypes**
+### connectTypes
 
 Array of possible dataset types in own panel. Default value is `["", "WMS", "KML", "GeoJSON"]`.
 
-**datasources**
+### datasources
 
 Array of datasource catalogues which are used in Datasource browser panel. Example:
 ```
@@ -249,19 +249,19 @@ Array of datasource catalogues which are used in Datasource browser panel. Examp
 ]
 ```
 
-**dsPaging**
+### dsPaging
 
 _DEPRECATED_ since 1.15.2.
 Use datasource endpoints paging.itemsPerPage property.
 How many items to display in dataset list.
 
 _REMOVED_ since 2.5.0.
-**dss_disallow_add**
+### dss_disallow_add
 
 Boolean parameter to specify, that datasets must not be allowed to be added to map.
 
 ## GUI
-**assetsPath**
+### assetsPath
 
 string. Configures assets location
 
@@ -270,7 +270,7 @@ For simple apps use `assetsPath: 'https://unpkg.com/hslayers-ng-app@3.1.0/assets
 In discontinued HSLayers-NG versions 1 and 2 this was set via:
 ` window.HSL_PATH + 'assets',`
 
-**componentsEnabled**
+### componentsEnabled
 
 _Version added: 1.15.0_
 
@@ -290,7 +290,7 @@ Object. Allows to display/hide individual GUI components.
 }
 ```
 
-**createExtraMenu**
+### createExtraMenu
 
 _REMOVED in 3.0_
 
@@ -306,17 +306,17 @@ function ($compile, $scope, element) {
 }
 ```
 
-**design**
+### design
 
 EXPERIMENTAL! String. Set this to 'md' to use Material Design instead of Bootstrap.
 
-**mapInteractionsEnabled**
+### mapInteractionsEnabled
 
-**pureMap**
+### pureMap
 
 Hide all GUI elements leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.
 
-**theme**
+### theme
 
 _DEPRECATED, replaced by SASS variables. See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles)._
 
@@ -334,24 +334,24 @@ Object. In case of Bootstrap design there is a possibility to define custom styl
 }
 ```
 
-**draggable_windows**
+### draggable_windows
 
 Boolean parameter to specify if panels can be dragged out of side-panel.
 
-**locationButtonVisible**
+### locationButtonVisible
 
 _REMOVED in 3.0_.
 
 This parameter was removed. Use `componentsEnabled.geolocationButton` parameter instead.
 
-**importCss**
+### importCss
 
 _DEPRECATED_
 
 Boolean. True by default to specify if import css files (openlayers.css, bootstrap.min.css, icon fonts).
 Set this to false for webpack usage where css is imported/required specifically outside hsl.
 
-**panelWidths**
+### panelWidths
 
 Dictionary for overriding of side-panel widths for each of the main components. Example:
 ```
@@ -385,21 +385,21 @@ Dictionary for overriding panel visibility. Only some panels are visible by defa
 }
 ```
 
-**sizeMode**
+### sizeMode
 
 Possible values: 'fullscreen', 'container'. Default 'fullscreen'.
 
-**sidebarPosition**
+### sidebarPosition
 
 _OPTIONAL_ String One of 'left', 'right' (default) or 'invisible'.
 
-**sidebarClosed**
+### sidebarClosed
 
 _Version added: 1.12.0_
 
 Boolean Parameter to specify whether sidebar should be opened or closed on startup
 
-**useIsolatedBootstrap**
+### useIsolatedBootstrap
 
 _DEPRECATED_
 
@@ -407,19 +407,19 @@ Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css ,
 
 ## Sharing
 
-**permalinkLocation**
+### permalinkLocation
 
 Object which specifies parameters for generation of shareable link of the map.
 
-**permalinkLocation.origin**
+### permalinkLocation.origin
 
 Domain name of URL where parmalink points to.
 
-**permalinkLocation.pathname**
+### permalinkLocation.pathname
 
 Path name of application on the server which permalink points to.
 
-**shortenUrl**
+### shortenUrl
 
 By default tinyurl is used, but user provided function in config.shortenUrl can be used. Example:
 ```
@@ -436,13 +436,13 @@ function(url) {
 }
 ```
 
-**social_hashtag**
+### social_hashtag
 
 String. Hashtag or any other text to append to title generated for sharing in social networks.
 
 ## Senslog
 
-**senslog**
+### senslog
 
 Object containing senslog configuration.
 Example:
@@ -457,7 +457,7 @@ Example:
 
 ## Other
 
-**crossfilterable_layers**
+### crossfilterable_layers
 
 _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object which contains layer indexes and feature property to group/count the features. Example:
 ```
@@ -467,19 +467,19 @@ _DEPRECATED_. Array of layers to be crossfilterable. Each element is an object w
 }]
 ```
 
-**defaultDrawLayerPath**
+### defaultDrawLayerPath
 
 _Version added: 1.14.0_
 
 Default layer path (container) for newly added drawing layers.
 
-**preserveLastSketchPoint**
+### preserveLastSketchPoint
 
 _Version added: 2.4.0_
 
 Determines whether the last point of drawn (sketch) feature should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise)
 
-**popUpDisplay**
+### popUpDisplay
 
 _Version added: 1.23.0_
 
@@ -488,32 +488,32 @@ String. When the feature pop-ups should be displayed.
 * 'click' - when user clicks on the feature
 * 'none' - no pop-ups ever. Default
 
-**queryPoint**
+### queryPoint
 
 How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'
 
-**query.multi**
+### query.multi
 
 Boolean. Allow selecting and displaying info about multiple vector layer features.
 
-**search_provider**
+### search_provider
 
 String to specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.
 
-**useProxy**
+### useProxy
 
 Boolean. Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed. Default: true
 
-**proxyPrefix**
+### proxyPrefix
 
 url to use for proxy. By default it's "/cgi-bin/hsproxy.cgi?", in which case url=... parameter is added to the get request.
 If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/"
 
-**inlineLegend**
+### inlineLegend
 
 When set to false the legend is not displayed in layer editor. Default: false
 
-**translationOverrides**
+### translationOverrides
 
 _Version added: 2.5.0_
 
