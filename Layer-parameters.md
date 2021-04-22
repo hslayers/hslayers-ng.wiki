@@ -18,11 +18,12 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
   * `url: String` - url to the service or static file used to populate the layer
 * `dimensions: Object` - object of type
   * `time: Object` - object of type
-    * `value: Date` (TODO: can't be Date because of "Expression has changed after it was checked" error)
-    * `values`
-    * `type`: 'date' | 'datetime'
-    * `format`
-    * `default`
+    * `label: String` - Human readable title of the dimension
+    * `value: String` - date serialized in ISO8601 format
+    * `onlyInEditor`: Boolean - Set to true to disable the time picker in the layer managers list but only enable it when a specific layer is opened in the editor.
+    * `values` Array<string> - List of valid dates 
+    * `type`: 'date' | 'datetime' - Use datetime to also enable time picker in layer editor panel
+    * `default` - default date serialized in ISO8601 format. For backwards compatibility
 * `dimensions_time: Object | Array<Object>` - DEPRECATED since 3.0.0 - Configuration to display time dimension using controls in layer editor.
 * `editor: Object` - Set if a layers feature geometry and attributes can changed. If no editor config is provided layer is editable by default without any predefined attributess. Editor object contains further config:
   * `editable: Boolean` - true by default
