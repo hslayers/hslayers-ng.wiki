@@ -353,7 +353,7 @@ This is basic definition of composition json object also published in https://ra
           },
           "features": {
             "$id": "#/properties/layers/items/properties/features",
-            "type": "string",
+            "type": ["string", "object"],
             "title": "GeoJSON serialized feature collection",
             "default": null
           },
