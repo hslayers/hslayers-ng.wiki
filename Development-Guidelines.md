@@ -41,7 +41,11 @@ git merge --ff-only feature_branch
   * or by creating a **pull request** for your branch if you want to have your work approved by others
 
 ***
-## Commit messages (more information on [Chris Beams blog](https://chris.beams.io/posts/git-commit/) and [tbaggery blog](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html))
+## Commit messages
+
+**!!OUTDATED** this section
+
+(more information on [Chris Beams blog](https://chris.beams.io/posts/git-commit/) and [tbaggery blog](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html))
 Seven rules of a good commit message:
 1. Separate subject from body with a blank line
 2. Limit the subject line to 50 characters
@@ -81,9 +85,6 @@ like this:
 Resolves: #123
 See also: #456, #789
 ```
-
-## A note about libraries used
-Currently, HSLayers-NG depends on quite some large general-purpose libraries, which tend to influence each other. For this reason, try to omit future use of jQuery and Bootstrap, as we are trying to eliminate them from our dependency tree.
 
 ***
 ## Release workflow
