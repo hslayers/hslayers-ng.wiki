@@ -1,6 +1,8 @@
 ## Set up a local copy of HSLayers-NG
 * Clone the repository with `git clone https://github.com/hslayers/hslayers-ng.git` into a folder of your choice. This will be your main working directory.
 
+**!!OUTDATED** from here on. TODO: Update to v3 and higher
+
 HSLayers-NG itself is just a library so in order to see your new features running, you must use HSLayers-NG in a project. You can create a project of your own from scratch, as described in [[Getting started]], or clone an existing one – check the [hslayers](https://github.com/hslayers) repositories.
 
 Let's use the [Foodie project](https://github.com/hslayers/project-foodie) as an example here:
