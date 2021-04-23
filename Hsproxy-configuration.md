@@ -1,3 +1,5 @@
+**!!OUTDATED** TODO: update to hslayers-server
+
 Hsproxy is a cgi python script, which helps to overcome CORS restrictions in wms and ajax requests.
 
 ## Running hsproxy through uwsgi + nginx
