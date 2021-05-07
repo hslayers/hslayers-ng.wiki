@@ -527,3 +527,23 @@ translationOverrides: {
         "Radiation": "Radiāciju",
 
 ```
+
+### language
+
+_Version added: 2.5.0_
+
+Used for setting application language on load. 
+Example:
+```
+language: "en",
+```
+
+### enabledLanguages
+
+_Version added: 3.1.0_
+
+Used for setting available languages for the application, that can later be switched to inside the "Change language" panel.
+Example:
+```
+enabledLanguages: "lv, cs",
+```
