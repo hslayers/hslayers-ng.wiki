@@ -542,7 +542,7 @@ language: "en",
 
 _Version added: 3.1.0_
 
-Used for setting available languages for the application, that can later be switched to inside the "Change language" panel.
+String. Used for setting available languages for the application, that can later be switched to inside the "Change language" panel.
 Example:
 ```
 enabledLanguages: "lv, cs",
