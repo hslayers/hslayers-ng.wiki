@@ -33,10 +33,21 @@ Include hslayers-ng styles in page `<head>`:
 ```
 
 Include hslayers-ng-app bundle scripts: _(NOTE: the order of loading is mandatory)_
+For version 3.x:
 ```
-<script src="node_modules/hslayers-ng-app/runtime.js" defer></script><script src="node_modules/hslayers-ng-app/polyfills-es5.js" nomodule defer></script><script src="node_modules/hslayers-ng-app/polyfills.js" defer></script><script src="node_modules/hslayers-ng-app/main.js" defer></script>
+<script src="node_modules/hslayers-ng-app/runtime.js" defer></script>
+<script src="node_modules/hslayers-ng-app/polyfills-es5.js" nomodule defer></script>
+<script src="node_modules/hslayers-ng-app/polyfills.js" defer></script>
+<script src="node_modules/hslayers-ng-app/main.js" defer></script>
 ```
-
+For version 4.x:
+```
+<script src="node_modules/hslayers-ng-app/runtime.js"></script>
+<script src="node_modules/hslayers-ng-app/polyfills-es5.js"></script>
+<script src="node_modules/hslayers-ng-app/polyfills.js"></script>
+<script src="node_modules/hslayers-ng-app/vendor.js"></script><!-- Must be included since 4.x -->
+<script src="node_modules/hslayers-ng-app/main.js"></script>
+```
 ### Configuration
 
 A global hslayersNgConfig function needs to be created. It returns a JSON object which describes the application's looks, behavior and data to display. See [Configuration options](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters) for the list of available config options. HSLayers-ng exposes OpenLayers as global 'ol' variable, which is used in defining layers and configuration.
