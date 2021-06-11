@@ -9,6 +9,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
     * `onlineResource: String` - image URL path
   * `onlineResource: String` - URL to resource domain
   * `title: String` - attribution title
+* `autoLegend: Boolean` - Allows to disable creation of automatic legend, either in Legend panel or in LayerManager settings. Default: true. Version added: 5.0
 * `base: Boolean` - layer will act as base layer for the map
 * `cluster: Boolean` - layer containing features will be grouped into clusters based on the configurable [distance](https://openlayers.org/en/latest/apidoc/module-ol_source_Cluster-Cluster.html#setDistance) between features
 * `customInfoTemplate: String` - BROKEN - Html template to use instead of the default `info` panel template for displaying getFeatureInfo results and selected vector feactures attributes.
