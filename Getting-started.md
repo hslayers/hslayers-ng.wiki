@@ -93,6 +93,9 @@ First you need to install hslayers library instead of hslayers-ng-app:
 npm i hslayers-ng
 ```
 
+Add peer dependencies:
+`npm i bootstrap@^4.0.0 ol@^6.0.0 @angular/common@^11.0.0 @angular/core@^11.0.0 @angular/forms@^11.0.0 @ngx-translate/http-loader@^5.0.0 deepmerge@^4.0.0 dayjs@^1.0.0 @ng-bootstrap/ng-bootstrap@^9.0.0 ol-popup@^4.0.0 proj4@^2.6.0 share-api-polyfill@^1.0.0 @angular/compiler@^11.0.0 @angular/platform-browser@^11.0.0 @angular/platform-browser-dynamic@^11.0.0 @angular/localize@^11.0.0 rxjs@^6.0.0 zone.js@^0.11.3 xml-js@^1.0.0 ngx-cookie-service^11.0.0 geostyler-style@^4 geostyler-sld-parser@^2 geostyler-openlayers-parser@^2 ngx-color@^6`
+
 Once installed you need to import our main HslayersModule in your AppModule
 ```
 import {HslayersModule} from 'hslayers-ng';
