@@ -1,6 +1,21 @@
-To configure hslayers-ng based map project, various configuration options can be used. They have to be specified in the main application file (usually app.js) using module.value('HsConfig') service:
+To configure hslayers-ng based map project, various configuration options can be used. They have to be specified either in the main application file (usually app.component.ts's constructor) using this.hsConfig.update(...) method:
 ```
- module.value('HsConfig', {
+constructor(private hsConfig: HsConfig) {
+this.hsConfig.update({
+    terrain_provider: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
+    terrain_providers: [{
+        title: 'EU-DEM',
+        url: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
+        active: true
+    }],
+    default_layers: [
+        ...
+```
+
+Or in the hslayersNgConfig(ol) function in case of the "simple" application:
+```
+function hslayersNgConfig(ol) {
+  return {
     terrain_provider: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
     terrain_providers: [{
         title: 'EU-DEM',
