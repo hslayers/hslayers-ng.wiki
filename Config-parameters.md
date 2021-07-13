@@ -278,7 +278,7 @@ Object. Allows to display/hide individual GUI components.
 ```
 {
     guiOverlay: true, //all GUI components at once
-    sidebar: true, //sidebar with UI panels. Visible panels can be set with panelsEnabled object
+    sidebar: true, //REMOVED in 3.0. REPLACED BY sidebarPosition: 'invisible' //sidebar with UI panels. Visible panels can be set with panelsEnabled object
     toolbar: true, //all toolbars at once: draw, search and measure
     drawToolbar: true, //toolbar to draw/edit features
     searchToolbar: true, //toolbar with search field
