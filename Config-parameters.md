@@ -72,6 +72,10 @@ new ol.View({
 
 Override list of OpenLayers controls to use on the map.
 
+### saveMapStateOnReload
+
+Boolean. When set to true, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload. Default: true
+
 ### zoomWithModifierKeyOnly
 
 _Version added: 1.12.0_
