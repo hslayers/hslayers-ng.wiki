@@ -1,1 +1,1 @@
-[[https://github.com/hslayers/hslayers-ng/wiki/blob/main/img/legends.png|alt=octocat]]
+[[https://github.com/hslayers/hslayers-ng/wiki/blob/master/img/legends.png|alt=octocat]]
