@@ -36,11 +36,11 @@
 + [Draw](https://github.com/hslayers/hslayers-ng/wiki/toolbar-draw)
 + [Measure](https://github.com/hslayers/hslayers-ng/wiki/toolbar-measure)
 
-## Configuration
+### Configuration
 [App config parameters](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters)
 + [Layer config parameters](https://github.com/hslayers/hslayers-ng/wiki/Layer-parameters)
 
-## Other
+### Other
 [Composition schema](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
 
 ## Developer's Guide
