@@ -12,9 +12,15 @@
 
 [Layer config parameters](https://github.com/hslayers/hslayers-ng/wiki/Layer-parameters)
 
-[Composition schema](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
+Panels
+
++ [Creating new panels](https://github.com/hslayers/hslayers-ng/wiki/Creating-new-panels)
 
 [Creating new panels](https://github.com/hslayers/hslayers-ng/wiki/Creating-new-panels)
+
+[Composition schema](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
+
+
 
 ## Developer's Guide
 
