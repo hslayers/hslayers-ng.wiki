@@ -2,6 +2,25 @@ Layer manager (switcher) displays layers added to a map grouped by topics simila
 
 [[/img/layer-manager.png|Layer manager panel]]
 
+# Enable/disable
+
+```
+import {HsConfig} from 'hslayers-ng';
+@Component({
+  selector: 'your-app-component',
+  templateUrl: 'your-app-component.html',
+})
+export class YourAppComponent {
+  constructor(hsConfig: HsConfig) {
+    this.HsConfig.update({
+      panelsEnabled: {
+        layermanager: true false,
+      }
+    });
+  }
+}
+```
+
 ## If not using HslayersModule containing all components 
 Add HsLayerManagerModule module import:
 ```
