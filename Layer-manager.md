@@ -22,7 +22,7 @@ export class YourAppComponent {
 ```
 
 ## If not using HslayersModule containing all components 
-Add HsLayerManagerModule module import:
+Add HsLayerManagerModule import:
 ```
 import {HsLayerManagerModule} from 'hslayers-ng';
 @NgModule({
