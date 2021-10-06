@@ -1,7 +1,11 @@
+# Catalogue
+
 [[/img/add-data-catalogue.png|Add data catalogue panel]]
 
+# Layer by URL
 [[/img/add-data-url.png|Add layer by URL]]
 
+# Layer by file upload
 [[/img/add-data-url.png|Add layer by file upload]]
 
 # Enable/disable
