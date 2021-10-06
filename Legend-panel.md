@@ -2,7 +2,28 @@ Legend panel gathers legends from all layers added to map and displays them in a
 
 [[/img/legends.png|Legend panel]]
 
-Add HsLegendModule module import:
+# Enable/disable
+
+```
+import {HsConfig} from 'hslayers-ng';
+@Component({
+  selector: 'your-app-component',
+  templateUrl: 'your-app-component.html',
+})
+export class YourAppComponent {
+  constructor(hsConfig: HsConfig) {
+    this.HsConfig.update({
+      panelsEnabled: {
+        legend: true //(true by default)
+      }
+    });
+  }
+}
+```
+
+## If not using HslayersModule containing all components 
+
+Add HsLegendModule import:
 ```
 import {HsLegendModule} from 'hslayers-ng';
 @NgModule({
