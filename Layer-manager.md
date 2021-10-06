@@ -14,7 +14,7 @@ export class YourAppComponent {
   constructor(hsConfig: HsConfig) {
     this.HsConfig.update({
       panelsEnabled: {
-        layermanager: true false,
+        layermanager: true //false,
       }
     });
   }
