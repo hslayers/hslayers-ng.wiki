@@ -2,3 +2,25 @@ Layer manager (switcher) displays layers added to a map grouped by topics simila
 
 [[/img/layer-manager.png|Layer manager panel]]
 
+Add HsLayerManagerModule module import:
+```
+import {HsLayerManagerModule} from 'hslayers-ng';
+@NgModule({
+  imports: [HsLayerManagerModule],
+})
+export class YourAppModule {}
+```
+
+Add HsLayerManagerComponent:
+```
+import {HsLayoutService, HsLayerManagerComponent} from 'hslayers-ng';
+@Component({
+  selector: 'your-app-component',
+  templateUrl: 'your-app-component.html',
+})
+export class YourAppComponent {
+  constructor(hsLayoutService: HsLayoutService) {
+    hsLayoutService.createPanel(HsLayerManagerComponent, {});
+  }
+}
+```
