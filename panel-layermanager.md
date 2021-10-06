@@ -1,1 +1,0 @@
-[[/img/layer-manager.png|Layer manager panel]]
