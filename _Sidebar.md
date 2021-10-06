@@ -10,7 +10,7 @@
 
 ### Panels
 
-+ [Add data](https://github.com/hslayers/hslayers-ng/wiki/panel-add-data)
++ [Add data](https://github.com/hslayers/hslayers-ng/wiki/Add-data-panel)
 + [Compositions](https://github.com/hslayers/hslayers-ng/wiki/panel-compositions)
 + [Draw](https://github.com/hslayers/hslayers-ng/wiki/panel-draw)
 + [Feature table](https://github.com/hslayers/hslayers-ng/wiki/panel-feature-table)
