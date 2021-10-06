@@ -6,7 +6,7 @@
 [[/img/add-data-url.png|Add layer by URL]]
 
 # Layer by file upload
-[[/img/add-data-url.png|Add layer by file upload]]
+[[/img/add-data-file.png|Add layer by file upload]]
 
 # Enable/disable
 
