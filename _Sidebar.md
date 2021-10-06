@@ -15,7 +15,7 @@
 + [Draw](https://github.com/hslayers/hslayers-ng/wiki/panel-draw)
 + [Feature table](https://github.com/hslayers/hslayers-ng/wiki/panel-feature-table)
 + [Language switcher](https://github.com/hslayers/hslayers-ng/wiki/panel-language)
-+ [Layer manager](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager-panel)
++ [Layer manager](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager)
 + [Legend](https://github.com/hslayers/hslayers-ng/wiki/Legend-panel)
 + [Measure](https://github.com/hslayers/hslayers-ng/wiki/panel-measure)
 + [Share map (permalink)](https://github.com/hslayers/hslayers-ng/wiki/panel-permalink)
