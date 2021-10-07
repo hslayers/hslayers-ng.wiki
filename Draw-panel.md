@@ -1,4 +1,4 @@
-# Draw panel
+# Drawing tools
 
 [[/img/draw.png|Draw panel]]
 
