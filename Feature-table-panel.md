@@ -32,7 +32,7 @@ import {HsFeatureTableModule} from 'hslayers-ng';
 export class YourAppModule {}
 ```
 
-Add HsFeatureTableComponentcomponent:
+Add HsFeatureTableComponent component:
 ```
 import {HsLayoutService, HsFeatureTableComponent} from 'hslayers-ng';
 @Component({
