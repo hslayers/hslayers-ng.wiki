@@ -1,4 +1,4 @@
-# Draw
+# Draw panel
 
 [[/img/draw.png|Draw panel]]
 
