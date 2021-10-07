@@ -1,4 +1,4 @@
-# Language
+# Language panel
 
 [[/img/language.png|Language panel]]
 
