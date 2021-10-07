@@ -1,4 +1,4 @@
-# Query (feature info) panel
+# Features selected
 
 [[/img/query_info_panel.png|Query panel]]
 
