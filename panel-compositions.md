@@ -1,4 +1,4 @@
-# Compositions
+# Compositions panel
 
 [[/img/compositions.png|Compositions panel]]
 
