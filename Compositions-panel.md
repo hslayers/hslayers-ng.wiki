@@ -1,4 +1,4 @@
-# Compositions panel
+# Available composition catalogue
 
 [[/img/compositions.png|Compositions panel]]
 
