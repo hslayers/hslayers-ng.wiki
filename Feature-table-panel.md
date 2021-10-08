@@ -14,7 +14,7 @@ export class YourAppComponent {
   constructor(hsConfig: HsConfig) {
     this.HsConfig.update({
       panelsEnabled: {
-        feature_table: true //(true by default)
+        feature_table: true //(false by default)
       }
     });
   }
