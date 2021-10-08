@@ -14,7 +14,7 @@ export class YourAppComponent {
   constructor(hsConfig: HsConfig) {
     this.HsConfig.update({
       panelsEnabled: {
-        tripPlanner: true //(true by default)
+        tripPlanner: true //(false by default)
       }
     });
   }
