@@ -29,7 +29,7 @@
 ### Map overlay components
 + [Toolbar](https://github.com/hslayers/hslayers-ng/wiki/Toolbar-component)
 + [Info](https://github.com/hslayers/hslayers-ng/wiki/Info-component)
-+ [Sidebar](https://github.com/hslayers/hslayers-ng/wiki/component-sidebar)
++ [Sidebar](https://github.com/hslayers/hslayers-ng/wiki/Sidebar-component)
 
 ### Toolbar items
 + [Info](https://github.com/hslayers/hslayers-ng/wiki/toolbar-search)
