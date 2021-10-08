@@ -27,7 +27,7 @@
 + [Creating new panels](https://github.com/hslayers/hslayers-ng/wiki/Creating-new-panels)
 
 ### Map overlay components
-+ [Toolbar](https://github.com/hslayers/hslayers-ng/wiki/component-toolbar)
++ [Toolbar](https://github.com/hslayers/hslayers-ng/wiki/Toolbar-component)
 + [Info](https://github.com/hslayers/hslayers-ng/wiki/component-info)
 + [Sidebar](https://github.com/hslayers/hslayers-ng/wiki/component-sidebar)
 
