@@ -1,0 +1,51 @@
+# Toolbar
+
+[[/img/toolbar.png|Toolbar component]]
+
+# Enable/disable
+
+```
+import {HsConfig} from 'hslayers-ng';
+@Component({
+  selector: 'your-app-component',
+  templateUrl: 'your-app-component.html',
+})
+export class YourAppComponent {
+  constructor(hsConfig: HsConfig) {
+    this.HsConfig.update({
+      componentsEnabled: {
+        toolbar: true, //(true by default)
+        guiOverlay: true //(true by default)
+      }
+      panelsEnabled: {
+        toolbar: true //(true by default)
+      }
+    });
+  }
+}
+```
+
+## If not using HslayersModule containing all components 
+
+Add HsToolbarModule import:
+```
+import {HsToolbarModule} from 'hslayers-ng';
+@NgModule({
+  imports: [HsToolbarModule],
+})
+export class YourAppModule {}
+```
+
+Add HsToolbarComponent component:
+```
+import {HsLayoutService, HsToolbarComponent} from 'hslayers-ng';
+@Component({
+  selector: 'your-app-component',
+  templateUrl: 'your-app-component.html',
+})
+export class YourAppComponent {
+  constructor(hsLayoutService: HsLayoutService) {
+    hsLayoutService.createOverlay(HsToolbarComponent, {});
+  }
+}
+```
