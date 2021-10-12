@@ -18,6 +18,7 @@
 + [Layer manager](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager)
 + [Legend](https://github.com/hslayers/hslayers-ng/wiki/Legend-panel)
 + [Measure](https://github.com/hslayers/hslayers-ng/wiki/Measure-panel)
++ [Search](https://github.com/hslayers/hslayers-ng/wiki/Search-panel)
 + [Share map (permalink)](https://github.com/hslayers/hslayers-ng/wiki/Permalink-panel)
 + [Print](https://github.com/hslayers/hslayers-ng/wiki/Print-panel)
 + [Query (feature info)](https://github.com/hslayers/hslayers-ng/wiki/Query-panel)
