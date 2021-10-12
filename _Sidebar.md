@@ -32,9 +32,9 @@
 + [Sidebar](https://github.com/hslayers/hslayers-ng/wiki/Sidebar-component)
 
 ### Toolbar items
-+ [Info](https://github.com/hslayers/hslayers-ng/wiki/toolbar-search)
-+ [Draw](https://github.com/hslayers/hslayers-ng/wiki/toolbar-draw)
-+ [Measure](https://github.com/hslayers/hslayers-ng/wiki/toolbar-measure)
++ [Info](https://github.com/hslayers/hslayers-ng/wiki/Search-toolbar)
++ [Draw](https://github.com/hslayers/hslayers-ng/wiki/Draw-toolbar)
++ [Measure](https://github.com/hslayers/hslayers-ng/wiki/Measure-toolbar)
 
 ### Configuration
 [App config parameters](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters)
