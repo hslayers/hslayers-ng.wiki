@@ -1,0 +1,49 @@
+# Search
+
+[[/img/search.png|Search toolbar component]]
+
+# Enable/disable
+
+```
+import {HsConfig} from 'hslayers-ng';
+@Component({
+  selector: 'your-app-component',
+  templateUrl: 'your-app-component.html',
+})
+export class YourAppComponent {
+  constructor(hsConfig: HsConfig) {
+    this.HsConfig.update({
+      componentsEnabled: {
+        toolbar: true, //(true by default)
+        guiOverlay: true, //(true by default)
+        searchToolbar: true, //(true by default)
+      }
+    });
+  }
+}
+```
+
+## If not using HslayersModule containing all components 
+
+Add HsSearchModule import:
+```
+import {HsSearchModule} from 'hslayers-ng';
+@NgModule({
+  imports: [HsSearchModule],
+})
+export class YourAppModule {}
+```
+
+Add HsSearchToolbarComponent component:
+```
+import {HsLayoutService, HsSearchToolbarComponent} from 'hslayers-ng';
+@Component({
+  selector: 'your-app-component',
+  templateUrl: 'your-app-component.html',
+})
+export class YourAppComponent {
+  constructor(hsLayoutService: HsLayoutService) {
+    hsLayoutService.createOverlay(HsSearchToolbarComponent, {});
+  }
+}
+```
