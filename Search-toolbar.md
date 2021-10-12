@@ -1,6 +1,6 @@
 # Search
 
-[[/img/search.png|Search toolbar component]]
+[[/img/search-toolbar.png|Search toolbar component]]
 
 # Enable/disable
 
