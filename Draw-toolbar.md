@@ -1,6 +1,6 @@
 # Draw toolbar
 
-[[/img/draw.png|Draw toolbar component]]
+[[/img/draw-toolbar.png|Draw toolbar component]]
 
 # Enable/disable
 
