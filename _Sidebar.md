@@ -33,7 +33,7 @@
 + [Sidebar](https://github.com/hslayers/hslayers-ng/wiki/Sidebar-component)
 
 ### Toolbar items
-+ [Info](https://github.com/hslayers/hslayers-ng/wiki/Search-toolbar)
++ [Search](https://github.com/hslayers/hslayers-ng/wiki/Search-toolbar)
 + [Draw](https://github.com/hslayers/hslayers-ng/wiki/Draw-toolbar)
 + [Measure](https://github.com/hslayers/hslayers-ng/wiki/Measure-toolbar)
 
