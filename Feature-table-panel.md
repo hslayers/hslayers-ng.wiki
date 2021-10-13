@@ -1,4 +1,4 @@
-# Feature table
+# Table
 
 [[/img/feature-table.png|Feature table panel]]
 
