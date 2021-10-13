@@ -1,4 +1,4 @@
-# Measurement
+# Measurements
 
 [[/img/measure.png|Measure panel]]
 
