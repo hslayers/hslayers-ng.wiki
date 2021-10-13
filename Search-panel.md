@@ -1,4 +1,4 @@
-# Search
+# Search results
 
 [[/img/search.png|Search panel]]
 
