@@ -1,5 +1,7 @@
 # Composition catalogue
 
+Compositions catalogue is used for listing all available map compositions from different data sources, that were added to HsConfig object inside the initial Angular app component. If 'Filter by map extent' is enabled, compositions will be filtered and displayed inside the list based on the view borders (extent) of the map. For additional filter options a small drop down window is available after pressing the toggle 'More'.
+
 [[/img/compositions.png|Compositions panel]]
 
 # Enable/disable
