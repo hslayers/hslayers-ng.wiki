@@ -1,5 +1,7 @@
 # Drawing tools
 
+Drawing tools allow the user to draw vector features, such as points, circles, lines, polygons, and add them to a new drawing layer or layer stored on the Layman server. The drawn feature will be saved in the layer, "Drawing to" points to. Each new feature added will also be the last feature selected. Details will be displayed in the drawing panel section below the drawing tools as 'Features selected'. Each feature can be edited after it is selected with the selection tool. To select multiple features, the user can use the box selection tool as an additional tool for the selection tool. Below the selection tool is also the option to select all features at once.
+
 [[/img/draw.png|Draw panel]]
 
 # Enable/disable
