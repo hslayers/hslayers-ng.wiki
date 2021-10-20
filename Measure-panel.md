@@ -17,7 +17,7 @@ export class YourAppComponent {
   constructor(hsConfig: HsConfig) {
     this.HsConfig.update({
       panelsEnabled: {
-        measure: true //(false by default)
+        measure: true //(true by default)
       }
     });
   }
