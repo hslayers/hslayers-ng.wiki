@@ -1,6 +1,6 @@
 # Search results
 
-The search tool is designed to help the user find the location of a place quickly and easily. Each found location is marked on the map with a point feature.
+The search panel is designed to help the user find the location of a place quickly and easily. Each found location is marked on the map with a point feature.
 
 [[/img/search.png|Search panel]]
 
