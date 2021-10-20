@@ -2,7 +2,7 @@
 
 This component lists all available layer features from layers added inside HsConfig.layersInFeatureTable array. It allows to sort the features based on their attributes, stats and filter them based on their name property. The user can also provide virtualAttributes to layer features, that can be used to perform various calculations, specify external resources, or customize operations. To set these attributes follow the guide.
 
-[[/img/feature-table.png|Feature table panel]]
+[[/img/feature_table.png|Feature table panel]]
 
 # Set feature table layers
 
