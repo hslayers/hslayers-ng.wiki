@@ -1,6 +1,24 @@
-# Language selection
+# Language switcher
+
+The user can change the interface language of the application by selecting one of the available languages from the language list. The list of available languages is based on the languages listed in the HsConfig.enabledLanguages section. Currently, all UI texts from English (the default language, if not set otherwise) are translated into Czech (cs), Slovak (sk), Latvian (lv), as well as partly French (fr) and Dutch (nl).
 
 [[/img/language.png|Language panel]]
+
+# Set default language
+
+```
+this.HsConfig.update({
+      language: 'lv',
+});
+```
+
+# Set enabled languages
+
+```
+this.HsConfig.update({
+      enabledLanguages: 'cs, lv',
+});
+```
 
 # Enable/disable
 
