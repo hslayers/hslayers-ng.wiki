@@ -1,5 +1,7 @@
 # Search
 
+The search toolbar has the same functionality as the search panel, except it is easy to hide and does not take up much screen space.
+
 [[/img/search-toolbar.png|Search toolbar component]]
 
 # Enable/disable
