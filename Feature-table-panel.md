@@ -65,7 +65,10 @@ Layer
       }),
     });
 ```
+The "zoom to" action exists in the function table code and only needs to be called as in the example.
+
 _In this example features are created only for show purposes_!
+
 
 # Enable/disable
 
