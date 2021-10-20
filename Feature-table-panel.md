@@ -1,6 +1,6 @@
 # Feature table
 
-This component lists all available layer features from layers added inside HsConfig.layersInFeatureTable array. It allows to sort the features based on their attributes, stats and filter them based on their name property.
+This component lists all available layer features from layers added inside HsConfig.layersInFeatureTable array. It allows to sort the features based on their attributes, stats and filter them based on their name property. The user can also provide virtualAttributes to layer features, that can be used to perform various calculations, specify external resources, or customize operations. To set these attributes follow the guide.
 
 [[/img/feature-table.png|Feature table panel]]
 
@@ -11,6 +11,61 @@ this.HsConfig.update({
       layersInFeatureTable: [vectorlayer],
 });
 ```
+
+# Set virtualAttributes for a layer
+
+Features
+```
+  const count = 5;
+    const features = new Array(count);
+    const e = 4500000;
+    for (let i = 0; i < count; ++i) {
+      const coordinates = [
+        2 * e * Math.random() - e,
+        2 * e * Math.random() - e,
+      ];
+      features[i] = new Feature({
+        geometry: new Point(coordinates),
+        name: "test",
+        population: Math.round(Math.random() * 5000000),
+      });
+    }
+```
+Layer
+```
+    const vectorlayer = new VectorLayer({
+      properties: {
+        virtualAttributes: {
+          area: function(feature: Feature<Geometry>){
+          const geom = feature.getGeometry().getExtent();
+          if(geom){
+            return (getArea(geom) / 10000).toFixed(2) + 'ha';
+          } else {
+            return '';
+          }
+        },
+          actions: function (feature: Feature<Geometry>) {
+            return {
+              operations: [
+                { action: "zoom to", feature },
+                {
+                  action: "custom action",
+                  customActionName: "My custom action",
+                  feature,
+                  customAction: async (feature) => {
+                    //Custom code goes here
+                  },
+                },
+              ],
+            };
+         },
+      },
+      source: new VectorSource({
+        features: features,
+      }),
+    });
+```
+_In this example features are created only for show purposes_!
 
 # Enable/disable
 
