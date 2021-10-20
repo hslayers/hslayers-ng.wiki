@@ -1,5 +1,8 @@
 # Measurements
 
+The user can quickly get calculations for different zones or routes using the measurement panel. To start using this tool, the user must click on the measurement toolbar button. The user can mark routes or geometric shapes on the map and obtain the corresponding measurements in the measurement panel, in the form of a list.
+
+
 [[/img/measure.png|Measure panel]]
 
 # Enable/disable
