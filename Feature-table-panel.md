@@ -1,6 +1,16 @@
-# Table
+# Feature table
+
+This component lists all available layer features from layers added inside HsConfig.layersInFeatureTable array. It allows to sort the features based on their attributes, stats and filter them based on their name property.
 
 [[/img/feature-table.png|Feature table panel]]
+
+# Set feature table layers
+
+```
+this.HsConfig.update({
+      layersInFeatureTable: [vectorlayer],
+});
+```
 
 # Enable/disable
 
