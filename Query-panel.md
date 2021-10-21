@@ -1,5 +1,7 @@
 # Info about features selected
 
+The Query info panel is designed to view and edit (if possible) detailed information about all highlighted features. The user can add new attribute fields, zoom in on the feature in the map view, copy the feature or move it to another layer, download the feature as a WKT or GeoJSON file and delete it. The panel also provides the ability to see the coordinates of the selected feature, as well as the option to switch the coordinate system from EPSG: 4326 to EPSG:3857.
+
 [[/img/query_info_panel.png|Query panel]]
 
 # Enable/disable
