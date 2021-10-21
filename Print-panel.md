@@ -1,5 +1,7 @@
 # Print the map
 
+The print panel allows the user to print the rendered map and specify its name in the title.
+
 [[/img/print.png|Print panel]]
 
 # Enable/disable
