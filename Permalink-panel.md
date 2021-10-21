@@ -1,5 +1,7 @@
 # Share map
 
+The sharing panel allows the user to share the map as a simple image, obtained by copying the map view, or as an permalink, preserving the layers and structure of the map composition, allowing another user to further process the map. Sharing is also instantly available on a variety of social networks, such as Twitter, Skype, Facebook, and more.
+
 [[/img/share-map.png|Share map (permalink) panel]]
 
 # Enable/disable
