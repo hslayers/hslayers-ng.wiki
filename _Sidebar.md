@@ -31,6 +31,7 @@
 + [Toolbar](https://github.com/hslayers/hslayers-ng/wiki/Toolbar-component)
 + [Info](https://github.com/hslayers/hslayers-ng/wiki/Info-component)
 + [Sidebar](https://github.com/hslayers/hslayers-ng/wiki/Sidebar-component)
++ [Popup](https://github.com/hslayers/hslayers-ng/wiki/Popup-component)
 
 ### Toolbar items
 + [Search](https://github.com/hslayers/hslayers-ng/wiki/Search-toolbar)
