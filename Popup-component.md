@@ -20,6 +20,14 @@ export class YourAppComponent {
 ```
 
 ## If not using HslayersModule containing all components 
+Add HsQueryModule import:
+```
+import {HsQueryModule} from 'hslayers-ng';
+@NgModule({
+  imports: [HsQueryModule],
+})
+export class YourAppModule {}
+```
 
 Add HsQueryFeaturePopupComponent component:
 ```
