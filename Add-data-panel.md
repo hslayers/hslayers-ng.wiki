@@ -10,12 +10,15 @@ List of useful config parameters for the add data panel can be found here:
 
 [allowAddExternalDatasets](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#allowaddexternaldatasets)
 
-[dspaging](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#dspaging)
-
 [connectTypes](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#connectTypes)
 
 [uploadTypes](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#uploadTypes)
 
+[datasources](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#datasources-1)
+
+[dspaging](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#dspaging)
+
+[dss_disallow_add](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#dss_disallow_add)
 
 # Add datasources
 ```
