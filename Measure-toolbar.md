@@ -28,7 +28,7 @@ export class YourAppComponent {
 
 ## If not using HslayersModule containing all components 
 
-Add HsMeasureModuleimport:
+Add HsMeasureModule import:
 ```
 import {HsMeasureModule} from 'hslayers-ng';
 @NgModule({
