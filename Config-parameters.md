@@ -231,7 +231,9 @@ Boolean. Default: true. Setting which allows adding of user provided WMS, vector
 
 ### connectTypes
 
-Array of possible dataset types in own panel. Default value is `["", "WMS", "KML", "GeoJSON"]`.
+Array of possible dataset types in own panel. Default value:
+
+URL `[{id: 'wms', text: 'WMS'}, {id: 'wmts', text: 'WMTS'}, {id: 'wfs', text: 'WFS'}, {id: 'kml', text: 'KML'}, {id: 'gpx', text: 'GPX'}, {id: 'geojson', text: 'GeoJSON'}, {id: 'arcgis', text: 'ArcGIS Map Server'}, {id: 'shp', text: 'Shapefile'}]`.
 
 ### datasources
 
