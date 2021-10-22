@@ -4,6 +4,26 @@ Compositions catalogue is used for listing all available map compositions from d
 
 [[/img/compositions.png|Compositions panel]]
 
+# Config parameters
+
+List of useful config parameters for the compositions panel can be found here:
+
+[status_manager_url](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#status_manager_url)
+
+[datasources](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#datasources-1)
+
+[dspaging](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#dspaging)
+
+[social_hashtag](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#social_hashtag)
+
+[open_lm_after_comp_loaded](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#open_lm_after_comp_loaded)
+
+[saveMapStateOnReload](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#saveMapStateOnReload)
+
+[permalinkLocation](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#permalinkLocation)
+
+[project_name](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#project_name)
+
 # Enable/disable
 
 ```
