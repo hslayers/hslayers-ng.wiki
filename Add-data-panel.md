@@ -4,6 +4,12 @@ Catalogue is used for listing all available layers from different data sources, 
 
 [[/img/add-data-catalogue.png|Add data catalogue panel]]
 
+# Config parameters
+
+List of useful config parameters for the add data panel can be found here:
+
+[Datasources](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#Datasources)
+
 # Add datasources
 ```
 this.HsConfig.update({
