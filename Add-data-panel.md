@@ -8,7 +8,12 @@ Catalogue is used for listing all available layers from different data sources, 
 
 List of useful config parameters for the add data panel can be found here:
 
-[Datasources](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#Datasources)
+[allowAddExternalDatasets](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#allowaddexternaldatasets)
+
+[dspaging](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#dspaging)
+
+[connectTypes](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#connectTypes)
+
 
 # Add datasources
 ```
