@@ -14,6 +14,8 @@ List of useful config parameters for the add data panel can be found here:
 
 [connectTypes](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#connectTypes)
 
+[uploadTypes](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#uploadTypes)
+
 
 # Add datasources
 ```
