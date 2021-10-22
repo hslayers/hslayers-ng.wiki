@@ -1,0 +1,3 @@
+```
+this.hsLayoutService.createOverlay(HsQueryFeaturePopupComponent, {});
+```
