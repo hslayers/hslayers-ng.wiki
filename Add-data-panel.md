@@ -20,6 +20,8 @@ List of useful config parameters for the add data panel can be found here:
 
 [dss_disallow_add](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#dss_disallow_add)
 
+[proxyPrefix](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#proxyPrefix)
+
 # Add datasources
 ```
 this.HsConfig.update({
