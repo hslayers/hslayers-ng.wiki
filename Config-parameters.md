@@ -258,12 +258,6 @@ _OPTIONAL_
 _Description:_ A scalar used to exaggerate the terrain. Default value is 1.0. Note that terrain exaggeration will not modify any other primitive as they are positioned relative to the ellipsoid.
 
 ## Status Manager and Compositions Catalogue
-### `advanced_form`
-
-_Type:_ `Boolean`
-
-_Description:_ Use advanced form of status creator to save compositions.
-
 ### `comp_keywords`
 
 _DEPRECATED_
