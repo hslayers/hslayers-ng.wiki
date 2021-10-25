@@ -89,6 +89,8 @@ _OPTIONAL_ Boolean.
 
 ### layerTooltipDelay
 
+### clusteringDistance Minimum distance in pixels between clusters
+
 ### layer_order
 
 '1' for ascending order, '-1' for descending. Layers are ordered by position in the layer array (default_layers config option).
