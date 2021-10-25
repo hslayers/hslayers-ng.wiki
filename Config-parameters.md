@@ -758,6 +758,12 @@ _Type:_ `String`
 
 _Description:_ How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'
 
+### `query`
+
+_Type:_ `Object`
+
+_Description:_ Object for setting query options
+
 ### `query.multi`
 
 _Type:_ `Boolean`
