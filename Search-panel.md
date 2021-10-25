@@ -4,6 +4,14 @@ The search panel is designed to help the user find the location of a place quick
 
 [[/img/search.png|Search panel]]
 
+# Config parameters
+
+List of useful config parameters for the search panel can be found here:
+
+[searchProvider](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#searchProvider)
+
+[geonamesUser](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#geonamesUser)
+
 # Enable/disable
 
 ```
