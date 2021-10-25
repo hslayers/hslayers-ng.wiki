@@ -6,7 +6,7 @@ Drawing tools allow the user to draw vector features, such as points, circles, l
 
 # Config parameters
 
-List of useful config parameters for the compositions panel can be found here:
+List of useful config parameters for the draw panel can be found here:
 
 [defaultDrawLayerPath](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#defaultDrawLayerPath)
 
