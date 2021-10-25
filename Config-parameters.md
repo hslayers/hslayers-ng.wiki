@@ -276,6 +276,10 @@ _Description:_ Show drop-down for filtering of compositions based on keywords.
 
 ### `compositions_catalogue_url`
 
+_DEPRECATED_
+
+_REMOVED_
+
 _Type:_ `String`
 
 _Description:_ URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
