@@ -770,6 +770,8 @@ _Type:_ `Boolean`
 
 _Description:_ Allow selecting and displaying info about multiple vector layer features.
 
+_Default:_ `false`
+
 ### `search_provider`
 
 _Type:_ `String`
