@@ -2,6 +2,12 @@
 
 [[/img/toolbar.png|Toolbar component]]
 
+# Config parameters
+
+List of useful config parameters for the sidebar component can be found here:
+
+[componentsEnabled](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#componentsEnabled)
+
 # Enable/disable
 
 ```
