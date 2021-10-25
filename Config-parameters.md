@@ -155,6 +155,8 @@ _Description:_ Should Cesium animate 3D objects.
 
 ### `cesiumBase`
 
+_Type:_ `String`
+
 _Description:_ Directory of Cesium library. Example: ./node_modules/cesium/Build/Cesium/
 
 ### `cesiumBingKey`
@@ -512,19 +514,13 @@ _DEPRECATED, replaced by SASS variables. See [Styles](https://github.com/hslayer
 
 _Version added: 1.13.0_
 
-_Type:_ `Object`
+_Type:_ `String`
 
-_Description:_ In case of Bootstrap design there is a possibility to define custom style of some components (only sidebar at the moment).
+_Description:_ Set the application style theme
 
 _Example:_
 ```
-{
-    sidebar: {
-        background:'your-color',
-        itemColor: 'your-color',
-        activeItemColor: 'your-color'
-    }
-}
+theme: 'dark'
 ```
 
 ### `draggable_windows`
