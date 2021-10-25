@@ -4,6 +4,12 @@ The Query info panel is designed to view and edit (if possible) detailed informa
 
 [[/img/query_info_panel.png|Query panel]]
 
+# Config parameters
+
+List of useful config parameters for the query panel can be found here:
+
+[queryPoint](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#queryPoint)
+
 # Enable/disable
 
 ```
