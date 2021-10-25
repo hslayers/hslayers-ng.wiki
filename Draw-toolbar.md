@@ -4,7 +4,7 @@
 
 # Config parameters
 
-List of useful config parameters for the draw panel can be found here:
+List of useful config parameters for the draw toolbar can be found here:
 
 [componentsEnabled](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#componentsEnabled)
 
