@@ -4,6 +4,28 @@ The Save Map panel is used to save map composition data to the Layman data serve
 
 [[/img/save-map.png|Save map panel]]
 
+# Config parameters
+
+List of useful config parameters for the save map panel can be found here:
+
+[project_name](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#project_name)
+
+[advancedForm](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#advancedForm)
+
+[hostname](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#hostname)
+
+[hostname.status_manager](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#hostnamestatus_manager)
+
+[hostname.status_manager.url](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#hostnamestatus_managerurl)
+
+[hostname.user.url](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#hostnameuserurl)
+
+[hostname.default](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#hostnamedefault)
+
+[hostname.default.url](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#hostnamedefaulturl)
+
+[status_manager_url](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#status_manager_url)
+
 # Author information
 
 [[/img/save-map-author.png|Save map author information]]
