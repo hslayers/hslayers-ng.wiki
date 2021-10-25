@@ -2,6 +2,12 @@
 
 [[/img/trip-planner.png|Trip planner panel]]
 
+# Config parameters
+
+List of useful config parameters for the trip planner panel can be found here:
+
+[default_layers](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#default_layers)
+
 # Enable/disable
 
 ```
