@@ -4,6 +4,12 @@ This component lists all available layer features from layers added inside HsCon
 
 [[/img/feature_table.png|Feature table panel]]
 
+# Config parameters
+
+List of useful config parameters for the compositions panel can be found here:
+
+[layersInFeatureTable](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#layersInFeatureTable)
+
 # Set feature table layers
 
 ```
