@@ -4,6 +4,16 @@ A tooltip-like panel can be added when hovering over or clicking a feature to di
 
 [[/img/popup.png|Popup component]]
 
+# Config parameters
+
+List of useful config parameters for the feature popup component can be found here:
+
+[queryPoint](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#queryPoint)
+
+[popUpDisplay](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#popUpDisplay)
+
+[query.multi](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#querymulti)
+
 # Enable/disable
 
 ```
