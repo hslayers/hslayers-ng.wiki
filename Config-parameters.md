@@ -30,13 +30,13 @@ The following page describes all the configuration options grouped by theme.
 
 ## Map
 
-### `box_layers: Array<any>`
+### `box_layers: Array<Layer<Source>>`
 
 - An array of ol.layer.Group objects, which is used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.
 
-### `default_layers: `
+### `default_layers: Array<Layer<Source>>`
 
-Array of layers which are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc. Example:
+- Array of layers which are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc. Example:
 ```
 new ol.layer.Tile({
     title: "Ilida plastics kg/ha per year",
@@ -57,9 +57,9 @@ new ol.layer.Tile({
 })
 ```
 
-### default_view
+### `default_view: ol.View`
 
-OpenLayers view which specifies default map center, projection, zoom etc. Example:
+- OpenLayers view which specifies default map center, projection, zoom etc. Example:
 ```
 new ol.View({
     center: ol.proj.transform([17.474129, 52.574000], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
@@ -68,13 +68,13 @@ new ol.View({
 })
 ```
 
-### mapControls
+### `mapControls: Boolean`
 
-Override list of OpenLayers controls to use on the map.
+- Override list of OpenLayers controls to use on the map.
 
-### saveMapStateOnReload
+### `saveMapStateOnReload: Boolean`
 
-Boolean. When set to true, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload. Default: true
+- When set to true, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload. Default: true
 
 ### `zoomWithModifierKeyOnly: Boolean`
 
@@ -87,9 +87,15 @@ _OPTIONAL_
 
 ## Layer Manager
 
-### layerTooltipDelay
+### `timeDisplayFormat: String`
 
-### `clusteringDistance : Number`
+- Specifies time display format for layer manager time-aware WMS layers.
+
+### `layerTooltipDelay: Number`
+
+- Sets a delay for tooltip closing
+
+### `clusteringDistance: Number`
 
 - Minimum distance in pixels between clusters
 
@@ -97,9 +103,9 @@ _OPTIONAL_
 
 - Determines behavior of exclusive layers (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity
 
-### open_lm_after_comp_loaded
+### `open_lm_after_comp_loaded: Boolean`
 
-Set to true to open layer manager when map composition is loaded.
+- Set to true to open layer manager when map composition is loaded.
 
 ### `reverseLayerList : Boolean`
 
