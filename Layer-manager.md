@@ -8,6 +8,16 @@ List of useful config parameters for the layer manager panel can be found here:
 
 [clusteringDistance](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#clusteringDistance)
 
+[reverseLayerList](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#reverseLayerList)
+
+[box_layers](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#box_layers)
+
+[pathExclusivity](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#pathExclusivity)
+
+
+
+Minimum distance in pixels between clustersMinimum distance in pixels between clusters
+
 # Enable/disable
 
 ```
