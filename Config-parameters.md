@@ -30,11 +30,11 @@ The following page describes all the configuration options grouped by theme.
 
 ## Map
 
-### box_layers
+### `box_layers: Array<any>`
 
-An array of ol.layer.Group objects, which is used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.
+- An array of ol.layer.Group objects, which is used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.
 
-### default_layers
+### `default_layers: `
 
 Array of layers which are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc. Example:
 ```
@@ -76,11 +76,11 @@ Override list of OpenLayers controls to use on the map.
 
 Boolean. When set to true, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload. Default: true
 
-### zoomWithModifierKeyOnly
+### `zoomWithModifierKeyOnly: Boolean`
 
 _Version added: 1.12.0_
 
-_OPTIONAL_ Boolean.
+_OPTIONAL_
 
 - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.
 - false: default. No additional key is required. Map zooms on sole mouse-scroll event.
@@ -89,17 +89,21 @@ _OPTIONAL_ Boolean.
 
 ### layerTooltipDelay
 
-### `clusteringDistance : Number` - Minimum distance in pixels between clusters
+### `clusteringDistance : Number`
 
-### layer_order
+- Minimum distance in pixels between clusters
 
-'1' for ascending order, '-1' for descending. Layers are ordered by position in the layer array (default_layers config option).
+### `pathExclusivity: Boolean`
+
+- Determines behavior of exclusive layers (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity
 
 ### open_lm_after_comp_loaded
 
 Set to true to open layer manager when map composition is loaded.
 
-### `reverseLayerList : Boolean` - Display layer manager layers in reverse order
+### `reverseLayerList : Boolean`
+
+- Display layer manager layers in reverse order
 
 ## Cesium 3D Maps
 
