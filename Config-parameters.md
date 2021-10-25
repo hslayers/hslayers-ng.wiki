@@ -612,6 +612,16 @@ _Description:_ One of 'left', 'right' or 'invisible'.
 
 _Default:_ `right`
 
+### `sidebarToggleable`
+
+_Type:_ `Boolean`
+
+_OPTIONAL_
+
+_Description:_ Enable sidebar function to open/close sidebar (if false sidebar panel cannot be opened/closed through GUI)
+
+_Default:_ `true`
+
 ### `sidebarClosed`
 
 _Version added: 1.12.0_
