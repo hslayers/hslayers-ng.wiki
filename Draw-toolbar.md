@@ -2,6 +2,18 @@
 
 [[/img/draw-toolbar.png|Draw toolbar component]]
 
+# Config parameters
+
+List of useful config parameters for the draw panel can be found here:
+
+[componentsEnabled](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#componentsEnabled)
+
+[defaultDrawLayerPath](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#defaultDrawLayerPath)
+
+[openQueryPanelOnDrawEnd](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#openQueryPanelOnDrawEnd)
+
+[preserveLastSketchPoint](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#preserveLastSketchPoint)
+
 # Enable/disable
 
 ```
