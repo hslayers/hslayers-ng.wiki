@@ -14,9 +14,8 @@ List of useful config parameters for the layer manager panel can be found here:
 
 [pathExclusivity](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#pathExclusivity)
 
+[timeDisplayFormat](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#timeDisplayFormat)
 
-
-Minimum distance in pixels between clustersMinimum distance in pixels between clusters
 
 # Enable/disable
 
