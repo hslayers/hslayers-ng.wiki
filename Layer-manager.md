@@ -2,6 +2,12 @@ Layer manager (switcher) displays layers added to a map grouped by topics simila
 
 [[/img/layer-manager.png|Layer manager panel]]
 
+# Config parameters
+
+List of useful config parameters for the layer manager panel can be found here:
+
+[clusteringDistance](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#clusteringDistance)
+
 # Enable/disable
 
 ```
