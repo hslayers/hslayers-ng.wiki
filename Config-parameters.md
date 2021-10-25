@@ -363,6 +363,10 @@ _Description:_ URL or path of status manager. Usually it is on the same server a
 
 _Version added: 1.14.0_
 
+_DEPRECATED_
+
+_REMOVED_ since 6.1.0.
+
 _Type:_ `Boolean`
 
 _Description:_ Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.
@@ -426,12 +430,16 @@ _Example:_
 
 _DEPRECATED_ since 1.15.2.
 
+_REMOVED_ since 2.5.0.
+
 _Description:_ Use datasource endpoints paging.itemsPerPage property.
 How many items to display in dataset list.
 
-_REMOVED_ since 2.5.0.
-
 ### `dss_disallow_add`
+
+_DEPRECATED_
+
+_REMOVED_
 
 _Type:_ `Boolean`
 
@@ -457,6 +465,12 @@ _Description:_ For adding additional geo-data search providers
 _Type:_ `String`
 
 _Description:_ Geonames API username
+
+### `search_provider`
+
+_Type:_ `String`
+
+_Description:_ Specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.
 
 ## GUI
 ### `assetsPath`
@@ -520,6 +534,8 @@ _Type:_ `String`
 
 _EXPERIMENTAL_
 
+_REMOVED_
+
 _Description:_ ! Set this to 'md' to use Material Design instead of Bootstrap.
 
 ### `mapInteractionsEnabled`
@@ -547,6 +563,8 @@ theme: 'dark'
 
 ### `draggable_windows`
 
+_REMOVED_
+
 _Type:_ `Boolean`
 
 _Description:_ Specify if panels can be dragged out of side-panel.
@@ -562,6 +580,8 @@ _Description:_ Use `componentsEnabled.geolocationButton` parameter instead.
 ### `importCss`
 
 _DEPRECATED_
+
+_REMOVED_
 
 _Type:_ `Boolean`
 
@@ -652,6 +672,8 @@ _Description:_ Specify whether sidebar should be opened or closed on startup
 
 _DEPRECATED_
 
+_REMOVED_
+
 _Description:_ Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].
 
 ## Sharing
@@ -729,6 +751,8 @@ _Description:_ Specifies if query panel should be opened when finished drawing.
 
 _DEPRECATED_
 
+_REMOVED_
+
 _Type:_ `Array<Object>`
 
 _Description:_ Layers to be crossfilterable. Each element is an object which contains layer indexes and feature property to group/count the features. 
@@ -789,12 +813,6 @@ _Type:_ `Boolean`
 _Description:_ Allow selecting and displaying info about multiple vector layer features.
 
 _Default:_ `false`
-
-### `search_provider`
-
-_Type:_ `String`
-
-_Description:_ Specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.
 
 ### `useProxy`
 
