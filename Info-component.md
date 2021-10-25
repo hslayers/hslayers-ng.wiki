@@ -2,6 +2,12 @@
 
 [[/img/info-overlay.png|Info component]]
 
+# Config parameters
+
+List of useful config parameters for the info component can be found here:
+
+[componentsEnabled](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#componentsEnabled)
+
 # Enable/disable
 
 ```
