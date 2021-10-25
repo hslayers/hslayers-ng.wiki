@@ -89,7 +89,7 @@ _OPTIONAL_ Boolean.
 
 ### layerTooltipDelay
 
-### clusteringDistance Minimum distance in pixels between clusters
+### `clusteringDistance : Number` - Minimum distance in pixels between clusters
 
 ### layer_order
 
@@ -98,6 +98,8 @@ _OPTIONAL_ Boolean.
 ### open_lm_after_comp_loaded
 
 Set to true to open layer manager when map composition is loaded.
+
+### `reverseLayerList : Boolean` - Display layer manager layers in reverse order
 
 ## Cesium 3D Maps
 
