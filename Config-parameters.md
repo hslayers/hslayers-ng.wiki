@@ -266,6 +266,10 @@ _Description:_ Use advanced form of status creator to save compositions.
 
 ### `comp_keywords`
 
+_DEPRECATED_
+
+_REMOVED_
+
 _Type:_ `Boolean`
 
 _Description:_ Show drop-down for filtering of compositions based on keywords.
