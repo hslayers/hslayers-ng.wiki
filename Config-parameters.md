@@ -145,6 +145,8 @@ _Description:_ Display layer manager layers in reverse order
 ## Cesium 3D Maps
 ### `cesiumAccessToken`
 
+_Type:_ `String`
+
 _Description:_ Access token for Cesium. Register for it here: https://cesium.com/ion/assets/
 
 ### `cesiumAnimation`
@@ -160,6 +162,8 @@ _Type:_ `String`
 _Description:_ Directory of Cesium library. Example: ./node_modules/cesium/Build/Cesium/
 
 ### `cesiumBingKey`
+
+_Type:_ `String`
 
 _Description:_ API key for Bing maps used as Cesium base layer. See: https://www.bingmapsportal.com/
 
@@ -239,6 +243,12 @@ _OPTIONAL_
 
 _Description:_ Objects between which user will be able to choose in layer manager. See terrain_provider config option.
 
+### `newTerrainProviderOptions`
+
+_OPTIONAL_
+
+_Description:_ Specifies new terrain provider options for cesium map.
+
 ### `terrainExaggeration`
 
 _Type:_ `Number`
@@ -292,6 +302,10 @@ _Description:_ Fully qualified domain name part of the URL used as the remote en
 
 ### `hostname.compositions_catalogue`
 
+_DEPRECATED_
+
+_REMOVED_
+
 _Type:_ `String`
 
 _Description:_ URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
@@ -312,17 +326,23 @@ _Type:_ `String`
 
 ### `hostname.user.type`
 
+_DEPRECATED_
+
+_REMOVED_
+
 _Type:_ `String`
 
 _Description:_ The type of the hostname (denoting for which purposes it should be used) – e.g. compositions_catalogue (for compositions catalogue), status_manager (for status manages), default (fallback for the previous two), user (overriding the defaults).
 
 ### `hostname.user.editable`
 
+_DEPRECATED_
+
+_REMOVED_
+
 _Type:_ `Boolean`
 
 _Description:_ Should be able to delete or change this hostname object from the list of hostnames.
-
-### `hostnames`
 
 ### `project_name`
 
@@ -418,7 +438,7 @@ _Description:_ Specify if datasets must not be allowed to be added to map.
 ## Feature table
 ### `layersInFeatureTable`
 
-_Type:_ `Array<Layer<Source>>`
+_Type:_ `Array<VectorLayer<VectorSource<Geometry>>>`
 
 _Description:_ Layers used in the feature table panel (undefined by default).
 
