@@ -4,6 +4,16 @@ The search toolbar has the same functionality as the search panel, except it is 
 
 [[/img/search-toolbar.png|Search toolbar component]]
 
+# Config parameters
+
+List of useful config parameters for the search toolbar can be found here:
+
+[componentsEnabled](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#componentsEnabled)
+
+[searchProvider](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#searchProvider)
+
+[geonamesUser](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#geonamesUser)
+
 # Enable/disable
 
 ```
