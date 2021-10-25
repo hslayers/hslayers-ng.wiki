@@ -30,7 +30,7 @@ The following page describes all the configuration options grouped by theme.
 
 ## Map
 
-### `box_layers: Array<Layer<Source>>`
+### `box_layers: Array<any>`
 
 - An array of ol.layer.Group objects, which is used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.
 
