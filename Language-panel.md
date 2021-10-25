@@ -4,6 +4,14 @@ The user can change the interface language of the application by selecting one o
 
 [[/img/language.png|Language panel]]
 
+# Config parameters
+
+List of useful config parameters for the compositions panel can be found here:
+
+[enabledLanguages](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#enabledLanguages)
+
+[language](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#language)
+
 # Set default language
 
 ```
