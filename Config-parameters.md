@@ -410,6 +410,20 @@ _Type:_ `Array<Layer<Source>>`
 
 _Description:_ Layers used in the feature table panel (undefined by default).
 
+
+## Search
+### `searchProvider`
+
+_Type:_ `String | Function | Object`
+
+_Description:_ For adding additional geo-data search providers
+
+### `geonamesUser`
+
+_Type:_ `String`
+
+_Description:_ Geonames API username
+
 ## GUI
 ### `assetsPath`
 
