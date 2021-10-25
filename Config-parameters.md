@@ -454,17 +454,17 @@ Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css ,
 
 ## Sharing
 
-### permalinkLocation
+### `permalinkLocation: Object`
 
 Object which specifies parameters for generation of shareable link of the map.
 
-### permalinkLocation.origin
+### `permalinkLocation.origin: String`
 
-Domain name of URL where parmalink points to.
+- Domain name of URL where parmalink points to.
 
-### permalinkLocation.pathname
+### `permalinkLocation.pathname: String`
 
-Path name of application on the server which permalink points to.
+- Path name of application on the server which permalink points to.
 
 ### shortenUrl
 
