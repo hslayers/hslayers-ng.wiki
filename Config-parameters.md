@@ -287,6 +287,12 @@ _REMOVED_ since 2.5.0.
 
 Boolean parameter to specify, that datasets must not be allowed to be added to map.
 
+## Feature table
+
+### layersInFeatureTable
+
+Array of layers used in the feature table panel (undefined by default).
+
 ## GUI
 ### assetsPath
 
