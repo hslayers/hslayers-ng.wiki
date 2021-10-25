@@ -6,7 +6,7 @@ This component lists all available layer features from layers added inside HsCon
 
 # Config parameters
 
-List of useful config parameters for the compositions panel can be found here:
+List of useful config parameters for the feature table panel can be found here:
 
 [layersInFeatureTable](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#layersInFeatureTable)
 
