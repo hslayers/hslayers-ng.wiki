@@ -260,6 +260,12 @@ _Type:_ `String`
 
 _Description:_ URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
 
+### `advancedForm`
+
+_Type:_ `Boolean`
+
+_Description:_ Specifies if advanced save map form should be created.
+
 ### `hostname`
 
 _Type:_ `Object`
