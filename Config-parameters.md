@@ -690,6 +690,13 @@ _Example:_
 ```
 
 ## Other
+
+### `openQueryPanelOnDrawEnd`
+
+_Type:_ `Boolean`
+
+_Description:_ Specifies if query panel should be opened when finished drawing.
+
 ### `crossfilterable_layers`
 
 _DEPRECATED_
