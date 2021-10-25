@@ -4,6 +4,22 @@ The sharing panel allows the user to share the map as a simple image, obtained b
 
 [[/img/share-map.png|Share map (permalink) panel]]
 
+# Config parameters
+
+List of useful config parameters for the permalink panel can be found here:
+
+[default_layers](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#default_layers)
+
+[permalinkLocation](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#permalinkLocation)
+
+[permalinkLocation.origin](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#permalinklocationorigin)
+
+[permalinkLocation.pathname](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#permalinkLocationpathname)
+
+[project_name](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#project_name)
+
+[social_hashtag](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#social_hashtag)
+
 # Enable/disable
 
 ```
