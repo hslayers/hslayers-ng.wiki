@@ -6,7 +6,7 @@ The user can change the interface language of the application by selecting one o
 
 # Config parameters
 
-List of useful config parameters for the compositions panel can be found here:
+List of useful config parameters for the language panel can be found here:
 
 [enabledLanguages](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#enabledLanguages)
 
