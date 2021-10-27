@@ -63,6 +63,8 @@ _Description:_ The DOM element or ID that will contain the CreditDisplay. If not
 
 ### `createWorldTerrainOptions`
 
+_Type:_ `Object`
+
 _OPTIONAL_
 
 _Description:_ If no terrain_provider config parameter is present, then createWorldTerrainOptions object is used in Cesium.createWorldTerrain function to create terrain layer. See: https://cesiumjs.org/Cesium/Build/Documentation/createWorldTerrain.html
