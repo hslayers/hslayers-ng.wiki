@@ -3,6 +3,9 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 
 * `abstract: String` - description of layer which is shown in layer editor and as a tooltip in layermanager panel
 * `active: Boolean` - Used for layer [Group](https://openlayers.org/en/latest/apidoc/module-ol_layer_Group-LayerGroup.html) to indicate currently active group (theme) which is shown thumbnails in layermanager.
+* `access_rights: Object` - Access rights set for Layman server
+  * `access_rights.write: string` - Write access rights
+  * `access_rights.read: string` - Read access rights
 * `attribution: Object` - Layers attribution info which is an object containing attributes:
   * `logoUrl: Object` - containing image format and URL path to the image
     * `format: String` - image format
@@ -11,6 +14,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
   * `title: String` - attribution title
 * `autoLegend: Boolean` - Allows to disable creation of automatic legend, either in Legend panel or in LayerManager settings. Default: true. Version added: 5.0
 * `base: Boolean` - layer will act as base layer for the map
+* `capabilities: Object` - Cached capabilities
 * `cluster: Boolean` - layer containing features will be grouped into clusters based on the configurable [distance](https://openlayers.org/en/latest/apidoc/module-ol_source_Cluster-Cluster.html#setDistance) between features
 * `customInfoTemplate: String` - BROKEN - Html template to use instead of the default `info` panel template for displaying getFeatureInfo results and selected vector feactures attributes.
 * `definition: Object` - An object used to describe how a vector layers features should be populated, which is used when encoding the layers into [composition format](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
@@ -58,6 +62,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * `queryFilter`: Function(map:ol​/Map, layer, pixel) - Function which must be undefined or return true to execute getFeature requests for speciffic layers and pixels. map.getCoordinateFromPixel(pixel) can be used to disable GetFeatureInfo requests at certain coordinates.
 * `removable: Boolean` - Needs to be true for the layer to be removable by clicking `Remove all layers` button in the UI. Default true for all layers added by user using the UI. Default false for all layers added by applications configuration provided through HsConfig or hslayersNgConfig.
 * `showInLayerManager: Boolean` - layer is visible inside Layermanager panel
+* `sld: String` - Styled Layer Descriptor (SLD)
 * `sublayers: String - Comma seperated list of sublayer names to override the sublayers list of a container layer in case it contains too many sublayers and only a subset is needed to be displayed.
 * `thumbnail: string` - Filename of thumbnail image used in base map picker which needs to be placed in this.HsUtilsService.getAssetsPath() + 'img/' directory
 * `title: String` - layer human readable title of layer. Can be translated using `HsConfig.translationOverrides` i.e: 
@@ -82,6 +87,8 @@ layer.set('virtualAttributes', {
           }
         })
 ```
+* `workspace: string`: - Currently logged in Layman username
+* `wfsUrl: string`: - External WFS url
 
 ## Feature
 Additionally, we extend OpenLayers' [Feature](https://openlayers.org/en/latest/apidoc/module-ol_Feature-Feature.html) with these parametres:
