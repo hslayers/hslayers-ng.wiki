@@ -13,7 +13,6 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * `base: Boolean` - layer will act as base layer for the map
 * `cluster: Boolean` - layer containing features will be grouped into clusters based on the configurable [distance](https://openlayers.org/en/latest/apidoc/module-ol_source_Cluster-Cluster.html#setDistance) between features
 * `customInfoTemplate: String` - BROKEN - Html template to use instead of the default `info` panel template for displaying getFeatureInfo results and selected vector feactures attributes.
-* `declutter: Boolean` - Hide overlaping features in a vector layer
 * `definition: Object` - An object used to describe how a vector layers features should be populated, which is used when encoding the layers into [composition format](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
   * `format: String` - Can contain 'hs.format.WFS', 'ol.format.KML', 'ol.format.GeoJSON', 'ol.format.GPX', 'hs.format.Sparql'
   * `url: String` - url to the service or static file used to populate the layer
