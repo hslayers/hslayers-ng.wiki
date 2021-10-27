@@ -49,6 +49,8 @@ _Default:_ `true`
 
 ### `connectTypes`
 
+_Type:_ `Array<String>`
+
 _Description:_ Array of possible dataset url types in dataset/url panel.
 
 _Default:_ `['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`.
@@ -97,6 +99,8 @@ _Example:_
 _DEPRECATED_ since 1.15.2.
 
 _REMOVED_ since 2.5.0.
+
+_Type:_ `Number`
 
 _Description:_ Use datasource endpoints paging.itemsPerPage property.
 How many items to display in dataset list.
@@ -526,6 +530,8 @@ _Description:_ Specify whether sidebar should be opened or closed on startup
 _DEPRECATED_
 
 _REMOVED_
+
+_Type:_ `Boolean`
 
 _Description:_ Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].
 
