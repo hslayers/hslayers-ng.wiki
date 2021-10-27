@@ -90,7 +90,6 @@ Additionally, we extend OpenLayers' [Feature](https://openlayers.org/en/latest/a
 * `hstemplate`: (TODO: deprecate or create the custom template functionality since, it's not supported currently)
 * `label: String`
 * `name: String`
-* `record`
 * `title: String`
 * `unitId: String | Number` - sensor unit identity
 * `wp: Waypoint`
