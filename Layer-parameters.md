@@ -87,7 +87,7 @@ layer.set('virtualAttributes', {
           }
         })
 ```
-* `workspace: string`: - Currently logged in Layman username
+* `workspace: string`: - Currently logged in Layman user workspace
 * `wfsUrl: string`: - External WFS url
 
 ## Feature
