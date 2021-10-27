@@ -32,6 +32,100 @@ function hslayersNgConfig(ol) {
 
 The following page describes all the configuration options grouped by theme.
 
+## Datasources
+### `allowAddExternalDatasets`
+
+_Version added: 1.14.0_
+
+_DEPRECATED_
+
+_REMOVED_ since 6.1.0.
+
+_Type:_ `Boolean`
+
+_Description:_ Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.
+
+_Default:_ `true`
+
+### `connectTypes`
+
+_Description:_ Array of possible dataset url types in dataset/url panel.
+
+_Default:_ `['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`.
+
+### `uploadTypes`
+
+_Type:_ `Array<String>`
+
+_Description:_ Possible dataset file types in dataset/file panel.
+
+_Default:_ `['kml', 'gpx', 'geojson', 'shp']`.
+
+### `datasources`
+
+_Type:_ `Array<Object>`
+
+_Description:_ Datasource catalogues which are used in Datasource browser panel.
+
+_Example:_
+```
+[
+     {
+        title: "Layman",
+        url: `${window.location.protocol}//${window.location.hostname}/layman/client`,
+        user: 'browser',
+        type: "layman",
+        liferayProtocol: 'http'
+    },
+    {
+        title: "Datasets",
+        url: "http://otn-dev.intrasoft-intl.com/otnServices-1.0/platform/ckanservices/datasets",
+        language: 'eng',
+        type: "ckan",
+        download: true,
+        paging: {itemsPerPage: 10}
+    }, {
+        title: "Services",
+        url: "http://cat.ccss.cz/csw/",
+        language: 'eng',
+        type: "micka",
+        code_list_url: 'http://www.whatstheplan.eu/php/metadata/util/codelists.php?_dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
+    }, {
+        title: "Hub layers",
+        url: "http://opentnet.eu/php/metadata/csw/",
+        language: 'eng',
+        type: "micka",
+        code_list_url: 'http://opentnet.eu/php/metadata/util/codelists.php?_dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
+    }
+]
+```
+
+### `dsPaging`
+
+_DEPRECATED_ since 1.15.2.
+
+_REMOVED_ since 2.5.0.
+
+_Description:_ Use datasource endpoints paging.itemsPerPage property.
+How many items to display in dataset list.
+
+### `dss_disallow_add`
+
+_DEPRECATED_
+
+_REMOVED_
+
+_Type:_ `Boolean`
+
+_Description:_ Specify if datasets must not be allowed to be added to map.
+
+## Feature table
+### `layersInFeatureTable`
+
+_Type:_ `Array<VectorLayer<VectorSource<Geometry>>>`
+
+_Description:_ Layers used in the feature table panel (undefined by default).
+
 ## Map
 ### `box_layers`
 
@@ -245,120 +339,6 @@ _Type:_ `String`
 
 _Description:_ URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.
 
-## Datasources
-### `allowAddExternalDatasets`
-
-_Version added: 1.14.0_
-
-_DEPRECATED_
-
-_REMOVED_ since 6.1.0.
-
-_Type:_ `Boolean`
-
-_Description:_ Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.
-
-_Default:_ `true`
-
-### `connectTypes`
-
-_Description:_ Array of possible dataset url types in dataset/url panel.
-
-_Default:_ `['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`.
-
-### `uploadTypes`
-
-_Type:_ `Array<String>`
-
-_Description:_ Possible dataset file types in dataset/file panel.
-
-_Default:_ `['kml', 'gpx', 'geojson', 'shp']`.
-
-### `datasources`
-
-_Type:_ `Array<Object>`
-
-_Description:_ Datasource catalogues which are used in Datasource browser panel.
-
-_Example:_
-```
-[
-     {
-        title: "Layman",
-        url: `${window.location.protocol}//${window.location.hostname}/layman/client`,
-        user: 'browser',
-        type: "layman",
-        liferayProtocol: 'http'
-    },
-    {
-        title: "Datasets",
-        url: "http://otn-dev.intrasoft-intl.com/otnServices-1.0/platform/ckanservices/datasets",
-        language: 'eng',
-        type: "ckan",
-        download: true,
-        paging: {itemsPerPage: 10}
-    }, {
-        title: "Services",
-        url: "http://cat.ccss.cz/csw/",
-        language: 'eng',
-        type: "micka",
-        code_list_url: 'http://www.whatstheplan.eu/php/metadata/util/codelists.php?_dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
-    }, {
-        title: "Hub layers",
-        url: "http://opentnet.eu/php/metadata/csw/",
-        language: 'eng',
-        type: "micka",
-        code_list_url: 'http://opentnet.eu/php/metadata/util/codelists.php?_dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
-    }
-]
-```
-
-### `dsPaging`
-
-_DEPRECATED_ since 1.15.2.
-
-_REMOVED_ since 2.5.0.
-
-_Description:_ Use datasource endpoints paging.itemsPerPage property.
-How many items to display in dataset list.
-
-### `dss_disallow_add`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `Boolean`
-
-_Description:_ Specify if datasets must not be allowed to be added to map.
-
-## Feature table
-### `layersInFeatureTable`
-
-_Type:_ `Array<VectorLayer<VectorSource<Geometry>>>`
-
-_Description:_ Layers used in the feature table panel (undefined by default).
-
-
-## Search
-### `searchProvider`
-
-_Type:_ `String | Function | Object`
-
-_Description:_ For adding additional geo-data search providers
-
-### `geonamesUser`
-
-_Type:_ `String`
-
-_Description:_ Geonames API username
-
-### `search_provider`
-
-_Type:_ `String`
-
-_Description:_ Specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.
-
 ## GUI
 ### `assetsPath`
 
@@ -563,6 +543,42 @@ _REMOVED_
 
 _Description:_ Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].
 
+## Search
+### `searchProvider`
+
+_Type:_ `String | Function | Object`
+
+_Description:_ For adding additional geo-data search providers
+
+### `geonamesUser`
+
+_Type:_ `String`
+
+_Description:_ Geonames API username
+
+### `search_provider`
+
+_Type:_ `String`
+
+_Description:_ Specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.
+
+## Senslog
+### `senslog`
+
+_Type:_ `Object`
+
+_Description:_ Object containing senslog configuration.
+
+_Example:_
+```
+{
+    url: 'http://foodie.lesprojekt.cz:8080',
+    user_id: 6, //Needed for senslogOT
+    group: 'test', //Needed for MapLogOT
+    user: 'test' //Needed for MapLogOT
+}
+```
+
 ## Sharing
 ### `permalinkLocation`
 
@@ -608,23 +624,6 @@ function(url) {
 _Type:_ `String`
 
 _Description:_ Hashtag or any other text to append to title generated for sharing in social networks.
-
-## Senslog
-### `senslog`
-
-_Type:_ `Object`
-
-_Description:_ Object containing senslog configuration.
-
-_Example:_
-```
-{
-    url: 'http://foodie.lesprojekt.cz:8080',
-    user_id: 6, //Needed for senslogOT
-    group: 'test', //Needed for MapLogOT
-    user: 'test' //Needed for MapLogOT
-}
-```
 
 ## Other
 
