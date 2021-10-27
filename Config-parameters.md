@@ -53,14 +53,6 @@ _Description:_ Array of possible dataset url types in dataset/url panel.
 
 _Default:_ `['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`.
 
-### `uploadTypes`
-
-_Type:_ `Array<String>`
-
-_Description:_ Possible dataset file types in dataset/file panel.
-
-_Default:_ `['kml', 'gpx', 'geojson', 'shp']`.
-
 ### `datasources`
 
 _Type:_ `Array<Object>`
@@ -119,6 +111,14 @@ _Type:_ `Boolean`
 
 _Description:_ Specify if datasets must not be allowed to be added to map.
 
+### `uploadTypes`
+
+_Type:_ `Array<String>`
+
+_Description:_ Possible dataset file types in dataset/file panel.
+
+_Default:_ `['kml', 'gpx', 'geojson', 'shp']`.
+
 ## Feature table
 ### `layersInFeatureTable`
 
@@ -132,6 +132,21 @@ _Description:_ Layers used in the feature table panel (undefined by default).
 _Type:_ `Array<ol.Group>`
 
 _Description:_ An array of ol.layer.Group objects, which is used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.
+
+### `default_view`
+
+_Type:_ `ol.View`
+
+_Description:_ OpenLayers view which specifies default map center, projection, zoom etc.
+
+_Example:_
+```
+new ol.View({
+    center: ol.proj.transform([17.474129, 52.574000], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
+    zoom: 4,
+    units: "m"
+})
+```
 
 ### `default_layers`
 
@@ -160,26 +175,17 @@ new ol.layer.Tile({
 })
 ```
 
-### `default_view`
-
-_Type:_ `ol.View`
-
-_Description:_ OpenLayers view which specifies default map center, projection, zoom etc.
-
-_Example:_
-```
-new ol.View({
-    center: ol.proj.transform([17.474129, 52.574000], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
-    zoom: 4,
-    units: "m"
-})
-```
-
 ### `mapControls`
 
 _Type:_ `Boolean`
 
 _Description:_ Override list of OpenLayers controls to use on the map.
+
+### `mapInteractionsEnabled`
+
+_Type:_ `Boolean`
+
+_Description:_ Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more.
 
 ### `saveMapStateOnReload`
 
@@ -200,11 +206,11 @@ _Description:_
 - false: default. No additional key is required. Map zooms on sole mouse-scroll event.
 
 ## Layer Manager
-### `timeDisplayFormat`
+### `clusteringDistance`
 
-_Type:_ `String`
+_Type:_ `Number`
 
-_Description:_ Specifies time display format for layer manager time-aware WMS layers.
+_Description:_ Minimum distance in pixels between clusters
 
 ### `layerTooltipDelay`
 
@@ -212,11 +218,11 @@ _Type:_ `Number`
 
 _Description:_ Sets a delay for tooltip closing
 
-### `clusteringDistance`
+### `open_lm_after_comp_loaded`
 
-_Type:_ `Number`
+_Type:_ `Boolean`
 
-_Description:_ Minimum distance in pixels between clusters
+_Description:_ Set to true to open layer manager when map composition is loaded.
 
 ### `pathExclusivity`
 
@@ -224,21 +230,25 @@ _Type:_ `Boolean`
 
 _Description:_ Determines behavior of exclusive layers (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity
 
-### `open_lm_after_comp_loaded`
-
-_Type:_ `Boolean`
-
-_Description:_ Set to true to open layer manager when map composition is loaded.
-
 ### `reverseLayerList`
 
 _Type:_ `Boolean`
 
 _Description:_ Display layer manager layers in reverse order
 
+### `timeDisplayFormat`
 
+_Type:_ `String`
+
+_Description:_ Specifies time display format for layer manager time-aware WMS layers.
 
 ## Status Manager and Compositions Catalogue
+### `advancedForm`
+
+_Type:_ `Boolean`
+
+_Description:_ Specifies if advanced save map form should be created.
+
 ### `comp_keywords`
 
 _DEPRECATED_
@@ -258,12 +268,6 @@ _REMOVED_
 _Type:_ `String`
 
 _Description:_ URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
-
-### `advancedForm`
-
-_Type:_ `Boolean`
-
-_Description:_ Specifies if advanced save map form should be created.
 
 ### `hostname`
 
@@ -394,7 +398,6 @@ function ($compile, $scope, element) {
     $compile(el)($scope);
 }
 ```
-
 ### `design`
 
 _Type:_ `String`
@@ -405,29 +408,6 @@ _REMOVED_
 
 _Description:_ ! Set this to 'md' to use Material Design instead of Bootstrap.
 
-### `mapInteractionsEnabled`
-
-### `pureMap`
-
-_Type:_ `Boolean`
-
-_Description:_ Hide all GUI elements leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.
-
-### `theme`
-
-_DEPRECATED, replaced by SASS variables. See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles)._
-
-_Version added: 1.13.0_
-
-_Type:_ `String`
-
-_Description:_ Set the application style theme
-
-_Example:_
-```
-theme: 'dark'
-```
-
 ### `draggable_windows`
 
 _REMOVED_
@@ -435,14 +415,6 @@ _REMOVED_
 _Type:_ `Boolean`
 
 _Description:_ Specify if panels can be dragged out of side-panel.
-
-### `locationButtonVisible`
-
-_REMOVED in 3.0_.
-
-_Type:_ `Boolean`
-
-_Description:_ Use `componentsEnabled.geolocationButton` parameter instead.
 
 ### `importCss`
 
@@ -456,6 +428,14 @@ _Description:_ Specify if import css files (openlayers.css, bootstrap.min.css, i
 Set this to false for webpack usage where css is imported/required specifically outside hsl.
 
 _Default:_ `true`
+
+### `locationButtonVisible`
+
+_REMOVED in 3.0_.
+
+_Type:_ `Boolean`
+
+_Description:_ Use `componentsEnabled.geolocationButton` parameter instead.
 
 ### `panelWidths`
 
@@ -498,6 +478,12 @@ _Default:_
     tracking: false
 }
 ```
+
+### `pureMap`
+
+_Type:_ `Boolean`
+
+_Description:_ Hide all GUI elements leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.
 
 ### `sizeMode`
 
@@ -543,18 +529,33 @@ _REMOVED_
 
 _Description:_ Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].
 
+### `theme`
+
+_DEPRECATED, replaced by SASS variables. See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles)._
+
+_Version added: 1.13.0_
+
+_Type:_ `String`
+
+_Description:_ Set the application style theme
+
+_Example:_
+```
+theme: 'dark'
+```
+
 ## Search
-### `searchProvider`
-
-_Type:_ `String | Function | Object`
-
-_Description:_ For adding additional geo-data search providers
-
 ### `geonamesUser`
 
 _Type:_ `String`
 
 _Description:_ Geonames API username
+
+### `searchProvider`
+
+_Type:_ `String | Function | Object`
+
+_Description:_ For adding additional geo-data search providers
 
 ### `search_provider`
 
@@ -626,13 +627,6 @@ _Type:_ `String`
 _Description:_ Hashtag or any other text to append to title generated for sharing in social networks.
 
 ## Other
-
-### `openQueryPanelOnDrawEnd`
-
-_Type:_ `Boolean`
-
-_Description:_ Specifies if query panel should be opened when finished drawing.
-
 ### `crossfilterable_layers`
 
 _DEPRECATED_
@@ -659,6 +653,47 @@ _Type:_ `String`
 
 _Description:_ Default layer path (container) for newly added drawing layers.
 
+### `enabledLanguages`
+
+_Version added: 3.1.0_
+
+_Type:_ `String`
+
+_Description:_ Used for setting available languages for the application, that can later be switched to inside the "Change language" panel.
+
+_Example:_
+```
+enabledLanguages: "lv, cs",
+```
+***
+
+### `inlineLegend`
+
+_Type:_ `Boolean`
+
+_Description:_ When set to false the legend is not displayed in layer editor.
+
+_Default:_ `false`
+
+### `language`
+
+_Version added: 2.5.0_
+
+_Type:_ `String`
+
+_Description:_ Used for setting application language on load. 
+
+_Example:_
+```
+language: "en",
+```
+
+### `openQueryPanelOnDrawEnd`
+
+_Type:_ `Boolean`
+
+_Description:_ Specifies if query panel should be opened when finished drawing.
+
 ### `preserveLastSketchPoint`
 
 _Version added: 2.4.0_
@@ -679,6 +714,15 @@ _Description:_ When the feature pop-ups should be displayed.
 * 'none' - no pop-ups ever.
 
 _Default:_ `'none'`
+
+### `proxyPrefix`
+
+_Type:_ `String`
+
+_Description:_ Url to use for proxy in which case url=... parameter is added to the get request.
+If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/"
+
+_Default:_ `/cgi-bin/hsproxy.cgi?`
 
 ### `queryPoint`
 
@@ -708,23 +752,6 @@ _Description:_ Whether to use proxy or not. Might be useful in Cordova apps, whe
 
 _Default:_ `true`
 
-### `proxyPrefix`
-
-_Type:_ `String`
-
-_Description:_ Url to use for proxy in which case url=... parameter is added to the get request.
-If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/"
-
-_Default:_ `/cgi-bin/hsproxy.cgi?`
-
-### `inlineLegend`
-
-_Type:_ `Boolean`
-
-_Description:_ When set to false the legend is not displayed in layer editor.
-
-_Default:_ `false`
-
 ### `translationOverrides`
 
 _Version added: 2.5.0_
@@ -743,30 +770,3 @@ translationOverrides: {
         "Radiation": "Radiāciju",
 
 ```
-
-### `language`
-
-_Version added: 2.5.0_
-
-_Type:_ `String`
-
-_Description:_ Used for setting application language on load. 
-
-_Example:_
-```
-language: "en",
-```
-
-### `enabledLanguages`
-
-_Version added: 3.1.0_
-
-_Type:_ `String`
-
-_Description:_ Used for setting available languages for the application, that can later be switched to inside the "Change language" panel.
-
-_Example:_
-```
-enabledLanguages: "lv, cs",
-```
-***
