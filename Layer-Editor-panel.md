@@ -1,3 +1,5 @@
+[[/img/editor.png|Layer editor panel]]
+
 Layer editor is a component in [HsLayerManagerModule](Layer-manager#if-not-using-hslayersmodule-containing-all-components) and is nested under [LayerMangerComponent](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager). 
 It lets you edit the currently selected layer from the list provided by layer manager:
 + Rename layer
