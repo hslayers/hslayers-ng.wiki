@@ -1,5 +1,5 @@
 Layer editor is a component in [HsLayerManagerModule](Layer-manager#if-not-using-hslayersmodule-containing-all-components) and is nested under [LayerMangerComponent](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager). 
-It lets you edit the currently selected layer in layer managers list:
+It lets you edit the currently selected layer from the list provided by layer manager:
 + Rename layer
 + Set layers dimensions used in WMS, WMS-T, XYZ layers requests through dimension widget.
 + Display layers legend using legend widget
