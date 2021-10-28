@@ -1,4 +1,4 @@
-Layer editor is a component in LayerManagerModule and is nested under [LayerMangerComponent](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager). 
+Layer editor is a component in [HsLayerManagerModule](Layer-manager#if-not-using-hslayersmodule-containing-all-components) and is nested under [LayerMangerComponent](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager). 
 It lets you edit the currently selected layer in layer managers list:
 + Rename layer
 + Set layers dimensions used in WMS, WMS-T, XYZ layers requests through dimension widget.
