@@ -8,7 +8,7 @@ It lets you edit the currently selected layer in layer managers list:
 
 Several widgets (sub-components) exist to manage/display info about layer and the widget list can be extended using `hsLayerEditorWidgetContainerService`. 
 
-The default widgets are:
+The widgets provided by hslayers-ng are:
 + HsTypeWidgetComponent - Displays layer type and service URL if possible
 + HsMetadataWidgetComponent - Displays link to metadata and abstract (description) of layer
 + HsLegendWidgetComponent - Legend graphics provided by WMS service, hardcoded URL or generated from OL styles in case of vector layer. Uses [HsLegendComponent](Legend-panel) under the hood.
