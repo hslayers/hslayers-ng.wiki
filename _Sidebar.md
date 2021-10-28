@@ -16,6 +16,8 @@
 + [Feature table](https://github.com/hslayers/hslayers-ng/wiki/Feature-table-panel)
 + [Language switcher](https://github.com/hslayers/hslayers-ng/wiki/Language-panel)
 + [Layer manager](https://github.com/hslayers/hslayers-ng/wiki/Layer-manager)
+++ [Layer editor](https://github.com/hslayers/hslayers-ng/wiki/Layer-Editor-panel)
+++ [Layer styler](https://github.com/hslayers/hslayers-ng/wiki/Styler-panel)
 + [Legend](https://github.com/hslayers/hslayers-ng/wiki/Legend-panel)
 + [Measure](https://github.com/hslayers/hslayers-ng/wiki/Measure-panel)
 + [Search](https://github.com/hslayers/hslayers-ng/wiki/Search-panel)
@@ -23,7 +25,6 @@
 + [Print](https://github.com/hslayers/hslayers-ng/wiki/Print-panel)
 + [Query (feature info)](https://github.com/hslayers/hslayers-ng/wiki/Query-panel)
 + [Save map composition](https://github.com/hslayers/hslayers-ng/wiki/Save-map-panel)
-+ [Layer styler](https://github.com/hslayers/hslayers-ng/wiki/Styler-panel)
 + [Trip planner](https://github.com/hslayers/hslayers-ng/wiki/Trip-planner-panel)
 + [Creating new panels](https://github.com/hslayers/hslayers-ng/wiki/Creating-new-panels)
 
