@@ -33,9 +33,9 @@ function hslayersNgConfig(ol) {
 The following page describes all the configuration options grouped by theme.
 ## Datasources
 
-| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
-| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`allowAddExternalDatasets`</h5>|1.14.0|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.</details>|yes|yes, since 6.1.0.|
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`allowAddExternalDatasets`</h5>|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated. ( _Version added_ 1.14.0)</details>|yes|yes, since 6.1.0.|
 |<h5>`connectTypes`</h5>||Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel.|
 |<h5>`datasources`</h5>||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel.|||[Example](#Datasources-example)|
 |<h5>`dsPaging`</h5>||Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property...</summary> How many items to display in dataset list.</details>|yes, since 1.15.2.|yes, since 2.5.0.|
@@ -77,21 +77,21 @@ The following page describes all the configuration options grouped by theme.
 
 ## Feature table
 
-| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
-| :-----   | :-----------: | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`layersInFeatureTable`</h5>||Array&#60;VectorLayer<VectorSource<Geometry&#62;&#62;&#62;|true||<details><summary markdown="span">Layers used in... </summary>the feature table panel (undefined by default).</details>|
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`layersInFeatureTable`</h5>|Array&#60;VectorLayer<VectorSource<Geometry&#62;&#62;&#62;|true||<details><summary markdown="span">Layers used in... </summary>the feature table panel (undefined by default).</details>|
 
 ## Map
 
-| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
-| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`box_layers`</h5>||Array&#60;ol.Group&#62;|true||<details><summary markdown="span">An array of ol.layer.Group objects... </summary> used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.</details>|
-|<h5>`default_view`</h5>||ol.View|true||OpenLayers view which specifies default map center, projection, zoom etc.|||[Example](#default-view-example)|
-|<h5>`default_layers`</h5>||Array&#60;Layer&#60;Source&#62;&#62;|true||<details><summary markdown="span">Array of layers which...</summary> are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc.</details>|||[Example](#default-layers-example)|
-|<h5>`mapControls`</h5>||Boolean|true||Override list of OpenLayers controls to use on the map.|
-|<h5>`mapInteractionsEnabled`</h5>||Boolean|true||Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more|
-|<h5>`saveMapStateOnReload`</h5>||Boolean|true|true|<details><summary markdown="span">When set to true...</summary>, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload.</details>|
-|<h5>`zoomWithModifierKeyOnly`</h5>|1.12.0|Boolean|false||<details><summary markdown="span">Description...</summary> - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.<br> - false: default. No additional key is required. Map zooms on sole mouse-scroll event.</details>|
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`box_layers`</h5>|Array&#60;ol.Group&#62;|true||<details><summary markdown="span">An array of ol.layer.Group objects... </summary> used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.</details>|
+|<h5>`default_view`</h5>|ol.View|true||OpenLayers view which specifies default map center, projection, zoom etc.|||[Example](#default-view-example)|
+|<h5>`default_layers`</h5>|Array&#60;Layer&#60;Source&#62;&#62;|true||<details><summary markdown="span">Array of layers which...</summary> are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc.</details>|||[Example](#default-layers-example)|
+|<h5>`mapControls`</h5>|Boolean|true||Override list of OpenLayers controls to use on the map.|
+|<h5>`mapInteractionsEnabled`</h5>|Boolean|true||Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more|
+|<h5>`saveMapStateOnReload`</h5>|Boolean|true|true|<details><summary markdown="span">When set to true...</summary>, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload.</details>|
+|<h5>`zoomWithModifierKeyOnly`</h5>|Boolean|false||<details><summary markdown="span">Description...</summary> - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.<br> - false: default. No additional key is required. Map zooms on sole mouse-scroll event.( _Version added_ 1.14.0)</details>|
 
 ### _Default view example:_
 ```
@@ -125,33 +125,33 @@ new ol.layer.Tile({
 
 ## Layer Manager
 
-| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
-| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`clusteringDistance`</h5>||Number|true||Minimum distance in pixels between clusters.|
-|<h5>`layerTooltipDelay`</h5>||Number|true||Sets a delay for tooltip closing.|
-|<h5>`open_lm_after_comp_loaded`</h5>||Boolean|true||Set to true to open layer manager when map composition is loaded.|
-|<h5>`pathExclusivity`</h5>||Boolean|true||<details><summary markdown="span">Determines behavior of exclusive layers...</summary> (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity.</details>|
-|<h5>`reverseLayerList`</h5>||Boolean|true||Display layer manager layers in reverse order.|
-|<h5>`timeDisplayFormat`</h5>||String|true||Specifies time display format for layer manager time-aware WMS layers.|
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`clusteringDistance`</h5>|Number|true||Minimum distance in pixels between clusters.|
+|<h5>`layerTooltipDelay`</h5>|Number|true||Sets a delay for tooltip closing.|
+|<h5>`open_lm_after_comp_loaded`</h5>|Boolean|true||Set to true to open layer manager when map composition is loaded.|
+|<h5>`pathExclusivity`</h5>|Boolean|true||<details><summary markdown="span">Determines behavior of exclusive layers...</summary> (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity.</details>|
+|<h5>`reverseLayerList`</h5>|Boolean|true||Display layer manager layers in reverse order.|
+|<h5>`timeDisplayFormat`</h5>|String|true||Specifies time display format for layer manager time-aware WMS layers.|
 
 ## Status Manager and Compositions Catalogue
 
-| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
-| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`advancedForm`</h5>||Boolean|true||Specifies if advanced save map form should be created.|
-|<h5>`comp_keywords`</h5>||Boolean|true||Show drop-down for filtering of compositions based on keywords.|yes|yes|
-|<h5>`compositions_catalogue_url`</h5>||String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
-|<h5>`hostname`</h5>||Object|true||<details><summary markdown="span">Used to build GUI...</summary> where the user can change the source for compositions catalogue or add his own.</details>|
-|<h5>`hostname.default`</h5>||Object|true||<details><summary markdown="span">Default endpoint of the application...</summary> if multiple endpoints are available (for compositions catalogue, etc.).</details>|
-|<h5>`hostname.default.url`</h5>||String|true||Fully qualified domain name part of the URL used as the remote endpoint.|
-|<h5>`hostname.compositions_catalogue`</h5>||String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
-|<h5>`hostname.status_manager`</h5>||Object|true|
-|<h5>`hostname.status_manager.url`</h5>||String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
-|<h5>`hostname.user.url`</h5>||String|true|
-|<h5>`hostname.user.type`</h5>||String|true||<details><summary markdown="span">The type of the hostname...</summary> (denoting for which purposes it should be used) – e.g. compositions_catalogue (for compositions catalogue), status_manager (for status manages), default (fallback for the previous two), user (overriding the defaults).</details>|yes|yes|
-|<h5>`hostname.user.editable`</h5>||Boolean|true||<details><summary markdown="span">Should be able to delete...</summary> or change this hostname object from the list of hostnames.</details>|yes|yes|
-|<h5>`project_name`</h5>||String|true||<details><summary markdown="span">Variable of project name...</summary> which is used as a project GET parameter queries to status manager when loading compositions list and making updates and deletes.</details>|
-|<h5>`status_manager_url`</h5>||String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`advancedForm`</h5>|Boolean|true||Specifies if advanced save map form should be created.|
+|<h5>`comp_keywords`</h5>|Boolean|true||Show drop-down for filtering of compositions based on keywords.|yes|yes|
+|<h5>`compositions_catalogue_url`</h5>|String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
+|<h5>`hostname`</h5>|Object|true||<details><summary markdown="span">Used to build GUI...</summary> where the user can change the source for compositions catalogue or add his own.</details>|
+|<h5>`hostname.default`</h5>|Object|true||<details><summary markdown="span">Default endpoint of the application...</summary> if multiple endpoints are available (for compositions catalogue, etc.).</details>|
+|<h5>`hostname.default.url`</h5>|String|true||Fully qualified domain name part of the URL used as the remote endpoint.|
+|<h5>`hostname.compositions_catalogue`</h5>|String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
+|<h5>`hostname.status_manager`</h5>|Object|true|
+|<h5>`hostname.status_manager.url`</h5>|String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
+|<h5>`hostname.user.url`</h5>|String|true|
+|<h5>`hostname.user.type`</h5>|String|true||<details><summary markdown="span">The type of the hostname...</summary> (denoting for which purposes it should be used) – e.g. compositions_catalogue (for compositions catalogue), status_manager (for status manages), default (fallback for the previous two), user (overriding the defaults).</details>|yes|yes|
+|<h5>`hostname.user.editable`</h5>|Boolean|true||<details><summary markdown="span">Should be able to delete...</summary> or change this hostname object from the list of hostnames.</details>|yes|yes|
+|<h5>`project_name`</h5>|String|true||<details><summary markdown="span">Variable of project name...</summary> which is used as a project GET parameter queries to status manager when loading compositions list and making updates and deletes.</details>|
+|<h5>`status_manager_url`</h5>|String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
 
 ## GUI
 ### `assetsPath`
