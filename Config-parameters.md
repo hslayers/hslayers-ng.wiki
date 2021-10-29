@@ -35,12 +35,12 @@ The following page describes all the configuration options grouped by theme.
 
 | Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`allowAddExternalDatasets`</h5>|1.14.0|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated</details>|yes|yes, since 6.1.0.|
-|<h5>`connectTypes`</h5>||Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel|
-|<h5>`datasources`</h5>||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel|||[Example](#Datasources-example)|
-|<h5>`dsPaging`</h5>||Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property...</summary> How many items to display in dataset list</details>|yes, since 1.15.2.|yes, since 2.5.0.|
-|<h5>`dss_disallow_add`</h5>||Boolean|true||Specify if datasets must not be allowed to be added to map|yes|yes|
-|<h5>`uploadTypes`</h5>||true|Array&#60;String&#62;|<details><summary markdown="span">show</summary>`['kml', 'gpx', 'geojson', 'shp']`</details>|Possible dataset file types in dataset/file panel|
+|<h5>`allowAddExternalDatasets`</h5>|1.14.0|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.</details>|yes|yes, since 6.1.0.|
+|<h5>`connectTypes`</h5>||Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel.|
+|<h5>`datasources`</h5>||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel.|||[Example](#Datasources-example)|
+|<h5>`dsPaging`</h5>||Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property...</summary> How many items to display in dataset list.</details>|yes, since 1.15.2.|yes, since 2.5.0.|
+|<h5>`dss_disallow_add`</h5>||Boolean|true||Specify if datasets must not be allowed to be added to map.|yes|yes|
+|<h5>`uploadTypes`</h5>||Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['kml', 'gpx', 'geojson', 'shp']`</details>|Possible dataset file types in dataset/file panel.|
 
 ### _Datasources example:_
 ```
@@ -78,23 +78,22 @@ The following page describes all the configuration options grouped by theme.
 ## Feature table
 
 | Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
-| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`layersInFeatureTable`</h5>||true|Array&#60;VectorLayer<VectorSource<Geometry&#62;&#62;&#62;||<details><summary markdown="span">Layers used in... </summary>the feature table panel (undefined by default)</details>|
+| :-----   | :-----------: | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`layersInFeatureTable`</h5>||Array&#60;VectorLayer<VectorSource<Geometry&#62;&#62;&#62;|true||<details><summary markdown="span">Layers used in... </summary>the feature table panel (undefined by default).</details>|
 
 ## Map
-### `box_layers`
 
-_Type:_ `Array<ol.Group>`
+| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`box_layers`</h5>||Array&#60;ol.Group&#62;|true||<details><summary markdown="span">An array of ol.layer.Group objects... </summary> used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.</details>|
+|<h5>`default_view`</h5>||ol.View|true||OpenLayers view which specifies default map center, projection, zoom etc.|||[Example](#default-view-example)|
+|<h5>`default_layers`</h5>||Array&#60;Layer&#60;Source&#62;&#62;|true||<details><summary markdown="span">Array of layers which...</summary> are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc.</details>|||[Example](#default-layers-example)|
+|<h5>`mapControls`</h5>||Boolean|true||Override list of OpenLayers controls to use on the map.|
+|<h5>`mapInteractionsEnabled`</h5>||Boolean|true||Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more|
+|<h5>`saveMapStateOnReload`</h5>||Boolean|true|true|<details><summary markdown="span">When set to true...</summary>, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload.</details>|
+|<h5>`zoomWithModifierKeyOnly`</h5>|1.12.0|Boolean|false||<details><summary markdown="span">Description...</summary> - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.<br> - false: default. No additional key is required. Map zooms on sole mouse-scroll event.</details>|
 
-_Description:_ An array of ol.layer.Group objects, which is used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.
-
-### `default_view`
-
-_Type:_ `ol.View`
-
-_Description:_ OpenLayers view which specifies default map center, projection, zoom etc.
-
-_Example:_
+### _Default view example:_
 ```
 new ol.View({
     center: ol.proj.transform([17.474129, 52.574000], 'EPSG:4326', 'EPSG:3857'), //Latitude longitude    to Spherical Mercator
@@ -103,13 +102,7 @@ new ol.View({
 })
 ```
 
-### `default_layers`
-
-_Type:_ `Array<Layer<Source>>`
-
-_Description:_ Array of layers which are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc. Example:
-
-_Example:_
+### _Default layers example:_
 ```
 new ol.layer.Tile({
     title: "Ilida plastics kg/ha per year",
@@ -129,36 +122,6 @@ new ol.layer.Tile({
     opacity: 0.8
 })
 ```
-
-### `mapControls`
-
-_Type:_ `Boolean`
-
-_Description:_ Override list of OpenLayers controls to use on the map.
-
-### `mapInteractionsEnabled`
-
-_Type:_ `Boolean`
-
-_Description:_ Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more.
-
-### `saveMapStateOnReload`
-
-_Type:_ `Boolean`
-
-_Description:_ When set to true, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload. Default: true
-
-### `zoomWithModifierKeyOnly`
-
-_Version added: 1.12.0_
-
-_Type:_ `Boolean`
-
-_OPTIONAL_
-
-_Description:_ 
-- true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.
-- false: default. No additional key is required. Map zooms on sole mouse-scroll event.
 
 ## Layer Manager
 ### `clusteringDistance`
