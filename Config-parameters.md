@@ -35,10 +35,10 @@ The following page describes all the configuration options grouped by theme.
 
 | Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`allowAddExternalDatasets`</h5>|1.14.0|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS</summary>, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated</details>|yes|yes, since 6.1.0.|
+|<h5>`allowAddExternalDatasets`</h5>|1.14.0|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated</details>|yes|yes, since 6.1.0.|
 |<h5>`connectTypes`</h5>||Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel|
 |<h5>`datasources`</h5>||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel|||[Example](#Datasources-example)|
-|<h5>`dsPaging`</h5>||Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property.</summary> How many items to display in dataset list</details>|yes, since 1.15.2.|yes, since 2.5.0.|
+|<h5>`dsPaging`</h5>||Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property...</summary> How many items to display in dataset list</details>|yes, since 1.15.2.|yes, since 2.5.0.|
 |<h5>`dss_disallow_add`</h5>||Boolean|true||Specify if datasets must not be allowed to be added to map|yes|yes|
 |<h5>`uploadTypes`</h5>||true|Array&#60;String&#62;|<details><summary markdown="span">show</summary>`['kml', 'gpx', 'geojson', 'shp']`</details>|Possible dataset file types in dataset/file panel|
 
@@ -76,11 +76,10 @@ The following page describes all the configuration options grouped by theme.
 ```
 
 ## Feature table
-### `layersInFeatureTable`
 
-_Type:_ `Array<VectorLayer<VectorSource<Geometry>>>`
-
-_Description:_ Layers used in the feature table panel (undefined by default).
+| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`layersInFeatureTable`</h5>||true|Array&#60;VectorLayer<VectorSource<Geometry&#62;&#62;&#62;||<details><summary markdown="span">Layers used in... </summary>the feature table panel (undefined by default)</details>|
 
 ## Map
 ### `box_layers`
