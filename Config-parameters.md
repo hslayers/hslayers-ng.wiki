@@ -124,142 +124,34 @@ new ol.layer.Tile({
 ```
 
 ## Layer Manager
-### `clusteringDistance`
 
-_Type:_ `Number`
-
-_Description:_ Minimum distance in pixels between clusters
-
-### `layerTooltipDelay`
-
-_Type:_ `Number`
-
-_Description:_ Sets a delay for tooltip closing
-
-### `open_lm_after_comp_loaded`
-
-_Type:_ `Boolean`
-
-_Description:_ Set to true to open layer manager when map composition is loaded.
-
-### `pathExclusivity`
-
-_Type:_ `Boolean`
-
-_Description:_ Determines behavior of exclusive layers (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity
-
-### `reverseLayerList`
-
-_Type:_ `Boolean`
-
-_Description:_ Display layer manager layers in reverse order
-
-### `timeDisplayFormat`
-
-_Type:_ `String`
-
-_Description:_ Specifies time display format for layer manager time-aware WMS layers.
+| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`clusteringDistance`</h5>||Number|true||Minimum distance in pixels between clusters.|
+|<h5>`layerTooltipDelay`</h5>||Number|true||Sets a delay for tooltip closing.|
+|<h5>`open_lm_after_comp_loaded`</h5>||Boolean|true||Set to true to open layer manager when map composition is loaded.|
+|<h5>`pathExclusivity`</h5>||Boolean|true||<details><summary markdown="span">Determines behavior of exclusive layers...</summary> (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity.</details>|
+|<h5>`reverseLayerList`</h5>||Boolean|true||Display layer manager layers in reverse order.|
+|<h5>`timeDisplayFormat`</h5>||String|true||Specifies time display format for layer manager time-aware WMS layers.|
 
 ## Status Manager and Compositions Catalogue
-### `advancedForm`
 
-_Type:_ `Boolean`
-
-_Description:_ Specifies if advanced save map form should be created.
-
-### `comp_keywords`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `Boolean`
-
-_Description:_ Show drop-down for filtering of compositions based on keywords.
-
-### `compositions_catalogue_url`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `String`
-
-_Description:_ URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
-
-### `hostname`
-
-_Type:_ `Object`
-
-_Description:_ Used to build GUI where the user can change the source for compositions catalogue or add his own.
-
-### `hostname.default`
-
-_Type:_ `Object`
-
-_Description:_ Default endpoint of the application if multiple endpoints are available (for compositions catalogue, etc.)
-
-### `hostname.default.url`
-
-_Type:_ `String`
-
-_Description:_ Fully qualified domain name part of the URL used as the remote endpoint.
-
-### `hostname.compositions_catalogue`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `String`
-
-_Description:_ URL of compositions catalogue. Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php
-
-### `hostname.status_manager`
-
-_Type:_ `Object`
-
-### `hostname.status_manager.url`
-
-_Type:_ `String`
-
-_Description:_ URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.
-
-### `hostname.user.url`
-
-_Type:_ `String`
-
-### `hostname.user.type`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `String`
-
-_Description:_ The type of the hostname (denoting for which purposes it should be used) – e.g. compositions_catalogue (for compositions catalogue), status_manager (for status manages), default (fallback for the previous two), user (overriding the defaults).
-
-### `hostname.user.editable`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `Boolean`
-
-_Description:_ Should be able to delete or change this hostname object from the list of hostnames.
-
-### `project_name`
-
-_Type:_ `String`
-
-_Description:_ Variable of project name which is used as a project GET parameter queries to status manager when loading compositions list and making updates and deletes.
-
-### `status_manager_url`
-
-_Type:_ `String`
-
-_Description:_ URL or path of status manager. Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.
+| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`advancedForm`</h5>||Boolean|true||Specifies if advanced save map form should be created.|
+|<h5>`comp_keywords`</h5>||Boolean|true||Show drop-down for filtering of compositions based on keywords.|yes|yes|
+|<h5>`compositions_catalogue_url`</h5>||String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
+|<h5>`hostname`</h5>||Object|true||<details><summary markdown="span">Used to build GUI...</summary> where the user can change the source for compositions catalogue or add his own.</details>|
+|<h5>`hostname.default`</h5>||Object|true||<details><summary markdown="span">Default endpoint of the application...</summary> if multiple endpoints are available (for compositions catalogue, etc.).</details>|
+|<h5>`hostname.default.url`</h5>||String|true||Fully qualified domain name part of the URL used as the remote endpoint.|
+|<h5>`hostname.compositions_catalogue`</h5>||String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
+|<h5>`hostname.status_manager`</h5>||Object|true|
+|<h5>`hostname.status_manager.url`</h5>||String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
+|<h5>`hostname.user.url`</h5>||String|true|
+|<h5>`hostname.user.type`</h5>||String|true||<details><summary markdown="span">The type of the hostname...</summary> (denoting for which purposes it should be used) – e.g. compositions_catalogue (for compositions catalogue), status_manager (for status manages), default (fallback for the previous two), user (overriding the defaults).</details>|yes|yes|
+|<h5>`hostname.user.editable`</h5>||Boolean|true||<details><summary markdown="span">Should be able to delete...</summary> or change this hostname object from the list of hostnames.</details>|yes|yes|
+|<h5>`project_name`</h5>||String|true||<details><summary markdown="span">Variable of project name...</summary> which is used as a project GET parameter queries to status manager when loading compositions list and making updates and deletes.</details>|
+|<h5>`status_manager_url`</h5>||String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
 
 ## GUI
 ### `assetsPath`
