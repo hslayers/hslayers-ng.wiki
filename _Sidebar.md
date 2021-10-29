@@ -1,6 +1,7 @@
 [Home](https://github.com/hslayers/hslayers-ng/wiki)
 
-## User's Guide
+<details>
+  <summary markdown="span"><h2>User's Guide</h2></summary>
 
 [Getting started](https://github.com/hslayers/hslayers-ng/wiki/Getting-started)
 
@@ -54,3 +55,4 @@
 [Development Guidelines](https://github.com/hslayers/hslayers-ng/wiki/Development-Guidelines)
 
 [Testing](https://github.com/hslayers/hslayers-ng/wiki/Testing)
+</details>
