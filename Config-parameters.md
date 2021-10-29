@@ -35,11 +35,11 @@ The following page describes all the configuration options grouped by theme.
 
 | Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-| [`allowAddExternalDatasets`](#allowAddExternalDatasets)|1.14.0|Boolean|true|true|Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated|yes|yes, since 6.1.0.||
-|`connectTypes`||Array&#60;String&#62;|true|`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`|Array of possible dataset url types in dataset/url panel|||||
-|`datasources`||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel|||[Example](#Datasources-example)|
-|`dsPaging`||Number|true||Use datasource endpoints paging.itemsPerPage property. How many items to display in dataset list|yes, since 1.15.2.|yes, since 2.5.0.||
-
+|<h5>`allowAddExternalDatasets`</h5>|1.14.0|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS</summary>, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated</details>|yes|yes, since 6.1.0.|
+|<h5>`connectTypes`</h5>||Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel|
+|<h5>`datasources`</h5>||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel|||[Example](#Datasources-example)|
+|<h5>`dsPaging`</h5>||Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property.</summary> How many items to display in dataset list</details>|yes, since 1.15.2.|yes, since 2.5.0.|
+ 
 ### _Datasources example:_
 ```
 [
