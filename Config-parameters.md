@@ -31,37 +31,16 @@ function hslayersNgConfig(ol) {
 ```
 
 The following page describes all the configuration options grouped by theme.
-
 ## Datasources
-### `allowAddExternalDatasets`
 
-_Version added: 1.14.0_
+| Property | Version added | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :---------:   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+| [`allowAddExternalDatasets`](#)|1.14.0|Boolean|true|true|Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated|yes|yes, since 6.1.0.||
+|`connectTypes`||Array&#60;String&#62;|true|`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`|Array of possible dataset url types in dataset/url panel|||||
+|`datasources`||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel|||[Example](#Datasources-example)|
+|`dsPaging`||Number|true||Use datasource endpoints paging.itemsPerPage property. How many items to display in dataset list|yes, since 1.15.2.|yes, since 2.5.0.||
 
-_DEPRECATED_
-
-_REMOVED_ since 6.1.0.
-
-_Type:_ `Boolean`
-
-_Description:_ Setting which allows adding of user provided WMS, vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated.
-
-_Default:_ `true`
-
-### `connectTypes`
-
-_Type:_ `Array<String>`
-
-_Description:_ Array of possible dataset url types in dataset/url panel.
-
-_Default:_ `['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`.
-
-### `datasources`
-
-_Type:_ `Array<Object>`
-
-_Description:_ Datasource catalogues which are used in Datasource browser panel.
-
-_Example:_
+### _Datasources example:_
 ```
 [
      {
@@ -93,17 +72,6 @@ _Example:_
     }
 ]
 ```
-
-### `dsPaging`
-
-_DEPRECATED_ since 1.15.2.
-
-_REMOVED_ since 2.5.0.
-
-_Type:_ `Number`
-
-_Description:_ Use datasource endpoints paging.itemsPerPage property.
-How many items to display in dataset list.
 
 ### `dss_disallow_add`
 
