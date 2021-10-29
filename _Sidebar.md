@@ -1,7 +1,5 @@
 [Home](https://github.com/hslayers/hslayers-ng/wiki)
-
-<details>
-  <summary markdown="span"><h2>User's Guide</h2></summary>
+<details><summary markdown="span"><strong>User's Guide<strong></summary>
 
 [Getting started](https://github.com/hslayers/hslayers-ng/wiki/Getting-started)
 
