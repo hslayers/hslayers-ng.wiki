@@ -39,7 +39,9 @@ The following page describes all the configuration options grouped by theme.
 |<h5>`connectTypes`</h5>||Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel|
 |<h5>`datasources`</h5>||Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel|||[Example](#Datasources-example)|
 |<h5>`dsPaging`</h5>||Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property.</summary> How many items to display in dataset list</details>|yes, since 1.15.2.|yes, since 2.5.0.|
- 
+|<h5>`dss_disallow_add`</h5>||Boolean|true||Specify if datasets must not be allowed to be added to map|yes|yes|
+|<h5>`uploadTypes`</h5>||true|Array&#60;String&#62;|<details><summary markdown="span">show</summary>`['kml', 'gpx', 'geojson', 'shp']`</details>|Possible dataset file types in dataset/file panel|
+
 ### _Datasources example:_
 ```
 [
@@ -72,24 +74,6 @@ The following page describes all the configuration options grouped by theme.
     }
 ]
 ```
-
-### `dss_disallow_add`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `Boolean`
-
-_Description:_ Specify if datasets must not be allowed to be added to map.
-
-### `uploadTypes`
-
-_Type:_ `Array<String>`
-
-_Description:_ Possible dataset file types in dataset/file panel.
-
-_Default:_ `['kml', 'gpx', 'geojson', 'shp']`.
 
 ## Feature table
 ### `layersInFeatureTable`
