@@ -35,7 +35,7 @@ The following page describes all the configuration options grouped by theme.
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`allowAddExternalDatasets`</h5>|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated. ( _Version added_ 1.14.0)</details>|yes|yes, since 6.1.0.|
+|<h5>`allowAddExternalDatasets`</h5>|Boolean|true|true|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated. ( _Version added: 1.14.0_)</details>|yes|yes, since 6.1.0.|
 |<h5>`connectTypes`</h5>|Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel.|
 |<h5>`datasources`</h5>|Array&#60;Object&#62;|true||Datasource catalogues which are used in Datasource browser panel.|||[Example](#Datasources-example)|
 |<h5>`dsPaging`</h5>|Number|true||<details><summary markdown="span">Use datasource endpoints paging.itemsPerPage property...</summary> How many items to display in dataset list.</details>|yes, since 1.15.2.|yes, since 2.5.0.|
@@ -91,7 +91,7 @@ The following page describes all the configuration options grouped by theme.
 |<h5>`mapControls`</h5>|Boolean|true||Override list of OpenLayers controls to use on the map.|
 |<h5>`mapInteractionsEnabled`</h5>|Boolean|true||Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more|
 |<h5>`saveMapStateOnReload`</h5>|Boolean|true|true|<details><summary markdown="span">When set to true...</summary>, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload.</details>|
-|<h5>`zoomWithModifierKeyOnly`</h5>|Boolean|false||<details><summary markdown="span">Description...</summary> - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.<br> - false: default. No additional key is required. Map zooms on sole mouse-scroll event.( _Version added_ 1.14.0)</details>|
+|<h5>`zoomWithModifierKeyOnly`</h5>|Boolean|false||<details><summary markdown="span">Description...</summary> - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.<br> - false: default. No additional key is required. Map zooms on sole mouse-scroll event.( _Version added: 1.14.0_)</details>|
 
 ### _Default view example:_
 ```
@@ -158,7 +158,7 @@ new ol.layer.Tile({
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`assetsPath`</h5>|String|true||Configures assets location.|||[Example](#assetsPath-example)|
-|<h5>`componentsEnabled`</h5>|Object|true||Allows to display/hide individual GUI components. (Version added: 1.15.0)|||[Example](#componentsEnabled-example)|
+|<h5>`componentsEnabled`</h5>|Object|true||Allows to display/hide individual GUI components. (_Version added: 1.15.0_)|||[Example](#componentsEnabled-example)|
 |<h5>`createExtraMenu`</h5>|Function|true||Manipulates sidebar items and creates extra menu items by using AngularJS $compile function.||yes, since 3.0|[Example](#createExtraMenu-example)|
 |<h5>`design`</h5>|String|true||Set this to 'md' to use Material Design instead of Bootstrap. (Experimental)||yes|
 |<h5>`draggable_windows`</h5>|Boolean|true||Specify if panels can be dragged out of side-panel.||yes|
@@ -170,9 +170,9 @@ new ol.layer.Tile({
 |<h5>`sizeMode`</h5>|String|true|`fullscreen`|Possible values: 'fullscreen', 'container'.|
 |<h5>`sidebarPosition`</h5>|String|false|`right`|One of 'left', 'right' or 'invisible'.|
 |<h5>`sidebarToggleable`</h5>|Boolean|false|`true`|<details><summary markdown="span">Enable sidebar function...</summary> to open/close sidebar (if false sidebar panel cannot be opened/closed through GUI)</details>|
-|<h5>`sidebarClosed`</h5>|Boolean|true||Specify whether sidebar should be opened or closed on startup. (Version added: 1.12.0)|
+|<h5>`sidebarClosed`</h5>|Boolean|true||Specify whether sidebar should be opened or closed on startup. (_Version added: 1.12.0_)|
 |<h5>`useIsolatedBootstrap`</h5>|Boolean|true|`right`|<details><summary markdown="span">Load bootstrap CSS from...</summary> node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].</details>|yes|yes|
-|<h5>`theme`</h5>|String|true||Set the application style theme. (Version added: 1.13.0)|<details><summary markdown="span">yes, replaced by SASS variables...</summary> See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles).</details>||[Example](#theme-example)|
+|<h5>`theme`</h5>|String|true||Set the application style theme. (_Version added: 1.13.0_)|<details><summary markdown="span">yes, replaced by SASS variables...</summary> See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles).</details>||[Example](#theme-example)|
 
 ### _panelsEnabled default:_
 ```
@@ -298,140 +298,26 @@ function(url) {
 ```
 
 ## Other
-### `crossfilterable_layers`
 
-_DEPRECATED_
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`crossfilterable_layers`</h5>|Array&#60;Object&#62;|true||<details><summary markdown="span">Layers to be crossfilterable...</summary> Each element is an object which contains layer indexes and feature property to group/count the features.</details>|yes|yes|[Example](#crossfilterable_layers-example)|
+|<h5>`defaultDrawLayerPath`</h5>|String|true||Default layer path (container) for newly added drawing layers. (_Version added: 1.14.0_)|
+|<h5>`enabledLanguages`</h5>|String|true||<details><summary markdown="span">Used for setting available languages for the application...</summary>, that can later be switched to inside the "Change language" panel. (_Version added: 3.1.0_)</details>|||[Example](#enabledLanguages-example)|
+|<h5>`inlineLegend`</h5>|Boolean|true|`false`|When set to false the legend is not displayed in layer editor.|
+|<h5>`language`</h5>|String|true||Used for setting application language on load. (_Version added: 2.5.0_)|||[Example](#language-example)|
+|<h5>`openQueryPanelOnDrawEnd`</h5>|Boolean|true||Specifies if query panel should be opened when finished drawing.|
+|<h5>`preserveLastSketchPoint`</h5>|Boolean|true||<details><summary markdown="span">Determines whether the last point of drawn (sketch) feature...</summary> should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise). (_Version added: 2.4.0_)</details>|
+|<h5>`popUpDisplay`</h5>|String|true|`none`|When the feature pop-ups should be displayed. (_Version added: 1.23.0_)|||[Example](#popUpDisplay-example)|
+|<h5>`proxyPrefix`</h5>|String|true|`/cgi-bin/hsproxy.cgi?`|<details><summary markdown="span">Url to use for proxy in which case url=...</summary> parameter is added to the get request. If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/".</details>|
+|<h5>`queryPoint`</h5>|String|true||How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'.|
+|<h5>`query`</h5>|Object|true||Object for setting query options.|
+|<h5>`query.multi`</h5>|Boolean|true|`false`|Allow selecting and displaying info about multiple vector layer features.|
+|<h5>`useProxy`</h5>|Boolean|true|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
+|<h5>`translationOverrides`</h5>|Object|true||(_Version added: 2.5.0_)|||[Example](#translationOverrides-example)|
 
-_REMOVED_
+### _translationOverrides example:_
 
-_Type:_ `Array<Object>`
-
-_Description:_ Layers to be crossfilterable. Each element is an object which contains layer indexes and feature property to group/count the features. 
-
-_Example:_
-```
-[{
-    layer_ix: 1,
-    attributes: ["http://gis.zcu.cz/poi#category_osm"]
-}]
-```
-
-### `defaultDrawLayerPath`
-
-_Version added: 1.14.0_
-
-_Type:_ `String`
-
-_Description:_ Default layer path (container) for newly added drawing layers.
-
-### `enabledLanguages`
-
-_Version added: 3.1.0_
-
-_Type:_ `String`
-
-_Description:_ Used for setting available languages for the application, that can later be switched to inside the "Change language" panel.
-
-_Example:_
-```
-enabledLanguages: "lv, cs",
-```
-***
-
-### `inlineLegend`
-
-_Type:_ `Boolean`
-
-_Description:_ When set to false the legend is not displayed in layer editor.
-
-_Default:_ `false`
-
-### `language`
-
-_Version added: 2.5.0_
-
-_Type:_ `String`
-
-_Description:_ Used for setting application language on load. 
-
-_Example:_
-```
-language: "en",
-```
-
-### `openQueryPanelOnDrawEnd`
-
-_Type:_ `Boolean`
-
-_Description:_ Specifies if query panel should be opened when finished drawing.
-
-### `preserveLastSketchPoint`
-
-_Version added: 2.4.0_
-
-_Type:_ `Boolean`
-
-_Description:_ Determines whether the last point of drawn (sketch) feature should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise)
-
-### `popUpDisplay`
-
-_Version added: 1.23.0_
-
-_Type:_ `String`
-
-_Description:_ When the feature pop-ups should be displayed.
-* 'hover' - whenever mouse hovers the feature
-* 'click' - when user clicks on the feature
-* 'none' - no pop-ups ever.
-
-_Default:_ `'none'`
-
-### `proxyPrefix`
-
-_Type:_ `String`
-
-_Description:_ Url to use for proxy in which case url=... parameter is added to the get request.
-If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/"
-
-_Default:_ `/cgi-bin/hsproxy.cgi?`
-
-### `queryPoint`
-
-_Type:_ `String`
-
-_Description:_ How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'
-
-### `query`
-
-_Type:_ `Object`
-
-_Description:_ Object for setting query options
-
-### `query.multi`
-
-_Type:_ `Boolean`
-
-_Description:_ Allow selecting and displaying info about multiple vector layer features.
-
-_Default:_ `false`
-
-### `useProxy`
-
-_Type:_ `Boolean`
-
-_Description:_ Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.
-
-_Default:_ `true`
-
-### `translationOverrides`
-
-_Version added: 2.5.0_
-
-_Type:_ `Object`
-
-_Description:_
-
-_Example:_
 ```
 translationOverrides: {
     "lv": {
@@ -441,3 +327,32 @@ translationOverrides: {
         "Radiation": "Radiāciju",
 
 ```
+
+
+### _crossfilterable_layers example:_
+
+```
+[{
+    layer_ix: 1,
+    attributes: ["http://gis.zcu.cz/poi#category_osm"]
+}]
+```
+
+
+### _enabledLanguages example:_
+
+```
+enabledLanguages: "lv, cs",
+```
+
+### _language example:_
+
+```
+language: "en",
+```
+
+### _popUpDisplay example:_ 
+
+* 'hover' - whenever mouse hovers the feature
+* 'click' - when user clicks on the feature
+* 'none' - no pop-ups ever.
