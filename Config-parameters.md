@@ -154,119 +154,27 @@ new ol.layer.Tile({
 |<h5>`status_manager_url`</h5>|String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
 
 ## GUI
-### `assetsPath`
 
-_Type:_ `String`
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`assetsPath`</h5>|String|true||Configures assets location.|||[Example](#assetsPath-example)|
+|<h5>`componentsEnabled`</h5>|Object|true||Allows to display/hide individual GUI components. (Version added: 1.15.0)|||[Example](#componentsEnabled-example)|
+|<h5>`createExtraMenu`</h5>|Function|true||Manipulates sidebar items and creates extra menu items by using AngularJS $compile function.||yes, since 3.0|[Example](#createExtraMenu-example)|
+|<h5>`design`</h5>|String|true||Set this to 'md' to use Material Design instead of Bootstrap. (Experimental)||yes|
+|<h5>`draggable_windows`</h5>|Boolean|true||Specify if panels can be dragged out of side-panel.||yes|
+|<h5>`importCss`</h5>|Boolean|true|true|<details><summary markdown="span">Specify if import css files...</summary> (openlayers.css, bootstrap.min.css, icon fonts).Set this to false for webpack usage where css is imported/required specifically outside hsl.</details>|yes|yes|
+|<h5>`locationButtonVisible`</h5>|Boolean|true||Use `componentsEnabled.geolocationButton` parameter instead.|yes|yes, since 3.0|
+|<h5>`panelWidths`</h5>|Object|true||Dictionary for overriding of side-panel widths for each of the main components.|||[Example](#panelWidths-example)|
+|<h5>`panelsEnabled`</h5>|Object|true|[Default](#panelsEnabled-default)|Dictionary for overriding panel visibility.|
+|<h5>`pureMap`</h5>|Boolean|true||<details><summary markdown="span">Hide all GUI elements...</summary> leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.</details>|
+|<h5>`sizeMode`</h5>|String|true|`fullscreen`|Possible values: 'fullscreen', 'container'.|
+|<h5>`sidebarPosition`</h5>|String|false|`right`|One of 'left', 'right' or 'invisible'.|
+|<h5>`sidebarToggleable`</h5>|Boolean|false|`true`|<details><summary markdown="span">Enable sidebar function...</summary> to open/close sidebar (if false sidebar panel cannot be opened/closed through GUI)</details>|
+|<h5>`sidebarClosed`</h5>|Boolean|true||Specify whether sidebar should be opened or closed on startup. (Version added: 1.12.0)|
+|<h5>`useIsolatedBootstrap`</h5>|Boolean|true|`right`|<details><summary markdown="span">Load bootstrap CSS from...</summary> node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].</details>|yes|yes|
+|<h5>`theme`</h5>|String|true||Set the application style theme. (Version added: 1.13.0)|<details><summary markdown="span">yes, replaced by SASS variables...</summary> See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles).</details>||[Example](#theme-example)|
 
-_Description:_ Configures assets location
-
-_Example:_ For simple apps use `assetsPath: 'https://unpkg.com/hslayers-ng-app@3.1.0/assets/`' or alike (replace 3.1.0 with the actual version of HSL you are using)
-
-In discontinued HSLayers-NG versions 1 and 2 this was set via:
-` window.HSL_PATH + 'assets',`
-
-### `componentsEnabled`
-
-_Version added: 1.15.0_
-
-_Type:_ `Object`
-
-_Description:_ Allows to display/hide individual GUI components.
-
-_Example:_
-```
-{
-    guiOverlay: true, //all GUI components at once
-    sidebar: true, //REMOVED in 3.0. REPLACED BY sidebarPosition: 'invisible' //sidebar with UI panels. Visible panels can be set with panelsEnabled object
-    toolbar: true, //all toolbars at once: draw, search and measure
-    drawToolbar: true, //toolbar to draw/edit features
-    searchToolbar: true, //toolbar with search field
-    measureToolbar: true, //toolbar to measure distances/areas
-    geolocationButton: true, //button which allows to geolocate the user and optionally follow his/her position
-    defaultViewButton: true, //button to zoom and pan to an initial extent
-    mapControls: true //buttons to zoom in/out and the scale
-    basemapGallery: false //Move basemaps list into separate GUI component located in the map
-}
-```
-
-### `createExtraMenu`
-
-_REMOVED in 3.0_
-
-_Type:_ `Function`
-
-_Description:_ Manipulates sidebar items and creates extra menu items by using AngularJS $compile function.
-
-_Example:_
-```
-function ($compile, $scope, element) {
-    $scope.uploadClicked = function () {
-        alert("UPLOAD!")
-    }
-    var el = angular.element("<li class=\"sidebar-item\" ng-click=\"uploadClicked()\" ><a href=\"#\"><span class=\"menu-icon glyphicon icon-cloudupload\"></span><span class=\"sidebar-item-title\">Upload</span></a></li>");
-    element.find('ul').append(el);
-    $compile(el)($scope);
-}
-```
-### `design`
-
-_Type:_ `String`
-
-_EXPERIMENTAL_
-
-_REMOVED_
-
-_Description:_ ! Set this to 'md' to use Material Design instead of Bootstrap.
-
-### `draggable_windows`
-
-_REMOVED_
-
-_Type:_ `Boolean`
-
-_Description:_ Specify if panels can be dragged out of side-panel.
-
-### `importCss`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `Boolean`
-
-_Description:_ Specify if import css files (openlayers.css, bootstrap.min.css, icon fonts).
-Set this to false for webpack usage where css is imported/required specifically outside hsl.
-
-_Default:_ `true`
-
-### `locationButtonVisible`
-
-_REMOVED in 3.0_.
-
-_Type:_ `Boolean`
-
-_Description:_ Use `componentsEnabled.geolocationButton` parameter instead.
-
-### `panelWidths`
-
-_Type:_ `Object`
-
-_Description:_ Dictionary for overriding of side-panel widths for each of the main components. 
-
-_Example:_
-```
-{
-    compositions: 500
-}
-```
-
-### `panelsEnabled`
-
-_Type:_ `Object`
-
-_Description:_ Dictionary for overriding panel visibility. 
-
-_Default:_
+### _panelsEnabled default:_
 ```
 {
     composition_browser: true,
@@ -289,100 +197,71 @@ _Default:_
 }
 ```
 
-### `pureMap`
+### _assetsPath example:_
 
-_Type:_ `Boolean`
+ For simple apps use `assetsPath: 'https://unpkg.com/hslayers-ng-app@3.1.0/assets/`' or alike (replace 3.1.0 with the actual version of HSL you are using)
 
-_Description:_ Hide all GUI elements leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.
+In discontinued HSLayers-NG versions 1 and 2 this was set via:
+` window.HSL_PATH + 'assets',`
 
-### `sizeMode`
+### _componentsEnabled example:_
+```
+{
+    guiOverlay: true, //all GUI components at once
+    sidebar: true, //REMOVED in 3.0. REPLACED BY sidebarPosition: 'invisible' //sidebar with UI panels. Visible panels can be set with panelsEnabled object
+    toolbar: true, //all toolbars at once: draw, search and measure
+    drawToolbar: true, //toolbar to draw/edit features
+    searchToolbar: true, //toolbar with search field
+    measureToolbar: true, //toolbar to measure distances/areas
+    geolocationButton: true, //button which allows to geolocate the user and optionally follow his/her position
+    defaultViewButton: true, //button to zoom and pan to an initial extent
+    mapControls: true //buttons to zoom in/out and the scale
+    basemapGallery: false //Move basemaps list into separate GUI component located in the map
+}
+```
 
-_Type:_ `String`
+### _createExtraMenu example:_
+```
+function ($compile, $scope, element) {
+    $scope.uploadClicked = function () {
+        alert("UPLOAD!")
+    }
+    var el = angular.element("<li class=\"sidebar-item\" ng-click=\"uploadClicked()\" ><a href=\"#\"><span class=\"menu-icon glyphicon icon-cloudupload\"></span><span class=\"sidebar-item-title\">Upload</span></a></li>");
+    element.find('ul').append(el);
+    $compile(el)($scope);
+}
+```
 
-_Description:_ Possible values: 'fullscreen', 'container'.
+### _panelWidths example:_
+```
+{
+    compositions: 500
+}
+```
 
-_Default:_ 'fullscreen'.
 
-### `sidebarPosition`
-
-_Type:_ `String`
-
-_OPTIONAL_
-
-_Description:_ One of 'left', 'right' or 'invisible'.
-
-_Default:_ `right`
-
-### `sidebarToggleable`
-
-_Type:_ `Boolean`
-
-_OPTIONAL_
-
-_Description:_ Enable sidebar function to open/close sidebar (if false sidebar panel cannot be opened/closed through GUI)
-
-_Default:_ `true`
-
-### `sidebarClosed`
-
-_Version added: 1.12.0_
-
-_Type:_ `Boolean`
-
-_Description:_ Specify whether sidebar should be opened or closed on startup
-
-### `useIsolatedBootstrap`
-
-_DEPRECATED_
-
-_REMOVED_
-
-_Type:_ `Boolean`
-
-_Description:_ Load bootstrap CSS from node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].
-
-### `theme`
-
-_DEPRECATED, replaced by SASS variables. See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles)._
-
-_Version added: 1.13.0_
-
-_Type:_ `String`
-
-_Description:_ Set the application style theme
-
-_Example:_
+### _theme example:_
 ```
 theme: 'dark'
 ```
 
 ## Search
-### `geonamesUser`
 
-_Type:_ `String`
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`geonamesUser`</h5>|String|true||Geonames API username.|
+|<h5>`searchProvider`</h5>|String &#124; Function &#124; Object|true||For adding additional geo-data search providers.|
+|<h5>`search_provider`</h5>|String|true||Specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.|
 
-_Description:_ Geonames API username
-
-### `searchProvider`
-
-_Type:_ `String | Function | Object`
-
-_Description:_ For adding additional geo-data search providers
-
-### `search_provider`
-
-_Type:_ `String`
-
-_Description:_ Specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.
 
 ## Senslog
-### `senslog`
 
-_Type:_ `Object`
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`senslog`</h5>|Object|true||Object containing senslog configuration.|||[Example](#senslog-example)|
 
-_Description:_ Object containing senslog configuration.
+### _senslog example:_
 
-_Example:_
 ```
 {
     url: 'http://foodie.lesprojekt.cz:8080',
@@ -393,31 +272,17 @@ _Example:_
 ```
 
 ## Sharing
-### `permalinkLocation`
 
-_Type:_ `Object`
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`permalinkLocation`</h5>|Object|true||Specifies parameters for generation of shareable link of the map.|
+|<h5>`permalinkLocation.origin`</h5>|String|true||Domain name of URL where parmalink points to.|
+|<h5>`permalinkLocation.pathname`</h5>|String|true||Path name of application on the server which permalink points to.|
+|<h5>`shortenUrl`</h5>|Function|true||By default tinyurl is used, but user provided function in config.shortenUrl can be used.|||[Example](#shortenUrl-example)|
+|<h5>`social_hashtag`</h5>|String|true||Hashtag or any other text to append to title generated for sharing in social networks.|
 
-_Description:_ Specifies parameters for generation of shareable link of the map.
+### _shortenUrl example:_
 
-### `permalinkLocation.origin`
-
-_Type:_ `String`
-
-_Description:_ Domain name of URL where parmalink points to.
-
-### `permalinkLocation.pathname`
-
-_Type:_ `String`
-
-_Description:_ Path name of application on the server which permalink points to.
-
-### `shortenUrl`
-
-_Type:_ `Function`
-
-_Description:_ By default tinyurl is used, but user provided function in config.shortenUrl can be used.
-
-_Example:_
 ```
 function(url) {
     return new Promise(function(resolve, reject){
@@ -431,12 +296,6 @@ function(url) {
     })
 }
 ```
-
-### `social_hashtag`
-
-_Type:_ `String`
-
-_Description:_ Hashtag or any other text to append to title generated for sharing in social networks.
 
 ## Other
 ### `crossfilterable_layers`
