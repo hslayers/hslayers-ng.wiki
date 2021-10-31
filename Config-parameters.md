@@ -161,7 +161,7 @@ new ol.layer.Tile({
 |<h5>`createExtraMenu`</h5>|Function|true||Manipulates sidebar items and creates extra menu items by using AngularJS $compile function.||yes, since 3.0|[Example](#createExtraMenu-example)|
 |<h5>`design`</h5>|String|true||Set this to 'md' to use Material Design instead of Bootstrap. (Experimental)||yes|
 |<h5>`draggable_windows`</h5>|Boolean|true||Specify if panels can be dragged out of side-panel.||yes|
-|<h5>`importCss`</h5>|Boolean|true|true|<details><summary markdown="span">Specify if import css files...</summary> (openlayers.css, bootstrap.min.css, icon fonts).Set this to false for webpack usage where css is imported/required specifically outside hsl.</details>|yes|yes|
+|<h5>`importCss`</h5>|Boolean|true|`true`|<details><summary markdown="span">Specify if import css files...</summary> (openlayers.css, bootstrap.min.css, icon fonts).Set this to false for webpack usage where css is imported/required specifically outside hsl.</details>|yes|yes|
 |<h5>`locationButtonVisible`</h5>|Boolean|true||Use `componentsEnabled.geolocationButton` parameter instead.|yes|yes, since 3.0|
 |<h5>`panelWidths`</h5>|Object|true|[Default](#panelWidths-default)|Dictionary for overriding of side-panel widths for each of the main components.|||[Example](#panelWidths-example)|
 |<h5>`panelsEnabled`</h5>|Object|true|[Default](#panelsEnabled-default)|Dictionary for overriding panel visibility.|
@@ -322,7 +322,7 @@ function(url) {
 |<h5>`queryPoint`</h5>|String|true||How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'.|
 |<h5>`query`</h5>|Object|true||Object for setting query options.|
 |<h5>`query.multi`</h5>|Boolean|true|`false`|Allow selecting and displaying info about multiple vector layer features.|
-|<h5>`useProxy`</h5>|Boolean|true|true|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
+|<h5>`useProxy`</h5>|Boolean|true|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
 |<h5>`translationOverrides`</h5>|Object|true||(_Version added: 2.5.0_)|||[Example](#translationOverrides-example)|
 
 ### _translationOverrides example:_
