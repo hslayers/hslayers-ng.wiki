@@ -1,3 +1,31 @@
+To configure an hslayers-ng project with a cesium 3D map, an extra configuration must be specified similarly like for a simple hslayers-ng base map project. Either in the main application file (usually app.component.ts's constructor) using this.hsCesiumConfig.update(...) method.
+
+_Example:_
+```
+constructor(private hsCesiumConfig: HsCesiumConfig) {
+this.hsCesiumConfig.update({
+    terrain_provider: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
+    terrain_providers: [{
+        title: 'EU-DEM',
+        url: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
+        active: true
+    }],
+```
+
+Or in the hslayersCesiumConfig() function in case of the "simple" application.
+
+_Example:_
+```
+function hslayersCesiumConfig() {
+  return {
+    terrain_provider: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
+    terrain_providers: [{
+        title: 'EU-DEM',
+        url: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
+        active: true
+    }],
+```
+
 ## Cesium 3D Maps
 
 | Property | Type | Manditory | Default Value | Description            | Example |
