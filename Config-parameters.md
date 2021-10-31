@@ -126,18 +126,18 @@ new ol.layer.Tile({
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`clusteringDistance`</h5>|Number|true||Minimum distance in pixels between clusters.|
-|<h5>`layerTooltipDelay`</h5>|Number|true||Sets a delay for tooltip closing.|
+|<h5>`clusteringDistance`</h5>|Number|true|40|Minimum distance in pixels between clusters.|
+|<h5>`layerTooltipDelay`</h5>|Number|true|0|Sets a delay for tooltip closing.|
 |<h5>`open_lm_after_comp_loaded`</h5>|Boolean|true||Set to true to open layer manager when map composition is loaded.|
-|<h5>`pathExclusivity`</h5>|Boolean|true||<details><summary markdown="span">Determines behavior of exclusive layers...</summary> (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity.</details>|
-|<h5>`reverseLayerList`</h5>|Boolean|true||Display layer manager layers in reverse order.|
+|<h5>`pathExclusivity`</h5>|Boolean|true|true|<details><summary markdown="span">Determines behavior of exclusive layers...</summary> (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity.</details>|
+|<h5>`reverseLayerList`</h5>|Boolean|true|false|Display layer manager layers in reverse order.|
 |<h5>`timeDisplayFormat`</h5>|String|true||Specifies time display format for layer manager time-aware WMS layers.|
 
 ## Status Manager and Compositions Catalogue
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`advancedForm`</h5>|Boolean|true||Specifies if advanced save map form should be created.|
+|<h5>`advancedForm`</h5>|Boolean|true|false|Specifies if advanced save map form should be created.|
 |<h5>`comp_keywords`</h5>|Boolean|true||Show drop-down for filtering of compositions based on keywords.|yes|yes|
 |<h5>`compositions_catalogue_url`</h5>|String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
 |<h5>`hostname`</h5>|Object|true||<details><summary markdown="span">Used to build GUI...</summary> where the user can change the source for compositions catalogue or add his own.</details>|
@@ -163,13 +163,13 @@ new ol.layer.Tile({
 |<h5>`draggable_windows`</h5>|Boolean|true||Specify if panels can be dragged out of side-panel.||yes|
 |<h5>`importCss`</h5>|Boolean|true|true|<details><summary markdown="span">Specify if import css files...</summary> (openlayers.css, bootstrap.min.css, icon fonts).Set this to false for webpack usage where css is imported/required specifically outside hsl.</details>|yes|yes|
 |<h5>`locationButtonVisible`</h5>|Boolean|true||Use `componentsEnabled.geolocationButton` parameter instead.|yes|yes, since 3.0|
-|<h5>`panelWidths`</h5>|Object|true||Dictionary for overriding of side-panel widths for each of the main components.|||[Example](#panelWidths-example)|
+|<h5>`panelWidths`</h5>|Object|true|[Default](#panelWidths-default)|Dictionary for overriding of side-panel widths for each of the main components.|||[Example](#panelWidths-example)|
 |<h5>`panelsEnabled`</h5>|Object|true|[Default](#panelsEnabled-default)|Dictionary for overriding panel visibility.|
-|<h5>`pureMap`</h5>|Boolean|true||<details><summary markdown="span">Hide all GUI elements...</summary> leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.</details>|
+|<h5>`pureMap`</h5>|Boolean|true|false|<details><summary markdown="span">Hide all GUI elements...</summary> leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.</details>|
 |<h5>`sizeMode`</h5>|String|true|`fullscreen`|Possible values: 'fullscreen', 'container'.|
 |<h5>`sidebarPosition`</h5>|String|false|`right`|One of 'left', 'right' or 'invisible'.|
 |<h5>`sidebarToggleable`</h5>|Boolean|false|`true`|<details><summary markdown="span">Enable sidebar function...</summary> to open/close sidebar (if false sidebar panel cannot be opened/closed through GUI)</details>|
-|<h5>`sidebarClosed`</h5>|Boolean|true||Specify whether sidebar should be opened or closed on startup. (_Version added: 1.12.0_)|
+|<h5>`sidebarClosed`</h5>|Boolean|true|`window.innerWidth < 767`|Specify whether sidebar should be opened or closed on startup. (_Version added: 1.12.0_)|
 |<h5>`useIsolatedBootstrap`</h5>|Boolean|true|`right`|<details><summary markdown="span">Load bootstrap CSS from...</summary> node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].</details>|yes|yes|
 |<h5>`theme`</h5>|String|true||Set the application style theme. (_Version added: 1.13.0_)|<details><summary markdown="span">yes, replaced by SASS variables...</summary> See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles).</details>||[Example](#theme-example)|
 
@@ -194,6 +194,17 @@ new ol.layer.Tile({
     compositionLoadingProgress: false,
     tracking: false
 }
+```
+
+### _panelWidths default_
+
+```
+{
+      default: 425,
+      ows: 700,
+      composition_browser: 550,
+      addData: 700,
+    }
 ```
 
 ### _assetsPath example:_
@@ -249,7 +260,7 @@ theme: 'dark'
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`geonamesUser`</h5>|String|true||Geonames API username.|
-|<h5>`searchProvider`</h5>|String &#124; Function &#124; Object|true||For adding additional geo-data search providers.|
+|<h5>`searchProvider`</h5>|String &#124; Function &#124; Object|true|`['geonames']`|For adding additional geo-data search providers.|
 |<h5>`search_provider`</h5>|String|true||Specify which search provider should be used. Can contain values: 'sdi4apps_openapi', 'geonames'.|
 
 
@@ -301,18 +312,17 @@ function(url) {
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`crossfilterable_layers`</h5>|Array&#60;Object&#62;|true||<details><summary markdown="span">Layers to be crossfilterable...</summary> Each element is an object which contains layer indexes and feature property to group/count the features.</details>|yes|yes|[Example](#crossfilterable_layers-example)|
-|<h5>`defaultDrawLayerPath`</h5>|String|true||Default layer path (container) for newly added drawing layers. (_Version added: 1.14.0_)|
-|<h5>`enabledLanguages`</h5>|String|true||<details><summary markdown="span">Used for setting available languages for the application...</summary>, that can later be switched to inside the "Change language" panel. (_Version added: 3.1.0_)</details>|||[Example](#enabledLanguages-example)|
-|<h5>`inlineLegend`</h5>|Boolean|true|`false`|When set to false the legend is not displayed in layer editor.|
-|<h5>`language`</h5>|String|true||Used for setting application language on load. (_Version added: 2.5.0_)|||[Example](#language-example)|
+|<h5>`defaultDrawLayerPath`</h5>|String|true|`User generated`|Default layer path (container) for newly added drawing layers. (_Version added: 1.14.0_)|
+|<h5>`enabledLanguages`</h5>|String|true|`cs, lv`|<details><summary markdown="span">Used for setting available languages for the application...</summary>, that can later be switched to inside the "Change language" panel. (_Version added: 3.1.0_)</details>|||[Example](#enabledLanguages-example)|
+|<h5>`language`</h5>|String|true|`en`|Used for setting application language on load. (_Version added: 2.5.0_)|||[Example](#language-example)|
 |<h5>`openQueryPanelOnDrawEnd`</h5>|Boolean|true||Specifies if query panel should be opened when finished drawing.|
-|<h5>`preserveLastSketchPoint`</h5>|Boolean|true||<details><summary markdown="span">Determines whether the last point of drawn (sketch) feature...</summary> should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise). (_Version added: 2.4.0_)</details>|
+|<h5>`preserveLastSketchPoint`</h5>|Boolean|true|false|<details><summary markdown="span">Determines whether the last point of drawn (sketch) feature...</summary> should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise). (_Version added: 2.4.0_)</details>|
 |<h5>`popUpDisplay`</h5>|String|true|`none`|When the feature pop-ups should be displayed. (_Version added: 1.23.0_)|||[Example](#popUpDisplay-example)|
 |<h5>`proxyPrefix`</h5>|String|true|`/cgi-bin/hsproxy.cgi?`|<details><summary markdown="span">Url to use for proxy in which case url=...</summary> parameter is added to the get request. If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/".</details>|
 |<h5>`queryPoint`</h5>|String|true||How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'.|
 |<h5>`query`</h5>|Object|true||Object for setting query options.|
-|<h5>`query.multi`</h5>|Boolean|true|`false`|Allow selecting and displaying info about multiple vector layer features.|
-|<h5>`useProxy`</h5>|Boolean|true|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
+|<h5>`query.multi`</h5>|Boolean|true|false|Allow selecting and displaying info about multiple vector layer features.|
+|<h5>`useProxy`</h5>|Boolean|true|true|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
 |<h5>`translationOverrides`</h5>|Object|true||(_Version added: 2.5.0_)|||[Example](#translationOverrides-example)|
 
 ### _translationOverrides example:_
