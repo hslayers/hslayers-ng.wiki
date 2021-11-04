@@ -317,7 +317,7 @@ function(url) {
 |<h5>`language`</h5>|String|true|`en`|Used for setting application language on load. (_Version added: 2.5.0_)|||[Example](#language-example)|
 |<h5>`openQueryPanelOnDrawEnd`</h5>|Boolean|true||Specifies if query panel should be opened when finished drawing.|
 |<h5>`preserveLastSketchPoint`</h5>|Boolean|true|`false`|<details><summary markdown="span">Determines whether the last point of drawn (sketch) feature...</summary> should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise). (_Version added: 2.4.0_)</details>|
-|<h5>`popUpDisplay`</h5>|String|true|`none`|When the feature pop-ups should be displayed. (_Version added: 1.23.0_)|||[Example](#popUpDisplay-example)|
+|<h5>`popUpDisplay`</h5>|`'none' | 'click' | 'hover'`|true|`none`|When the feature pop-ups should be displayed. (_Version added: 1.23.0_)|||[Example](#popUpDisplay-example)|
 |<h5>`proxyPrefix`</h5>|'none' | 'click' | 'hover'|true|`/cgi-bin/hsproxy.cgi?`|<details><summary markdown="span">Url to use for proxy in which case url=...</summary> parameter is added to the get request. If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/".</details>|
 |<h5>`queryPoint`</h5>|String|true||How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'.|
 |<h5>`query`</h5>|Object|true||Object for setting query options.|
