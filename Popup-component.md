@@ -102,9 +102,9 @@ import {PopupWidgetComponent} from './popup-widget.component';
 export class AppComponent {
   constructor(
     ...
-    private HsQueryPopupWidgetContainerService: HsQueryPopupWidgetContainerService
+    private hsQueryPopupWidgetContainerService: HsQueryPopupWidgetContainerService
   ) {
-    this.HsQueryPopupWidgetContainerService.create(
+    this.hsQueryPopupWidgetContainerService.create(
       PopupWidgetComponent,
       undefined
     );
