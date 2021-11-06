@@ -59,6 +59,8 @@ export class YourAppComponent {
 
 ## Add new popup widgets
 
+[[/img/popup-widget.png|Popup widget]]
+
 Define a widget component.
 popup-widget.component.ts:
 ```
