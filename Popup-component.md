@@ -59,4 +59,31 @@ export class YourAppComponent {
 
 ## Add new popup widgets
 
-TODO
+Define a widget component
+```
+import {Component} from '@angular/core';
+
+import {
+  HsPanelComponent,
+  HsQueryPopupWidgetBaseComponent,
+} from 'hslayers-ng/src/public-api';
+
+@Component({
+  selector: 'popup-widget',
+  templateUrl: './popup-widget.html',
+})
+export class PopupWidgetComponent
+  extends HsQueryPopupWidgetBaseComponent
+  implements HsPanelComponent
+{
+  constructor() {
+    super();
+  }
+}
+```
+
+``` popup-widget.html
+<div class="p-1">
+    <button class="btn btn-primary">Run analysis</button>
+</div>
+```
