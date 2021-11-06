@@ -54,3 +54,7 @@ export class YourAppComponent {
   }
 }
 ```
+
+## Add new popup widgets
+
+TODO
