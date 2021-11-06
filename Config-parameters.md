@@ -265,7 +265,7 @@ theme: 'dark'
 |<h5>`queryPoint`</h5>|String|true||<details><summary markdown="span">How to display point clicked on the map...</summary> Possible values are: 'hidden', 'notWithin'.</details>|
 |<h5>`query`</h5>|Object|true||Object for setting query options.|
 |<h5>`query.multi`</h5>|Boolean|true|`false`|Allow selecting and displaying info about multiple vector layer features.|
-|<h5>`queryPopupWidgets`</h5>|Array&#60;QueryPopupWidgetsType&#62; &#124; Array&#60;string&#62;|false|<details><summary markdown="span">Show</summary>`['layer-name', 'feature-info', 'clear-layer']`</details>|<details><summary markdown="span">Configures query popup widgets...</summary>, the order in which they are generated, and visibility.</details>|
+|<h5>`queryPopupWidgets`</h5>|<details><summary markdown="span">Show</summary>Array&#60;QueryPopupWidgetsType&#62; &#124; Array&#60;string&#62;</details>|false|<details><summary markdown="span">Show</summary>`['layer-name', 'feature-info', 'clear-layer']`</details>|<details><summary markdown="span">Configures query popup widgets...</summary>, the order in which they are generated, and visibility.</details>|
 
 ### _popUpDisplay example:_ 
 
