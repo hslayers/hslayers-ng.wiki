@@ -62,6 +62,7 @@ export class YourAppComponent {
 [[/img/popup-widget.png|Popup widget]]
 
 Define a widget component.
+
 popup-widget.component.ts:
 ```
 import {Component} from '@angular/core';
