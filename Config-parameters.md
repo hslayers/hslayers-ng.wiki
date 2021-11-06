@@ -255,6 +255,24 @@ function ($compile, $scope, element) {
 theme: 'dark'
 ```
 
+## Query
+
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`customQueryPopupWidgets`</h5>|Array&#60;WidgetItem&#62;|false||Allows the user to add custom widgets to query popup.|
+|<h5>`openQueryPanelOnDrawEnd`</h5>|Boolean|true||Specifies if query panel should be opened when finished drawing.|
+|<h5>`popUpDisplay`</h5>|'none' , 'click' , 'hover'|true|`none`|When the feature pop-ups should be displayed. (_Version added: 1.23.0_)|||[Example](#popUpDisplay-example)|
+|<h5>`queryPoint`</h5>|String|true||How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'.|
+|<h5>`query`</h5>|Object|true||Object for setting query options.|
+|<h5>`query.multi`</h5>|Boolean|true|`false`|Allow selecting and displaying info about multiple vector layer features.|
+|<h5>`queryPopupWidgets`</h5>|Array&#60;QueryPopupWidgetsType&#62; &#124; Array&#60;string&#62;|false|<details><summary markdown="span">Show</summary>`['layer-name', 'feature-info', 'clear-layer']`</details>|Configures query popup widgets, the order in which they are generated, and visibility.|
+
+### _popUpDisplay example:_ 
+
+* 'hover' - whenever mouse hovers the feature
+* 'click' - when user clicks on the feature
+* 'none' - no pop-ups ever.
+
 ## Search
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
@@ -315,13 +333,8 @@ function(url) {
 |<h5>`defaultDrawLayerPath`</h5>|String|true|`User generated`|Default layer path (container) for newly added drawing layers. (_Version added: 1.14.0_)|
 |<h5>`enabledLanguages`</h5>|String|true|`cs, lv`|<details><summary markdown="span">Used for setting available languages for the application...</summary>, that can later be switched to inside the "Change language" panel. (_Version added: 3.1.0_)</details>|||[Example](#enabledLanguages-example)|
 |<h5>`language`</h5>|String|true|`en`|Used for setting application language on load. (_Version added: 2.5.0_)|||[Example](#language-example)|
-|<h5>`openQueryPanelOnDrawEnd`</h5>|Boolean|true||Specifies if query panel should be opened when finished drawing.|
 |<h5>`preserveLastSketchPoint`</h5>|Boolean|true|`false`|<details><summary markdown="span">Determines whether the last point of drawn (sketch) feature...</summary> should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise). (_Version added: 2.4.0_)</details>|
-|<h5>`popUpDisplay`</h5>|'none' , 'click' , 'hover'|true|`none`|When the feature pop-ups should be displayed. (_Version added: 1.23.0_)|||[Example](#popUpDisplay-example)|
 |<h5>`proxyPrefix`</h5>|String|true|`/cgi-bin/hsproxy.cgi?`|<details><summary markdown="span">Url to use for proxy in which case url=...</summary> parameter is added to the get request. If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/".</details>|
-|<h5>`queryPoint`</h5>|String|true||How to display point clicked on the map. Possible values are: 'hidden', 'notWithin'.|
-|<h5>`query`</h5>|Object|true||Object for setting query options.|
-|<h5>`query.multi`</h5>|Boolean|true|`false`|Allow selecting and displaying info about multiple vector layer features.|
 |<h5>`useProxy`</h5>|Boolean|true|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
 |<h5>`translationOverrides`</h5>|Object|true||(_Version added: 2.5.0_)|||[Example](#translationOverrides-example)|
 
@@ -347,7 +360,6 @@ translationOverrides: {
 }]
 ```
 
-
 ### _enabledLanguages example:_
 
 ```
@@ -359,9 +371,3 @@ enabledLanguages: "lv, cs",
 ```
 language: "en",
 ```
-
-### _popUpDisplay example:_ 
-
-* 'hover' - whenever mouse hovers the feature
-* 'click' - when user clicks on the feature
-* 'none' - no pop-ups ever.
