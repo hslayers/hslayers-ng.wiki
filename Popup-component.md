@@ -99,7 +99,7 @@ AppComponent:
 import {HsQueryPopupWidgetContainerService} from 'hslayers-ng/src/public-api';
 import {PopupWidgetComponent} from './popup-widget.component';
 ...
-export class HslayersAppComponent {
+export class AppComponent {
   constructor(
     ...
     private HsQueryPopupWidgetContainerService: HsQueryPopupWidgetContainerService
