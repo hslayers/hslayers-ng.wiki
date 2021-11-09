@@ -56,6 +56,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
     * `attribute: String` - name of the attribute
     * `displayFunction?: Function` - alternative function to format the attribute value
     * `label?: String` - alternative label to display instead of the attribute name
+  * `displayFunction?`: Function which receives feature object as a param and generates a text or html content to display in popup instead of the default widgets.
 * `popupClass`: String - If getFeatureInfo format (INFO_FORMAT WMS sources param) includes 'html' then the results will be added to a popup element and and it's class set to 'ol-popup ' + popupClass. This can be used to style/resize the popup differently for each layer. 
 * `queryable: Boolean` - Set to false to not open `info` panel on vector layers feature selection.
 * `queryCapabilities: Boolean`: Set to true to disable background querying of WMS layers capabilities, to keep hard-coded overrides, reduce requests to server or other reasons.
