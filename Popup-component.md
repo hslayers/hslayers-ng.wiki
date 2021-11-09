@@ -110,5 +110,5 @@ export class AppComponent {
     );
 ```
 
-The widget component receives `data.layerDescriptor` object containing info about layer and features which can be used in the template to generate dynamic content. Additionally there is a `data.attributesForHover` object which contains concatenated attributes from all features under mouse.
+The widget component through extension of HsQueryPopupWidgetBaseComponent receives a `data.layerDescriptor` object containing info about the layer and features which can be used in the template to generate dynamic content. Additionally there is a `data.attributesForHover` object which contains concatenated attributes from all features under mouse.
 
