@@ -8,6 +8,10 @@ A tooltip-like panel can be added when hovering over or clicking a feature to di
 
 List of useful config parameters for the feature popup component can be found here:
 
+[customQueryPopupWidgets](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#customQueryPopupWidgets)
+
+[openQueryPanelOnDrawEnd](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#openQueryPanelOnDrawEnd)
+
 [queryPoint](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#queryPoint)
 
 [popUpDisplay](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#popUpDisplay)
@@ -15,8 +19,6 @@ List of useful config parameters for the feature popup component can be found he
 [query.multi](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#querymulti)
 
 [queryPopupWidgets](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#queryPopupWidgets)
-
-[customQueryPopupWidgets](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#customQueryPopupWidgets)
 
 # Enable/disable
 
