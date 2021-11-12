@@ -16,6 +16,8 @@ List of useful config parameters for the feature popup component can be found he
 
 [queryPopupWidgets](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#queryPopupWidgets)
 
+[customQueryPopupWidgets](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#customQueryPopupWidgets)
+
 # Enable/disable
 
 ```
