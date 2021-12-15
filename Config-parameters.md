@@ -122,6 +122,12 @@ new ol.layer.Tile({
 })
 ```
 
+## Map Swipe
+
+| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`initialSwipeRight`</h5>|Array&#60;Layer&#60;Source&#62;&#62;|false|`[]`|Initial layers for the right swipe side.|
+
 ## Layer Manager
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
@@ -192,7 +198,8 @@ new ol.layer.Tile({
     feature_crossfilter: true,
     feature_table: true,
     compositionLoadingProgress: false,
-    tracking: false
+    tracking: false,
+    mapSwipe: false,
 }
 ```
 
