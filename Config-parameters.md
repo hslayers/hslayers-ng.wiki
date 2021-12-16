@@ -127,6 +127,7 @@ new ol.layer.Tile({
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`initialSwipeRight`</h5>|Array&#60;Layer&#60;Source&#62;&#62;|false|`[]`|Initial layers for the right swipe side.|
+|<h5>`mapSwipeOrientation`</h5>|String|false|`'vertical'`|Initial map swipe slider orientation.|
 
 ## Layer Manager
 
