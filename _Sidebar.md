@@ -20,6 +20,7 @@
     + [Layer styler](https://github.com/hslayers/hslayers-ng/wiki/Styler-panel)
 + [Legend](https://github.com/hslayers/hslayers-ng/wiki/Legend-panel)
 + [Measure](https://github.com/hslayers/hslayers-ng/wiki/Measure-panel)
++ [Map Swipe](https://github.com/hslayers/hslayers-ng/wiki/Map-swipe-panel)
 + [Search](https://github.com/hslayers/hslayers-ng/wiki/Search-panel)
 + [Share map (permalink)](https://github.com/hslayers/hslayers-ng/wiki/Permalink-panel)
 + [Print](https://github.com/hslayers/hslayers-ng/wiki/Print-panel)
