@@ -65,6 +65,7 @@ We extend the OpenLayers' [Layer](https://openlayers.org/en/latest/apidoc/module
 * `showInLayerManager: Boolean` - layer is visible inside Layermanager panel
 * `sld: String` - Styled Layer Descriptor (SLD)
 * `sublayers: String - Comma seperated list of sublayer names to override the sublayers list of a container layer in case it contains too many sublayers and only a subset is needed to be displayed.
+* `swipeSide: Number` - Value that determines which side of the swipe controller the layer will be on after loading (possible values: 1 (left); 2 (right))
 * `thumbnail: string` - Filename of thumbnail image used in base map picker which needs to be placed in this.HsUtilsService.getAssetsPath() + 'img/' directory
 * `title: String` - layer human readable title of layer. Can be translated using `HsConfig.translationOverrides` i.e: 
 ```
