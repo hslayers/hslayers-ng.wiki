@@ -137,7 +137,7 @@ new ol.layer.Tile({
 |<h5>`layerTooltipDelay`</h5>|Number|true|`0`|Sets a delay for tooltip closing.|
 |<h5>`open_lm_after_comp_loaded`</h5>|Boolean|true||Set to true to open layer manager when map composition is loaded.|
 |<h5>`pathExclusivity`</h5>|Boolean|true|`true`|<details><summary markdown="span">Determines behavior of exclusive layers...</summary> (layer.exclusive = true) visibility. If set to true, only layers with same path are affected by exclusivity.</details>|
-|<h5>`reverseLayerList`</h5>|Boolean|true|`false`|Display layer manager layers in reverse order.|
+|<h5>`reverseLayerList`</h5>|Boolean|true|`true since v8`|Display layer manager layers in reverse order.|
 |<h5>`timeDisplayFormat`</h5>|String|true||Specifies time display format for layer manager time-aware WMS layers.|
 
 ## Status Manager and Compositions Catalogue
