@@ -14,6 +14,8 @@ List of useful config parameters for the compositions panel can be found here:
 
 [mapSwipeOrientation](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#mapSwipeOrientation)
 
+[mapSwipeActiveOnStart](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#mapSwipeActiveOnStart)
+
 # Enable/disable
 
 ```
