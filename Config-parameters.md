@@ -126,10 +126,15 @@ new ol.layer.Tile({
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`initialSwipeRight`</h5>|Array&#60;Layer&#60;Source&#62;&#62;|false|`[]`|Initial layers for the right swipe side.|
-|<h5>`mapSwipeOrientation`</h5>|String|false|`'vertical'`|Initial map swipe slider orientation.|
-|<h5>`mapSwipeActiveOnStart`</h5>|Boolean|false|`false`|Map swipe status: enabled/disabled.|
+|<h5>`mapSwipeOptions`</h5>|[Options](#Map-swipe-options)|false||Map swipe config object.|
+|<h5>`orientation`</h5>|String|false|`'vertical'`|Initial map swipe slider orientation.|
 
+### _Map swipe options:_
+```
+MapSwipeOptions = {
+  orientation?: 'vertical' | 'horizontal';
+};
+```
 
 ## Layer Manager
 
@@ -237,6 +242,7 @@ In discontinued HSLayers-NG versions 1 and 2 this was set via:
     defaultViewButton: true, //button to zoom and pan to an initial extent
     mapControls: true //buttons to zoom in/out and the scale
     basemapGallery: false //Move basemaps list into separate GUI component located in the map
+    mapSwipe: false //A component for splitting a map into two parts with a slider, allowing the user to display the contents of different layers in parallel on top of each other.
 }
 ```
 
