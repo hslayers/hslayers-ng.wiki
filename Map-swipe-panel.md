@@ -10,11 +10,11 @@ Map swipe panel is used for managing map layers on each side of the swipe tool. 
 
 List of useful config parameters for the compositions panel can be found here:
 
-[initialSwipeRight](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#initialSwipeRight)
+[componentsEnabled](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#componentsEnabled)
 
-[mapSwipeOrientation](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#mapSwipeOrientation)
+[panelsEnabled](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#panelsEnabled)
 
-[mapSwipeActiveOnStart](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#mapSwipeActiveOnStart)
+[mapSwipeOptions](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#mapSwipeOptions)
 
 # Enable/disable
 
