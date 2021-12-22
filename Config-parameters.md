@@ -126,7 +126,7 @@ new ol.layer.Tile({
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
-|<h5>`mapSwipeOptions`</h5>|[Options](#Map-swipe-options)|false||Map swipe config object.|
+|<h5>`mapSwipeOptions`</h5>|[Options](#Map-swipe-options)|false||Map swipe config object.|||[Example](#Map-swipe-options-example)|
 |<h5>`orientation`</h5>|String|false|`'vertical'`|Initial map swipe slider orientation.|
 
 ### _Map swipe options:_
@@ -134,6 +134,13 @@ new ol.layer.Tile({
 MapSwipeOptions = {
   orientation?: 'vertical' | 'horizontal';
 };
+```
+
+### _Map swipe options example:_
+```
+mapSwipeOptions: {
+        orientation: 'vertical',
+      },
 ```
 
 ## Layer Manager
