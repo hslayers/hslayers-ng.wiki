@@ -309,10 +309,10 @@ It is possible to zoom to features, display hover popup over them or do custom a
       }
   ]
 ```
-domSelector - a string containing CSS selector such as `#link1` or `.links`
-feature - Must by and ID property of feature, feature instance or a function which will return one feature given a layer and HTML element which the event was triggered on.
-eventInDom - any HTML event name on HTML element which can be handled by `addEventListener`
-actions - and array of predefined actions or a function to be executed on the found feature.
++ domSelector - a string containing CSS selector such as `#link1` or `.links`
++ feature - Must by and ID property of feature, feature instance or a function which will return one feature given a layer and HTML element which the + event was triggered on.
++ eventInDom - any HTML event name on HTML element which can be handled by `addEventListener`
++ actions - and array of predefined actions or a function to be executed on the found feature.
 
 ## Search
 
