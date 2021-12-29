@@ -296,6 +296,24 @@ theme: 'dark'
 * 'click' - when user clicks on the feature
 * 'none' - no pop-ups ever.
 
+## External text feature actions
+
+It is possible to zoom to features, display hover popup over them or do custom actions when user hovers, clicks or causes any other event on external HTML elements such as links in text outside HSlayers-NG. To configure such behaviour set :
+```
+ domFeatureLink: [
+      {
+          domSelector: string; 
+          feature: string | Feature | Function(layer, domElement); 
+          eventInDom: string;
+          actions: ['zoomToExtent' | 'panToCenter' | 'showPopup', 'hidePopup' | Function(feature, domElement, event)];  
+      }
+  ]
+```
+domSelector - a string containing CSS selector such as `#link1` or `.links`
+feature - Must by and ID property of feature, feature instance or a function which will return one feature given a layer and HTML element which the event was triggered on.
+eventInDom - any HTML event name on HTML element which can be handled by `addEventListener`
+actions - and array of predefined actions or a function to be executed on the found feature.
+
 ## Search
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
