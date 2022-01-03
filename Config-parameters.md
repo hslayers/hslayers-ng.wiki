@@ -4,12 +4,6 @@ _Example:_
 ```
 constructor(private hsConfig: HsConfig) {
 this.hsConfig.update({
-    terrain_provider: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
-    terrain_providers: [{
-        title: 'EU-DEM',
-        url: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
-        active: true
-    }],
     default_layers: [
         ...
 ```
@@ -20,12 +14,6 @@ _Example:_
 ```
 function hslayersNgConfig(ol) {
   return {
-    terrain_provider: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
-    terrain_providers: [{
-        title: 'EU-DEM',
-        url: 'https://assets.agi.com/stk-terrain/v1/tilesets/world/tiles',
-        active: true
-    }],
     default_layers: [
         ...
 ```
