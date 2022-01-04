@@ -286,7 +286,7 @@ theme: 'dark'
 
 ## External text feature actions
 
-It is possible to zoom to features, display hover popup over them or do custom actions when user hovers, clicks or causes any other event on external HTML elements such as links in text outside HSlayers-NG. To configure such behaviour set :
+It is possible to zoom to features, display hover pop-up over them or do custom actions when user hovers, clicks or triggers any other event on external HTML elements such as links in text outside HSLayers-NG. To configure such behaviour set:
 ```
  domFeatureLink: [
       {
@@ -298,9 +298,9 @@ It is possible to zoom to features, display hover popup over them or do custom a
   ]
 ```
 + domSelector - a string containing CSS selector such as `#link1` or `.links`
-+ feature - Must by and ID property of feature, feature instance or a function which will return one feature given a layer and HTML element which the + event was triggered on.
++ feature - Must be an ID property of feature, feature instance or a function, which will return one feature given a layer and an HTML element upon which the `event` was triggered on.
 + event - any HTML event name on HTML element which can be handled by `addEventListener`
-+ actions - and array of predefined actions or a function to be executed on the found feature.
++ actions - an array of predefined actions or a function to be executed on the found feature.
 
 ## Search
 
