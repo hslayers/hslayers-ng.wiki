@@ -175,7 +175,7 @@ mapSwipeOptions: {
 |<h5>`panelWidths`</h5>|Object|true|[Default](#panelWidths-default)|Dictionary for overriding of side-panel widths for each of the main components.|||[Example](#panelWidths-example)|
 |<h5>`panelsEnabled`</h5>|Object|true|[Default](#panelsEnabled-default)|Dictionary for overriding panel visibility.|
 |<h5>`pureMap`</h5>|Boolean|true|`false`|<details><summary markdown="span">Hide all GUI elements...</summary> leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.</details>|
-|<h5>`sizeMode`</h5>|String|true|`fullscreen`|Possible values: 'fullscreen', 'container'.|
+|<h5>`sizeMode`</h5>|String|true|`fullscreen`|Possible values: 'fullscreen', 'container'.|yes|yes|
 |<h5>`sidebarPosition`</h5>|String|false|`right`|One of 'left', 'right' or 'invisible'.|
 |<h5>`sidebarToggleable`</h5>|Boolean|false|`true`|<details><summary markdown="span">Enable sidebar function...</summary> to open/close sidebar (if false sidebar panel cannot be opened/closed through GUI)</details>|
 |<h5>`sidebarClosed`</h5>|Boolean|true|`window.innerWidth < 767`|Specify whether sidebar should be opened or closed on startup. (_Version added: 1.12.0_)|
