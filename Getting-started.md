@@ -85,7 +85,7 @@ npm i hslayers-ng
 ```
 
 Add peer dependencies:
-`npm i bootstrap@^5.0.0 ol@^6.0.0 @angular/cdk@^12 @angular/common@^12 @angular/core@^12 @angular/forms@^12.0.0 @ngx-translate/core@^13 @ngx-translate/http-loader@^6.0.0 deepmerge@^4.0.0 dayjs@^1.0.0 @ng-bootstrap/ng-bootstrap@^12.0.0 ol-popup@^4.0.0 proj4@^2.6.0 share-api-polyfill@^1.0.0 @angular/compiler@^12.0.0 @angular/platform-browser@^12.0.0 @angular/platform-browser-dynamic@^12.0.0 @angular/localize@^12.0.0 rxjs@^6.0.0 zone.js@^0.11.3 xml-js@^1.0.0 ngx-cookie-service@^12.0.0 geostyler-style@^5 geostyler-sld-parser@^3 geostyler-openlayers-parser@^3 geostyler-legend@^2 ngx-color@^7 queue resumablejs d3 geotiff@^1.0.8 jszip@3 polygon-splitter polygon-clipping geostyler-qgis-parser @popperjs/core@^2` 
+`npm i bootstrap@^5.0.0 ol@>=6.14.1 @angular/cdk@^13 @angular/common@^13 @angular/core@^13 @angular/forms@^13 @ngx-translate/core@^14 @ngx-translate/http-loader@^7 deepmerge@^4.0.0 dayjs@^1.0.0 @ng-bootstrap/ng-bootstrap@^12 ol-popup@^4.0.0 proj4@^2.7.0 share-api-polyfill@^1.0.0 @angular/compiler@^13.0.0 @angular/platform-browser@^13.0.0 @angular/platform-browser-dynamic@^13.0.0 @angular/localize@^13.0.0 rxjs@^7.0.0 zone.js@~0.11.4 xml-js@^1.0.0 ngx-cookie-service@^13.0.0 geostyler-style@^5 geostyler-sld-parser@^3 geostyler-openlayers-parser@^3 geostyler-legend ngx-color@^7 queue@^6 resumablejs@^1 d3@^6 geostyler-qgis-parser@^1 jszip@^3 polygon-splitter@^0.0.7 polygon-clipping@^0.15.3 @popperjs/core@^2 ol-ext@^3`
 
 Once installed you need to import our main HslayersModule in your AppModule
 ```
