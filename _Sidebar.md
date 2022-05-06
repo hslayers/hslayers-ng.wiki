@@ -45,6 +45,10 @@
 + [Cesium config parameters](https://github.com/hslayers/hslayers-ng/wiki/Cesium-config-parameters)
 + [Layer config parameters](https://github.com/hslayers/hslayers-ng/wiki/Layer-parameters)
 
+### Layers
+[Interpolated layer](https://github.com/hslayers/hslayers-ng/wiki/Interpolated-layer)
+
+
 ### Other
 [Composition schema](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
 
