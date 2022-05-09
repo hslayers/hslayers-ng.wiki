@@ -2,12 +2,14 @@ The interpolated layer is a combination of [Openlayers](https://openlayers.org/)
 
 [[/img/idw-layer.png|Interpolated layer]]
 
-# InterpolatedSource constructor options
+# InterpolatedSource options
 
 | Property | Type | Manditory | Default Value | Description            | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :------ |
 |<h5>`maxFeaturesInCache`</h5>|number|false|The largest number that can be represented in JavaScript|Maximum number of features to cache|300|
 |<h5>`maxFeaturesInExtent`</h5>|number|false|The largest number that can be represented in JavaScript|Maximum number of features to load per extent change|100|
+|<h5>`features`</h5>|Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Static features||
+|<h5>`weight`</h5>|A string or a callback function returning string value|true|undefined|Feature's property that holds a number value, and will be used to calculate interpolation|'fac2022'|
 
 
 
