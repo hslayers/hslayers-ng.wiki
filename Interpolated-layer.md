@@ -4,7 +4,12 @@ The interpolated layer is a combination of [Openlayers](https://openlayers.org/)
 
 # InterpolatedSource constructor options
 
-maxFeaturesInCache
+| Property | Type | Manditory | Default Value | Description            | Example |
+| :-----   | :-:  | :--------:| :-----------: | :--------------------- | :------ |
+|<h5>`maxFeaturesInCache`</h5>|number|false|The largest number that can be represented in JavaScript|Maximum number of features to cache|300|
+|<h5>`maxFeaturesInExtent`</h5>|number|false|The largest number that can be represented in JavaScript|Maximum number of features to load per extent change|100|
+
+
 
 # How to create an InterpolatedSource
 
