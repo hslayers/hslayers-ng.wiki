@@ -91,6 +91,7 @@ return black;
 ### Static features
 
 ```
+getStaticFeatures(): Feature[] {
 for (let i = 0; i < 100; ++i) {
         const coordinates = [
           2 * e * Math.random() - e,
@@ -103,4 +104,6 @@ for (let i = 0; i < 100; ++i) {
           val: this.getRandomInt(0, 100),
         });
       }
+ return features;
+}
 ```
