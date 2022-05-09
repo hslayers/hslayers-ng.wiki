@@ -58,7 +58,7 @@ const interpolatedSource = new InterpolatedSource({
       });
 ```
 
-Mandatory, otherwise nothing will be loaded with source loader
+Vector layer is mandatory, otherwise nothing will be loaded with source loader
 ```
       const idwVectorLayer = new VectorLayer({
         properties: {
