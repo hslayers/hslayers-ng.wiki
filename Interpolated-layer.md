@@ -12,11 +12,9 @@ The interpolated layer is a combination of [Openlayers](https://openlayers.org/)
 |<h5>`weight`</h5>|A string or a callback function returning string value|true|undefined|Feature's property that holds a number value, and will be used to calculate interpolation|'fac2022'|
 |<h5>`loader`</h5>|A callback function returning Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Function used to load features from external source||
 |<h5>`strategy`</h5>|[LoadingStrategy](https://openlayers.org/en/latest/apidoc/module-ol_loadingstrategy.html)|false|undefined|A function that determines which extents are loaded and which are not||
-|<h5>`colorMap`</h5>|A string or a callback function that takes number as parameter and returns Array&#60;Number;&#62;|false|undefined|A function that takes normalized weight value, creates number array, representing a color, and returns it||
+|<h5>`colorMap`</h5>|A string or a callback function that takes number as parameter and returns Array&#60;Number;&#62;|false|undefined|A function that takes normalized weight value, creates number array, representing a color, and returns it|'jet'|
 
-
-
-# How to create an InterpolatedSource
+### How to create an InterpolatedSource
 
 ```
 const interpolatedSource = new InterpolatedSource({
@@ -48,4 +46,44 @@ const interpolatedSource = new InterpolatedSource({
         },
         colorMap: 'jet',
       });
+```
+
+### How to add Interpolated layer to the map
+
+```
+      const idwLayer = new ImageLayer({
+        properties: {title: 'IDW layer'},
+        source: interpolatedSource as any,
+        opacity: 0.5,
+      });
+```
+
+Mandatory, otherwise nothing will be loaded with source loader
+```
+      const idwVectorLayer = new VectorLayer({
+        properties: {
+          showInLayerManager: false,
+          visible: idwLayer.getVisible(),
+        },
+        style: new Style(),
+        source: interpolatedSource.getSource(),
+      });
+```
+Set vector layer's visibility based on image layer, needed so that the loader is disabled once the image layer is not visible on the map.
+
+```
+      idwLayer.on('change:visible', (e) => {
+        idwVectorLayer.setVisible(e.target.getVisible());
+      });
+```
+Add both layers as HsConfig [default_layers](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters#default_layers).
+
+### Color map function
+
+```
+colorMap: (v: number) => {
+//Make Your logic here and generate color
+const black = [0, 0, 0, 255];
+return black;
+}
 ```
