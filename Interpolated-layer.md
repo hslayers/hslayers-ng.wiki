@@ -8,7 +8,7 @@ The interpolated layer is a combination of [Openlayers](https://openlayers.org/)
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :------ |
 |<h5>`maxFeaturesInCache`</h5>|Number|false|The largest number that can be represented in JavaScript|Maximum number of features to cache|300|
 |<h5>`maxFeaturesInExtent`</h5>|Number|false|The largest number that can be represented in JavaScript|Maximum number of features to load per extent change|100|
-|<h5>`features`</h5>|Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Static features|[Example]()|
+|<h5>`features`</h5>|Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Static features|[Example](https://github.com/hslayers/hslayers-ng/wiki/Interpolated-layer#static-features)|
 |<h5>`weight`</h5>|String|true|undefined|Feature's property that holds a number value, and will be used to calculate interpolation|'myWeight'|
 |<h5>`loader`</h5>|A callback function returning Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Function used to load features from external source|[Example](https://github.com/hslayers/hslayers-ng/wiki/Interpolated-layer#how-to-create-an-interpolatedsource)|
 |<h5>`strategy`</h5>|[LoadingStrategy](https://openlayers.org/en/latest/apidoc/module-ol_loadingstrategy.html)|false|undefined|A function that determines which extents are loaded and which are not|[Example](https://github.com/hslayers/hslayers-ng/blob/develop/projects/hslayers/src/common/layers/hs.source.interpolated.ts#L37)|
