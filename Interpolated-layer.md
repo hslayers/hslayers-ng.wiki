@@ -11,7 +11,7 @@ The interpolated layer is a combination of [Openlayers](https://openlayers.org/)
 |<h5>`features`</h5>|Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Static features||
 |<h5>`weight`</h5>|A string or a callback function returning string value|true|undefined|Feature's property that holds a number value, and will be used to calculate interpolation|'fac2022'|
 |<h5>`loader`</h5>|A callback function returning Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Function used to load features from external source||
-|<h5>`strategy`</h5>|[LoadingStrategy](https://openlayers.org/en/latest/apidoc/module-ol_loadingstrategy.html)|false|undefined|A function that determines which extents are loaded and which are not||
+|<h5>`strategy`</h5>|[LoadingStrategy](https://openlayers.org/en/latest/apidoc/module-ol_loadingstrategy.html)|false|undefined|A function that determines which extents are loaded and which are not|[Example](https://github.com/hslayers/hslayers-ng/blob/develop/projects/hslayers/src/common/layers/hs.source.interpolated.ts#L37)|
 |<h5>`colorMap`</h5>|A string or a callback function that takes number as parameter and returns Array&#60;Number;&#62;|false|undefined|A function that takes normalized weight value, creates number array, representing a color, and returns it|'jet'|
 
 ### How to create an InterpolatedSource
