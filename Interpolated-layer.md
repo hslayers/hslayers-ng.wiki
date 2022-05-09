@@ -83,8 +83,31 @@ Add both layers as HsConfig [default_layers](https://github.com/hslayers/hslayer
 ```
 colorMap: (v: number) => {
 //Make Your logic here and generate color
-const black = [0, 0, 0, 255];
-return black;
+ let color = [0, 0, 0, 255];
+          if (isNaN(v)) {
+            return color;
+          }
+          switch (true) {
+            case v < 20:
+              color = [0, 0, 255, 255];
+              break;
+            case v < 40:
+              color = [0, 125, 125, 255];
+              break;
+            case v < 60:
+              color = [0, 255, 0, 255];
+              break;
+            case v < 80:
+              color = [125, 125, 0, 255];
+              break;
+            case v <= 100:
+            case v > 100:
+              color = [255, 0, 0, 255];
+              break;
+            default:
+              color = [0, 0, 0, 255];
+          }
+          return color;
 }
 ```
 
