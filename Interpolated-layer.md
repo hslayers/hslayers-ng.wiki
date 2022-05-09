@@ -2,4 +2,40 @@ The interpolated layer is a combination of [Openlayers](https://openlayers.org/)
 
 [[/img/idw-layer.png|Interpolated layer]]
 
-#
+# InterpolatedSource constructor options
+
+maxFeaturesInCache
+
+# How to create an InterpolatedSource
+
+```
+const interpolatedSource = new InterpolatedSource({
+        maxFeaturesInCache: 500,
+        maxFeaturesInExtent: 100,
+        features: [],
+        weight: () => {
+          return 'fac2020';
+        },
+        loader: async ({extent, projection}) => {
+          interpolatedSource.cancelUrlRequest.next();
+          const extentIn4326 = transformExtent(extent, projection, 'EPSG:4326');
+          const url = this.hsUtilsService.proxify(
+            interpolatedSource.createIDWSourceUrl(
+              'Place Your feature service URL here',
+              extentIn4326
+            ),
+            app.name
+          );
+          try {
+            const response: any = await lastValueFrom(
+              this.httpClient.get(url).pipe(
+                takeUntil(interpolatedSource.cancelUrlRequest),
+                catchError(async (e) => {})
+              )
+            );
+            return interpolatedSource.parseFeatures(response, projection);
+          } catch (error) {}
+        },
+        colorMap: 'jet',
+      });
+```
