@@ -1,6 +1,6 @@
 # Feature popup
 
-A tooltip-like panel can be added when hovering over or clicking a feature to display its attributes.
+Similar to a tooltip, popup panel by hovering over a feature or clicking on it to display it's attributes.
 
 [[/img/popup.png|Popup component]]
 
