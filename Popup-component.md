@@ -1,6 +1,6 @@
 # Feature popup
 
-Similar to a tooltip, popup panel by hovering over a feature or clicking on it to display it's attributes.
+Similar to a tooltip, pop-up panel pops up by hovering over a feature or clicking on it to display its attributes.
 
 [[/img/popup.png|Popup component]]
 
