@@ -1,4 +1,4 @@
-# In version 2.3.0 and higher
+# In version 9.1.0 and higher
 Creating custom panels in the sidebar is possible in the Angular part of the application.
 Your custom panel's component must implement `HsPanelComponent` like this:
 
