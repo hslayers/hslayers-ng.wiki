@@ -3,13 +3,11 @@ Creating custom panels in the sidebar is possible in the Angular part of the app
 Your custom panel's component must implement `HsPanelComponent` like this:
 
 ```
-export class MyCoolComponent implements HsPanelComponent {
-  data: any;
-  viewRef: ViewRef;
-  constructor(private hsLayoutService: HsLayoutService) { }
-
-  isVisible() {
-    return this.hsLayoutService.panelVisible('cool');
+import {HsPanelBaseComponent} from 'hslayers-ng';
+export class MyCoolComponent extends HsPanelBaseComponent {
+  name = 'cool';
+  constructor(private hsLayoutService: HsLayoutService) { 
+     super(hsLayoutService);
   }
 }
 ```
