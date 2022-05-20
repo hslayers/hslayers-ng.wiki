@@ -6,7 +6,7 @@ Your custom panel's component must implement `HsPanelComponent` like this:
 import {HsPanelBaseComponent} from 'hslayers-ng';
 export class MyCoolComponent extends HsPanelBaseComponent implements OnInit {
   name = 'cool';
-  constructor(private hsLayoutService: HsLayoutService) { 
+  constructor(private hsLayoutService: HsLayoutService, private hsSidebarService: HsSidebarService) { 
      super(hsLayoutService);
   }
 
