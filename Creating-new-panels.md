@@ -13,12 +13,12 @@ export class MyCoolComponent extends HsPanelBaseComponent implements OnInit {
   ngOnInit(): void {
     this.hsSidebarService.addButton(
       {
-        panel: 'legend',
+        panel: 'cool',
         module: 'hs.legend',
         order: 1,
         fits: true,
-        title: 'PANEL_HEADER.LEGEND',
-        description: 'SIDEBAR.descriptions.LEGEND',
+        title: 'PANEL_HEADER.COOL',
+        description: 'SIDEBAR.descriptions.COOL',
         icon: 'icon-dotlist',
       },
       this.data.app
