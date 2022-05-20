@@ -4,11 +4,26 @@ Your custom panel's component must implement `HsPanelComponent` like this:
 
 ```
 import {HsPanelBaseComponent} from 'hslayers-ng';
-export class MyCoolComponent extends HsPanelBaseComponent {
+export class MyCoolComponent extends HsPanelBaseComponent implements OnInit {
   name = 'cool';
   constructor(private hsLayoutService: HsLayoutService) { 
      super(hsLayoutService);
   }
+
+  ngOnInit(): void {
+    this.hsSidebarService.addButton(
+      {
+        panel: 'legend',
+        module: 'hs.legend',
+        order: 1,
+        fits: true,
+        title: 'PANEL_HEADER.LEGEND',
+        description: 'SIDEBAR.descriptions.LEGEND',
+        icon: 'icon-dotlist',
+      },
+      this.data.app
+    );
+   }
 }
 ```
 
@@ -23,19 +38,10 @@ import { MyCoolComponent } from './cool.component';
 @Injectable({providedIn: 'root'})
 export class MainService {
   constructor(
-    private hsSidebarService: HsSidebarService,
     private hsPanelContainerService: HsPanelContainerService
   ) { }
 
-  init(): void {
-    this.hsSidebarService.buttons.push({
-      panel: 'cool',
-      module: '',
-      order: 7,
-      title: 'My Cool Panel',
-      description: 'Open My Cool Panel',
-      icon: 'icon-time'
-    });
+  init(): void {    
     this.hsPanelContainerService.create(MyCoolComponent, {});
   }
 }
