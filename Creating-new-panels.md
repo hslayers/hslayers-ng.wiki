@@ -47,6 +47,19 @@ export class MainService {
 }
 ```
 
+Your new panel's template then can use structure like follows:
+```
+<div [hidden]="(isVisible$ | async) === false" class="card mainpanel">
+  <hs-panel-header name="custom" [title]="'My Cool Panel'">
+  </hs-panel-header>
+  <div class="card-body">
+    Put your panel content here.
+  </div>
+</div>
+```
+
+Just don't forget to `import {HsPanelHelpersModule} from 'hslayers-ng'` and `imports: [HsPanelHelpersModule]` in your app module.
+
 # In older versions
 _NOTE: Older versions of hslayers-ng are not actively maintained!_
 
