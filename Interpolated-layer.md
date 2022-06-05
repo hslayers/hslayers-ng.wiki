@@ -12,7 +12,7 @@ The interpolated layer is a combination of [Openlayers](https://openlayers.org/)
 |<h5>`weight`</h5>|String|true|undefined|Feature's property that holds a number value, and will be used to calculate interpolation|'myWeight'|
 |<h5>`loader`</h5>|A callback function returning Array&#60;Feature&#60;Geometry&#62;&#62;|false|undefined|Function used to load features from external source|see [example](https://github.com/hslayers/hslayers-ng/wiki/Interpolated-layer#how-to-create-an-interpolatedsource) below|
 |<h5>`strategy`</h5>|[LoadingStrategy](https://openlayers.org/en/latest/apidoc/module-ol_loadingstrategy.html)|false|undefined|A function that determines which extents are loaded and which are not|see [example](https://github.com/hslayers/hslayers-ng/blob/develop/projects/hslayers/src/common/layers/hs.source.interpolated.ts#L37) in the code|
-|<h5>`colorMap`</h5>|A string or a callback function that takes number as parameter and returns Array&#60;Number&#62;|false|undefined|A function that takes normalized weight value, creates number array, representing a color, and returns it|'jet'|
+|<h5>`colorMap`</h5>|A string containing one of colormap [names](https://github.com/bpostlethwaite/colormap)or a callback function that takes number as parameter and returns Array&#60;Number&#62;|false|undefined|A function that takes normalized weight value, creates number array, representing a color, and returns it|'jet','jet-reverse'|
 
 ### How to create an InterpolatedSource
 
