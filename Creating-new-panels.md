@@ -60,6 +60,48 @@ Your new panel's template then can use structure like follows:
 
 Just don't forget to `import {HsPanelHelpersModule} from 'hslayers-ng'` and `imports: [HsPanelHelpersModule]` in your app module.
 
+## Icon
+
+For the new panel you will need to have an icon set to be displayed in the sidebar. In the above example 'icon-dotlist' was used which is one of the predefined icons present in whhg.css files which is automatically included with hslayers-ng.
+
+If you would like to have a custom icon such as in this example:
+```
+this.hsSidebarService.addButton(
+      {
+        panel: 'statistics',
+        visible: true,
+        title: 'PANEL_HEADER.STATISTICS',
+        description: 'SIDEBAR.descriptions.STATISTICS',
+        icon: 'statistics-icon-barchartasc',
+      },
+      this.data.app
+    );
+```
+
+ you will need to provide a font and icon definition in a separate [css file](https://github.com/hslayers/hslayers-ng/blob/develop/projects/test-statistics-app/css/whhg-font/css/whhg.css).
+It provides `WebHostingHub-GlyphsStatistics` font not to conflict with `WebHostingHub-Glyphs` which is already included in hslayers-ng. Notice also that icon class is different:  `statistics-icon-barchartasc` instead of `icon-barchartasc`.
+The fonts *.ttf file is encoded into base64 string using [https://www.giftofspeed.com/base64-encoder/](https://www.giftofspeed.com/base64-encoder/). 
+
+Angular.json for the project would have content similar to:
+```
+"styles": [
+              "./node_modules/hslayers-ng/css/hslayers-ng.css",
+              "./projects/example-project/src/styles.scss"
+            ]
+```
+
+And styles.scss needs to include the css file providing custom `WebHostingHub-GlyphsStatistics` font:
+
+```
+@import "../css/whhg-font/css/whhg.css"
+```
+
+### Font subset
+You could include the whole webhosting-hub-glyphs.ttf file, but that would be inefficient. The custom font containing only the needed glyphs can be build from webhostinghub-glyphs.ttf using pyftsubset script (provided by [fonttools](https://github.com/fonttools/fonttools) and [ttf2eot](https://www.npmjs.com/package/ttf2eot) utility. [Here](https://github.com/hslayers/hslayers-ng/blob/develop/projects/test-statistics-app/css/subset-font.sh) is an example script to compile the font.
+
+
+
+ 
 # In older versions
 _NOTE: Older versions of hslayers-ng are not actively maintained!_
 
