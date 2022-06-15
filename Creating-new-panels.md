@@ -99,6 +99,8 @@ And styles.scss needs to include the css file providing custom `WebHostingHub-Gl
 ### Font subset
 You could include the whole webhosting-hub-glyphs.ttf file, but that would be inefficient. The custom font containing only the needed glyphs can be build from webhostinghub-glyphs.ttf using pyftsubset script (provided by [fonttools](https://github.com/fonttools/fonttools) and [ttf2eot](https://www.npmjs.com/package/ttf2eot) utility. [Here](https://github.com/hslayers/hslayers-ng/blob/develop/projects/test-statistics-app/css/subset-font.sh) is an example script to compile the font.
 
+The resulting subset.ttf file can be then uploaded into the aforementioned https://www.giftofspeed.com/base64-encoder/ to convert it to base64 encoded font which can be copied into whhg.css file.
+
 
 
  
