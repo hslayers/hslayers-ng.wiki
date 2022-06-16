@@ -101,7 +101,7 @@ You could include the whole webhosting-hub-glyphs.ttf file, but that would be in
 
 The resulting subset.ttf file can be then uploaded into the aforementioned https://www.giftofspeed.com/base64-encoder/ to convert it to base64 encoded font which can be copied into whhg.css file.
 
-
+See also [How to add new icon from the WHHG font](https://github.com/hslayers/hslayers-ng/wiki/Development-Guidelines#how-to-add-new-icon-from-the-whhg-font) in the Development Guidelines.
 
  
 # In older versions
