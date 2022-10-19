@@ -58,4 +58,6 @@
 
 [Development Guidelines](https://github.com/hslayers/hslayers-ng/wiki/Development-Guidelines)
 
+[Working with WHHG icons](https://github.com/hslayers/hslayers-ng/wiki/Working-with-WHHG-icons)
+
 [Testing](https://github.com/hslayers/hslayers-ng/wiki/Testing)
