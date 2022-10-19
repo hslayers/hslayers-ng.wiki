@@ -1,3 +1,7 @@
+## Recommendations
+* Only add new icon when it is needed in the GUI
+* Do not use the same icon to represent different features
+
 ## How to add new icon from the WHHG font
 1. Find the icon you need at https://www.webhostinghub.com/glyphs/#preview
 2. Inspect the icon to find its code, e.g. `.icon-addcomment::before {content: '\f74a';}`
