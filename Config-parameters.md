@@ -284,6 +284,40 @@ theme: 'dark'
 * 'click' - when user clicks on the feature
 * 'none' - no pop-ups ever.
 
+### Custom popup widget
+```
+HsConfig.update({
+      queryPopupWidgets: ['layer-name', 'wb-feature-info'],
+      customQueryPopupWidgets: [
+        {name: 'wb-feature-info', component: WbFeatureInfoComponent},
+      ]
+..
+})
+
+..
+
+@Component({
+  selector: 'wb-feature-info',
+  templateUrl: './feature-info.component.html',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class WbFeatureInfoComponent
+  extends HsQueryPopupWidgetBaseComponent
+  implements OnInit
+{
+  layerDescriptor: any;
+  attributesForHover: any[] = [];
+  name = 'feature-info';
+  @Input() data: {
+    layerDescriptor: any;
+    attributesForHover: any[];
+    app: string;
+    service: HsQueryPopupServiceModel;
+  };
+..
+}
+```
+
 ## External text feature actions
 
 It is possible to zoom to features, display hover pop-up over them or do custom actions when user hovers, clicks or triggers any other event on external HTML elements such as links in text outside HSLayers-NG. To configure such behaviour set:
