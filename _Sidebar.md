@@ -41,7 +41,7 @@
 + [Measure](https://github.com/hslayers/hslayers-ng/wiki/Measure-toolbar)
 
 ### Configuration
-+ [App config parameters](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters)
++ [App config parameters](https://github.com/hslayers/hslayers-ng/wiki/App-config-parameters)
 + [Cesium config parameters](https://github.com/hslayers/hslayers-ng/wiki/Cesium-config-parameters)
 + [Layer config parameters](https://github.com/hslayers/hslayers-ng/wiki/Layer-parameters)
 
