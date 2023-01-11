@@ -176,11 +176,12 @@ mapSwipeOptions: {
 |<h5>`panelsEnabled`</h5>|Object|true|[Default](#panelsEnabled-default)|Dictionary for overriding panel visibility.|
 |<h5>`pureMap`</h5>|Boolean|true|`false`|<details><summary markdown="span">Hide all GUI elements...</summary> leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.</details>|
 |<h5>`sizeMode`</h5>|String|true|`fullscreen`|Possible values: 'fullscreen', 'container'.|yes|yes|
-|<h5>`sidebarPosition`</h5>|String|false|`right`|One of 'left', 'right' or 'invisible'.|
+|<h5>`sidebarPosition`</h5>|String|false|`right`|One of 'left', 'right' or 'bottom'.|
 |<h5>`sidebarToggleable`</h5>|Boolean|false|`true`|<details><summary markdown="span">Enable sidebar function...</summary> to open/close sidebar (if false sidebar panel cannot be opened/closed through GUI)</details>|
 |<h5>`sidebarClosed`</h5>|Boolean|true|`window.innerWidth < 767`|Specify whether sidebar should be opened or closed on startup. (_Version added: 1.12.0_)|
 |<h5>`useIsolatedBootstrap`</h5>|Boolean|true|`right`|<details><summary markdown="span">Load bootstrap CSS from...</summary> node_modules/bootstrap/dist/css/bootstrap.isolated.css , which can be generated using ```npm explore hslayers-ng -- npm run isolate-bootstrap``` if hslayers-ng is dependency of your app or ```npm run isolate-bootstrap``` if you have cloned hslayers-ng repo directly. See [[Bootstrap isolation]].</details>|yes|yes|
 |<h5>`theme`</h5>|String|true||Set the application style theme. (_Version added: 1.13.0_)|<details><summary markdown="span">yes, replaced by SASS variables...</summary> See [Styles](https://github.com/hslayers/hslayers-ng/wiki/Styles).</details>||[Example](#theme-example)|
+| <h5>`mobileBreakpoint`</h5>| Number | false | 767 | **Pixel** value of CSS breakpoint activating GUI changes for mobile view. Deactivated when 'sidebarPosition' is set to 'bottom'. | | | ``` mobileBreakpoint: 767 ```|
 
 ### _panelsEnabled default:_
 ```
@@ -265,7 +266,6 @@ function ($compile, $scope, element) {
 ```
 theme: 'dark'
 ```
-
 ## Query
 
 | Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
