@@ -21,7 +21,7 @@ function hslayersNgConfig(ol) {
 The following page describes all the configuration options grouped by theme.
 ## Datasources
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`allowAddExternalDatasets`</h5>|Boolean|true|`true`|<details><summary markdown="span">Setting which allows adding of user provided WMS...</summary> vector file or other data to map. It is used to control display of OWS panel in addLayers module. Previously, this used to be set using Core.singleDatasources property which is now deprecated. ( _Version added: 1.14.0_)</details>|yes|yes, since 6.1.0.|
 |<h5>`connectTypes`</h5>|Array&#60;String&#62;|true|<details><summary markdown="span">show</summary>`['wms', 'wmts', 'wfs', 'kml', 'gpx', 'geojson', 'arcgis']`</details>|Array of possible dataset url types in dataset/url panel.|
@@ -65,13 +65,13 @@ The following page describes all the configuration options grouped by theme.
 
 ## Feature table
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`layersInFeatureTable`</h5>|Array&#60;VectorLayer<VectorSource<Geometry&#62;&#62;&#62;|true||<details><summary markdown="span">Layers used in... </summary>the feature table panel (undefined by default).</details>|
 
 ## Map
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`box_layers`</h5>|Array&#60;ol.Group&#62;|true||<details><summary markdown="span">An array of ol.layer.Group objects... </summary> used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.</details>|
 |<h5>`default_view`</h5>|ol.View|true||OpenLayers view which specifies default map center, projection, zoom etc.|||[Example](#default-view-example)|
@@ -129,7 +129,7 @@ baseLayers: {
 
 ## Map Swipe
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`mapSwipeOptions`</h5>|[Options](#Map-swipe-options)|false||Map swipe config object.|||[Example](#Map-swipe-options-example)|
 |<h5>`orientation`</h5>|String|false|`'vertical'`|Initial map swipe slider orientation.|
@@ -150,7 +150,7 @@ mapSwipeOptions: {
 
 ## Layer Manager
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`clusteringDistance`</h5>|Number|true|`40`|Minimum distance in pixels between clusters.|
 |<h5>`layerTooltipDelay`</h5>|Number|true|`0`|Sets a delay for tooltip closing.|
@@ -161,7 +161,7 @@ mapSwipeOptions: {
 
 ## Status Manager and Compositions Catalogue
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`advancedForm`</h5>|Boolean|true|`false`|Specifies if advanced save map form should be created.|
 |<h5>`comp_keywords`</h5>|Boolean|true||Show drop-down for filtering of compositions based on keywords.|yes|yes|
@@ -180,7 +180,7 @@ mapSwipeOptions: {
 
 ## GUI
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`assetsPath`</h5>|String|true||Configures assets location.|||[Example](#assetsPath-example)|
 |<h5>`componentsEnabled`</h5>|Object|true||Allows to display/hide individual GUI components. (_Version added: 1.15.0_)|||[Example](#componentsEnabled-example)|
@@ -285,7 +285,7 @@ theme: 'dark'
 ```
 ## Query
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`customQueryPopupWidgets`</h5>|Array&#60;WidgetItem&#62;|false||Allows the user to add custom widgets to query popup.|
 |<h5>`openQueryPanelOnDrawEnd`</h5>|Boolean|true||Specifies if query panel should be opened when finished drawing.|
@@ -355,7 +355,7 @@ It is possible to zoom to features, display hover pop-up over them or do custom 
 
 ## Search
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`geonamesUser`</h5>|String|true||Geonames API username.|
 |<h5>`searchProvider`</h5>|String &#124; Function &#124; Object|true|`['geonames']`|For adding additional geo-data search providers.|
@@ -364,7 +364,7 @@ It is possible to zoom to features, display hover pop-up over them or do custom 
 
 ## Senslog
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`senslog`</h5>|Object|true||Object containing senslog configuration.|||[Example](#senslog-example)|
 
@@ -381,7 +381,7 @@ It is possible to zoom to features, display hover pop-up over them or do custom 
 
 ## Sharing
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`permalinkLocation`</h5>|Object|true||Specifies parameters for generation of shareable link of the map.|
 |<h5>`permalinkLocation.origin`</h5>|String|true||Domain name of URL where parmalink points to.|
@@ -407,7 +407,7 @@ function(url) {
 
 ## Other
 
-| Property | Type | Manditory | Default Value | Description            | Deprecated | Removed | Example |
+| Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
 |<h5>`crossfilterable_layers`</h5>|Array&#60;Object&#62;|true||<details><summary markdown="span">Layers to be crossfilterable...</summary> Each element is an object which contains layer indexes and feature property to group/count the features.</details>|yes|yes|[Example](#crossfilterable_layers-example)|
 |<h5>`defaultDrawLayerPath`</h5>|String|true|`User generated`|Default layer path (container) for newly added drawing layers. (_Version added: 1.14.0_)|
