@@ -417,7 +417,7 @@ function(url) {
 |<h5>`proxyPrefix`</h5>|String|true|`/cgi-bin/hsproxy.cgi?`|<details><summary markdown="span">Url to use for proxy in which case url=...</summary> parameter is added to the get request. If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/".</details>|
 |<h5>`useProxy`</h5>|Boolean|true|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
 |<h5>`translationOverrides`</h5>|Object|true||(_Version added: 2.5.0_)|||[Example](#translationOverrides-example)|
-
+|<h5>`errorToastDuration`</h5>| Number| false | <h5>`1000`</h5> | Duration of toast error message visibility [ms]| | | |
 ### _translationOverrides example:_
 
 ```
