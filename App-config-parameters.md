@@ -76,6 +76,7 @@ The following page describes all the configuration options grouped by theme.
 |<h5>`box_layers`</h5>|Array&#60;ol.Group&#62;|true||<details><summary markdown="span">An array of ol.layer.Group objects... </summary> used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.</details>|
 |<h5>`default_view`</h5>|ol.View|true||OpenLayers view which specifies default map center, projection, zoom etc.|||[Example](#default-view-example)|
 |<h5>`default_layers`</h5>|Array&#60;Layer&#60;Source&#62;&#62;|true||<details><summary markdown="span">Array of layers which...</summary> are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc.</details>|||[Example](#default-layers-example)|
+| <h5>`base_layers`</h5>| [Base layers](#base-layers-type)| false | | Set composition as a source for baselayers| | | [Example](#base-layers-example) |
 |<h5>`mapInteractionsEnabled`</h5>|Boolean|true|`true`|Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more|
 |<h5>`saveMapStateOnReload`</h5>|Boolean|true|`true`|<details><summary markdown="span">When set to true...</summary>, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload.</details>|
 |<h5>`zoomWithModifierKeyOnly`</h5>|Boolean|false||<details><summary markdown="span">Description...</summary> - true: map will zoom on scroll event only if platform modifier key is also pressed. This key is CTRL on Windows or Linux and META key on macOS, respectively. Useful for page-wide maps incorporated in a singe-page design.<br> - false: default. No additional key is required. Map zooms on sole mouse-scroll event.( _Version added: 1.14.0_)</details>|
@@ -108,6 +109,22 @@ new ol.layer.Tile({
     visible: true,
     opacity: 0.8
 })
+```
+
+### _Base layers type:_
+```
+baseLayers: {
+    url: string; //Composition url
+    default: string; //Layer name of visible basemap
+}
+```
+
+### _Base layers example:_
+```
+baseLayers: {
+    url: 'https://hub.lesprojekt.cz/rest/workspaces/leitnerfilip/maps/corine_layerorder/file', 
+    default: 'CORINE Land Cover 2006', 
+}
 ```
 
 ## Map Swipe
