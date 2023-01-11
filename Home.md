@@ -10,7 +10,7 @@ Check out the examples to get an idea:
 # Wiki pages
 1. [Get started](Getting-started)
 
-2. [Configuration parameters](Config-parameters)
+2. [Configuration parameters](App-config-parameters)
 
 3. [HSLayers NG application initialization](HS-App-initialization)
 
