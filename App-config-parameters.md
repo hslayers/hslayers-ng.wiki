@@ -1,5 +1,7 @@
 To configure hslayers-ng based map project, various configuration options can be used. They have to be specified either in the main application file (usually app.component.ts's constructor) using this.hsConfig.update(...) method.
 
+You can find the TS typings in the [HsConfigObject type](https://github.com/hslayers/hslayers-ng/blob/develop/projects/hslayers/src/config.service.ts).
+
 _Example:_
 ```
 constructor(private hsConfig: HsConfig) {
