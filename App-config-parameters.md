@@ -170,13 +170,16 @@ mapSwipeOptions: {
 |<h5>`hostname.default`</h5>|Object|true||<details><summary markdown="span">Default endpoint of the application...</summary> if multiple endpoints are available (for compositions catalogue, etc.).</details>|
 |<h5>`hostname.default.url`</h5>|String|true||Fully qualified domain name part of the URL used as the remote endpoint.|
 |<h5>`hostname.compositions_catalogue`</h5>|String|true||<details><summary markdown="span">URL of compositions catalogue...</summary> Example: https://atlas.kraj-lbc.cz/php/metadata/csw/index.php.</details>|yes|yes|
-|<h5>`hostname.status_manager`</h5>|Object|true|
-|<h5>`hostname.status_manager.url`</h5>|String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
+|<h5><del>`hostname.status_manager`</del></h5>|Object|true||Replaced by `hostname.shareService`|yes|12.0
+|<h5><del>`hostname.status_manager.url`</del></h5>|String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used. Replaced by `hostname.shareService.url`</details>|yes|12.0
+|<h5>`hostname.shareService`</h5>|Object|true|
+|<h5>`hostname.shareService.url`</h5>|String|true||<details><summary markdown="span">URL or path to share service...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
 |<h5>`hostname.user.url`</h5>|String|true|
 |<h5>`hostname.user.type`</h5>|String|true||<details><summary markdown="span">The type of the hostname...</summary> (denoting for which purposes it should be used) – e.g. compositions_catalogue (for compositions catalogue), status_manager (for status manages), default (fallback for the previous two), user (overriding the defaults).</details>|yes|yes|
 |<h5>`hostname.user.editable`</h5>|Boolean|true||<details><summary markdown="span">Should be able to delete...</summary> or change this hostname object from the list of hostnames.</details>|yes|yes|
 |<h5>`project_name`</h5>|String|true||<details><summary markdown="span">Variable of project name...</summary> which is used as a project GET parameter queries to status manager when loading compositions list and making updates and deletes.</details>|
-|<h5>`status_manager_url`</h5>|String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
+|<h5><del>`status_manager_url`</del></h5>|String|true||<details><summary markdown="span">URL or path of status manager...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used. Replaced by `shareServiceUrl`</details>|yes|12.0
+|<h5>`shareServiceUrl`</h5>|String|true||<details><summary markdown="span">URL or path to share service...</summary> Usually it is on the same server and then '/wwwlibs/statusmanager2/index.php' or similar can be used.</details>|
 
 ## GUI
 
