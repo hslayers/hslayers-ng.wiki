@@ -19,7 +19,7 @@ If you have not already done it before, install [Node](https://nodejs.org/en/) a
 
 ### Installation
 
-Create new directory for your app, eg. 'first-app', navigate to it and run the following in terminal:
+Create new directory for your app, e.g. 'first-app', navigate to it and run the following in terminal:
 
 ```
 npm install hslayers-ng-app
@@ -41,7 +41,7 @@ Include hslayers-ng-app bundle scripts: _(NOTE: the order of loading is mandator
 ```
 ### Configuration
 
-A global hslayersNgConfig function needs to be created. It returns a JSON object which describes the application's looks, behavior and data to display. See [Configuration options](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters) for the list of available config options. HSLayers-ng exposes OpenLayers as global 'ol' variable, which is used in defining layers and configuration.
+A global hslayersNgConfig function needs to be created. It returns a JSON object which describes the application's looks, behaviour and data to display. See [Configuration options](https://github.com/hslayers/hslayers-ng/wiki/Config-parameters) for the list of available config options. HSLayers-NG exposes OpenLayers as global 'ol' variable, which is used in defining layers and configuration.
 
 <a href="https://codepen.io/raitisbe/pen/yLgzmgr"> <img align="right" src="https://raw.githubusercontent.com/wiki/hslayers/hslayers-ng/assets/codepen.svg?raw=true" width="24" height="24"></a>
 ```
@@ -85,7 +85,7 @@ npm i hslayers-ng
 ```
 
 Add peer dependencies:
-`npm i bootstrap@^5.0.0 ol@>=6.14.1 @angular/cdk@^13 @angular/common@^13 @angular/core@^13 @angular/forms@^13 @ngx-translate/core@^14 @ngx-translate/http-loader@^7 deepmerge@^4.0.0 dayjs@^1.0.0 @ng-bootstrap/ng-bootstrap@^12 ol-popup@^4.0.0 proj4@^2.7.0 share-api-polyfill@^1.0.0 @angular/compiler@^13.0.0 @angular/platform-browser@^13.0.0 @angular/platform-browser-dynamic@^13.0.0 @angular/localize@^13.0.0 rxjs@^7.0.0 zone.js@~0.11.4 xml-js@^1.0.0 ngx-cookie-service@^13.0.0 geostyler-style@^5 geostyler-sld-parser@^3 geostyler-openlayers-parser@^3 geostyler-legend ngx-color@^7 queue@^6 resumablejs@^1 d3@^6 geostyler-qgis-parser@^1 jszip@^3 polygon-splitter@^0.0.7 polygon-clipping@^0.15.3 @popperjs/core@^2 ol-ext@^3`
+`npm i bootstrap@^5.3 ol@^8.2 @angular/cdk@^17 @angular/common@^17 @angular/core@^17 @angular/forms@^17 @angular/compiler@^17 @angular/platform-browser@^17 @angular/platform-browser-dynamic@^17 @angular/localize@^17 @ngx-translate/core@^15 @ngx-translate/http-loader@^8 deepmerge@^4.0.0 dayjs@^1.0.0 @ng-bootstrap/ng-bootstrap@^16 ol-popup@^5.0.0 proj4@^2.8.1 share-api-polyfill@^1.0.0 rxjs@^7.0.0 zone.js@~0.14.0 xml-js@^1.6.11 ngx-cookie-service@^17 geostyler-style@^7.2.0 geostyler-sld-parser@^5 geostyler-openlayers-parser@^4 geostyler-legend@4 geostyler-qgis-parser@^2 ngx-color@^9 queue@^7 resumablejs@^1 d3@^7 jszip@^3 polygon-splitter@^0.0.11 polygon-clipping@^0.15.3 @popperjs/core@^2 ol-ext@^4`
 
 Once installed you need to import our main HslayersModule in your AppModule
 ```
@@ -97,7 +97,7 @@ import {HslayersModule} from 'hslayers-ng';
 export class YourAppModule {}
 ```
 
-Add hslayers to your components html (app.component.html) with some optional styling used to position it in the page.
+Add hslayers to your component's html (app.component.html) with some optional styling used to position it in the page.
 ```
 <style>
     hslayers {
@@ -165,4 +165,4 @@ proxyPrefix: '/proxy/'
 
 ## Contact
 
-raitisbe@gmail.com
+h4e@lesprojekt.cz
