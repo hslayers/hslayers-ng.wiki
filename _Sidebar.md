@@ -51,6 +51,7 @@
 
 ### Other
 [Composition schema](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
+[Sample applications](https://github.com/hslayers/hslayers-ng/wiki/Sample-HSLayers%E2%80%90ng-applications)
 
 ## Developer's Guide
 
