@@ -4,8 +4,9 @@ HSLayers-NG is a library which extends OpenLayers 6 functionality by providing a
 
 Check out the examples to get an idea:  
 * http://ng.hslayers.org/examples/
-* http://opentransportnet.eu/create-maps
 * http://sdi4apps.eu/spoi/
+* https://fieldcalc.lesprojekt.cz
+* see more at [[Sample HSLayers‐ng applications]]
 
 # Wiki pages
 1. [Get started](Getting-started)
