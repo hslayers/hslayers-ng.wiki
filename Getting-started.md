@@ -144,7 +144,57 @@ export class AppComponent {
       proxyPrefix: '/proxy/'
   }
 ```
-    
+Initiation of components.
+
+Unlike hslayers-app, hslayers library (since v14) demands its users to manually initiate some of its functionality (panels, overlays) in order to improve final bundle size of container application.
+There are few options of how to handle this task. 
+
+First would be the one used internally in hslayers-app - `createActivePanels` and `createGuiOverlay` methods provided by thier constructorServices.
+This will result in creation of multiple chunks (chunk per component basically) which will be requested by browser only when necessary eg. `hsConfig.panelsEnabled` or `hsConfig.componentsEnabled` value for the respective component is set to `true`. 
+
+```
+/**
+* Dynamic panels
+*/
+import {HsPanelConstructorService} from 'hslayers-ng/shared/panel-constructor';
+/**
+* Dynamic overlays
+*/
+import {HsOverlayConstructorService} from 'hslayers-ng/shared/panel-constructor';
+
+...
+
+
+/**
+* CREATE COMPONENTS BASED ON PANELS ENABLED CONFIG 
+*/
+this.hsPanelConstructorService.createActivePanels();
+
+/**
+ * SAME FOR GUI OVERALAY - based on componentsEnabled
+ *  - toolbars
+ *  - popup
+ *  - mapGallery, geolocation etc.
+ */
+HsOverlayConstructorService.createGuiOverlay();
+```
+Other option is to enable each component individually - omitting services with dynamic imports (constructors)
+so that no lazy chunks are part of the build, only treeshaken parts included in main/vendor bundle
+
+* Create layermanager-gallery map overlay using create method provided by HsOverlayContainerServices
+```
+this.hsOverlayContainerServices.create(HsLayerManagerGalleryComponent, {});
+```
+* Create layermanager component and its sidebar button
+```
+this.HsPanelContainerService.create(HsLayerManagerComponent, {});
+this.hsSidebarService.addButton(
+ this.hsSidebarService.buttonDefinition['layerManager'],
+);
+```
+
+***
+   
 ## Proxy
 For providing proxy functionality (to overcome CORS) you can use hslayers-server application.
 
