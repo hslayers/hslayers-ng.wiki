@@ -10,6 +10,9 @@
 
 ### Panels
 
++ [Creating new panels](https://github.com/hslayers/hslayers-ng/wiki/Creating-new-panels)
++ [Panel header](https://github.com/hslayers/hslayers-ng/wiki/Panel-header)
+##
 + [Add data](https://github.com/hslayers/hslayers-ng/wiki/Add-data-panel)
 + [Compositions](https://github.com/hslayers/hslayers-ng/wiki/Compositions-panel)
 + [Draw](https://github.com/hslayers/hslayers-ng/wiki/Draw-panel)
@@ -27,7 +30,7 @@
 + [Query (feature info)](https://github.com/hslayers/hslayers-ng/wiki/Query-panel)
 + [Save map composition](https://github.com/hslayers/hslayers-ng/wiki/Save-map-panel)
 + [Trip planner](https://github.com/hslayers/hslayers-ng/wiki/Trip-planner-panel)
-+ [Creating new panels](https://github.com/hslayers/hslayers-ng/wiki/Creating-new-panels)
+
 
 ### Map overlay components
 + [Toolbar](https://github.com/hslayers/hslayers-ng/wiki/Toolbar-component)
