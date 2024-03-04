@@ -1,6 +1,6 @@
 # In version 9.1.0 and higher
 Creating custom panels in the sidebar is possible in the Angular part of the application.
-Your custom panel's component must either implement `HsPanelComponent` interface or extend `HsPanelBaseComponent` like this:
+Your custom panel's component must extend `HsPanelBaseComponent` like this:
 
 ```
 import {HsPanelBaseComponent} from 'hslayers-ng';
@@ -20,8 +20,7 @@ export class MyCoolComponent extends HsPanelBaseComponent implements OnInit {
         title: 'PANEL_HEADER.COOL',
         description: 'SIDEBAR.descriptions.COOL',
         icon: 'icon-dotlist',
-      },
-      this.data.app
+      }
     );
    }
 }
@@ -46,11 +45,34 @@ export class MainService {
   }
 }
 ```
+Alternatively, you can initiate your component along with its button from app.component/service using:
+```
+...
+
+this.hsPanelConstructorService.createPanelAndButton(
+  SomeComponent,
+  {
+    panel: 'custom',
+    module: 'some',
+    order: 0,
+    title: 'Custom panel',
+    description: 'Custom panel with some fancy features',
+    icon: 'icon-analytics-piechart',
+  },
+  {},
+);
+
+...
+```
 
 Your new panel's template then can use structure like follows:
 ```
-<div [hidden]="(isVisible$ | async) === false" class="card mainpanel">
-  <hs-panel-header name="custom" [title]="'My Cool Panel'">
+<div *ngIf="isVisible$ | async"  class="card mainpanel" [ngClass]="panelWidthClass">
+  <!-- 
+       Empty string as a translationModule to overwrite default PANEL_HEADER to satisfy traslationOverrides definition
+       Another possibility would be to define panelName using PANEL_HEADER obj in config
+   -->
+  <hs-panel-header name="custom" [panelTabs]="'My Cool Panel'" [translationModule]="''">
   </hs-panel-header>
   <div class="card-body">
     Put your panel content here.
@@ -58,8 +80,11 @@ Your new panel's template then can use structure like follows:
 </div>
 ```
 
-Just don't forget to `import {HsPanelHelpersModule} from 'hslayers-ng'` and `imports: [HsPanelHelpersModule]` in your app module.
+Just don't forget to 
+* add `[ngClass]="panelWidthClass"` which makes sure value set in `HsConfig.panelWidths` is reflected (panelWidths key and name property of your component should match)
+* add `*ngIf="isVisible$ | async"` to make sure your panel visiblity is controlled by value of` HsLayoutService.mainpanel$` subject (controled by sidebar buttons)
 
+To learn more about panel-header component see 'Panel header' page.
 ## Icon
 
 For the new panel you will need to have an icon set to be displayed in the sidebar. In the above example 'icon-dotlist' was used which is one of the predefined icons present in whhg.css files which is automatically included with hslayers-ng.
