@@ -191,7 +191,7 @@ mapSwipeOptions: {
 |<h5><del>`draggable_windows`</del></h5>|Boolean|false||Specify if panels can be dragged out of side-panel.||yes|
 |<h5><del>`importCss`</del></h5>|Boolean|false|`true`|<details><summary markdown="span">Specify if import css files...</summary> (openlayers.css, bootstrap.min.css, icon fonts). Set this to false for webpack usage where css is imported/required specifically outside HSL.</details>|yes|yes|
 |<h5><del>`locationButtonVisible`</del></h5>|Boolean|false||Use `componentsEnabled.geolocationButton` parameter instead.|yes|3.0|
-|<h5>`panelWidths`</h5>|Object|false|[Default](#panelWidths-default)|Dictionary for overriding of side-panel widths for each of the main components.|||[Example](#panelWidths-example)|
+|<h5>`panelWidths`</h5>|Object|false|[Default](#panelWidths-default)|<details><summary markdown="span">Dictionary for overriding of side-panel widths for each of the main components.</summary>See more details about panelWidths of custom panels [here](https://github.com/hslayers/hslayers-ng/wiki/Panel-header)</details>|||[Example](#panelWidths-example)|
 |<h5>`panelsEnabled`</h5>|Object|false|[Default](#panelsEnabled-default)|Dictionary for overriding panel visibility.|
 |<h5>`pureMap`</h5>|Boolean|false|`false`|<details><summary markdown="span">Hide all GUI elements...</summary> leaving only the map itself. This is a shorthand for `componentsEnabled.guiOverlay: false` and `mapInteractionsEnabled: false`.</details>|
 |<h5><del>`sizeMode`</del></h5>|String|false|`fullscreen`|Possible values: 'fullscreen', 'container'.|yes|yes|
