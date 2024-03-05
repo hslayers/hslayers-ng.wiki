@@ -1,6 +1,6 @@
 To configure hslayers-ng based map project, various configuration options can be used. They have to be specified either in the main application file (usually app.component.ts's constructor) using this.hsConfig.update(...) method.
 
-You can find the TS typings in the [HsConfigObject type](https://github.com/hslayers/hslayers-ng/blob/develop/projects/hslayers/src/config.service.ts).
+You can find the TS typings in the [HsConfigObject type](https://github.com/hslayers/hslayers-ng/blob/develop/projects/hslayers/config/config.service.ts#L30).
 
 _Example:_
 ```
@@ -43,24 +43,20 @@ The following page describes all the configuration options grouped by theme.
         liferayProtocol: 'http'
     },
     {
-        title: "Datasets",
-        url: "http://otn-dev.intrasoft-intl.com/otnServices-1.0/platform/ckanservices/datasets",
-        language: 'eng',
-        type: "ckan",
-        download: true,
-        paging: {itemsPerPage: 10}
-    }, {
         title: "Services",
         url: "http://cat.ccss.cz/csw/",
         language: 'eng',
         type: "micka",
-        code_list_url: 'http://www.whatstheplan.eu/php/metadata/util/codelists.php?_dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
-    }, {
+        code_list_url: 'http://www.whatstheplan.eu/php/metadata/util/codelists.php? 
+       _dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
+    },
+    {
         title: "Hub layers",
         url: "http://opentnet.eu/php/metadata/csw/",
         language: 'eng',
         type: "micka",
-        code_list_url: 'http://opentnet.eu/php/metadata/util/codelists.php?_dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
+        code_list_url: 'http://opentnet.eu/php/metadata/util/codelists.php? 
+        _dc=1440156028103&language=eng&page=1&start=0&limit=25&filter=%5B%7B%22property%22%3A%22label%22%7D%5D'
     }
 ]
 ```
@@ -78,6 +74,7 @@ The following page describes all the configuration options grouped by theme.
 |<h5>`box_layers`</h5>|Array&#60;ol.Group&#62;|false||<details><summary markdown="span">An array of ol.layer.Group objects... </summary> used to group layers into topics. Each box layer must contain layers property which is an array of ol.layer.Layer objects similar to default_layers config property. Name of the group is contained in "title" property and path to icon image can be provided in "img" property.</details>|
 |<h5>`default_view`</h5>|ol.View|true||OpenLayers view which specifies default map center, projection, zoom etc.|||[Example](#default-view-example)|
 |<h5>`default_layers`</h5>|Array&#60;Layer&#60;Source&#62;&#62;|true||<details><summary markdown="span">Array of layers which...</summary> are OpenLayers layers and are not part of a layer group or "box" layer. They can contain extra parameters not specified in OL API such as "path", "show_in_manager", "base", "position", etc.</details>|||[Example](#default-layers-example)|
+| <h5>`defaultComposition`</h5>| string | false | | Layers which should be added to the map on init| | | ht<span>tps://compo.url/rest/workspaces/user/maps/map|
 | <h5>`base_layers`</h5>| [Base layers](#base-layers-type)| false | | Set composition as a source for baselayers| | | [Example](#base-layers-example) |
 |<h5>`mapInteractionsEnabled`</h5>|Boolean|false|`true`|Enable map interactions, such as, double click zoom, keyboard zoom, pinch rotate, and more|
 |<h5>`saveMapStateOnReload`</h5>|Boolean|false|`true`|<details><summary markdown="span">When set to true...</summary>, the list of current map layers is saved into the browser's localStorage once the application is closed so they can be restored after the reload.</details>|
@@ -208,24 +205,26 @@ mapSwipeOptions: {
 ### _panelsEnabled default:_
 ```
 {
-    composition_browser: true,
+    compositions: true,
+    query: true
     toolbar: false,
-    mobile_settings: false,
     draw: false,
-    datasource_selector: true,
-    layermanager: true,
+    addData: true,
+    layerManager: true,
     legend: true,
     info: true,
     print: true,
-    routing: false,
     saveMap: true,
     language: true,
-    permalink: true,
+    share: true,
     feature_crossfilter: true,
-    feature_table: true,
-    compositionLoadingProgress: false,
+    featureTable: true,
+    info: false,
     tracking: false,
-    mapSwipe: false,
+    tripPlanner: false,
+    mapSwipe: false, //A component for splitting a map into two parts with a slider, allowing the user to display the contents of different layers in 
+                     //parallel on top of each other.
+    sensors: false,
 }
 ```
 
@@ -251,7 +250,9 @@ In discontinued HSLayers-NG versions 1 and 2 this was set via:
 ```
 {
     guiOverlay: true, //all GUI components at once
-    sidebar: true, //REMOVED in 3.0. REPLACED BY sidebarPosition: 'invisible' //sidebar with UI panels. Visible panels can be set with panelsEnabled object
+    sidebar: true, //REMOVED in 3.0. REPLACED BY sidebarPosition: 'invisible' //sidebar with UI panels. Visible panels can be set with panelsEnabled 
+                   //object,
+    info: true,
     toolbar: true, //all toolbars at once: draw, search and measure
     drawToolbar: true, //toolbar to draw/edit features
     searchToolbar: true, //toolbar with search field
@@ -260,7 +261,8 @@ In discontinued HSLayers-NG versions 1 and 2 this was set via:
     defaultViewButton: true, //button to zoom and pan to an initial extent
     mapControls: true //buttons to zoom in/out and the scale
     basemapGallery: false //Move basemaps list into separate GUI component located in the map
-    mapSwipe: false //A component for splitting a map into two parts with a slider, allowing the user to display the contents of different layers in parallel on top of each other.
+    mapSwipe: false //Enables map-swipe right after app starts
+    queryPopup: true, //Enables queryPopup functionality
 }
 ```
 
@@ -417,7 +419,8 @@ function(url) {
 |<h5><del>`crossfilterable_layers`</del></h5>|Array&#60;Object&#62;|false||<details><summary markdown="span">Layers to be crossfilterable...</summary> Each element is an object which contains layer indexes and feature property to group/count the features.</details>|yes|yes|[Example](#crossfilterable_layers-example)|
 |<h5>`defaultDrawLayerPath`</h5>|String|false|`User generated`|Default layer path (container) for newly added drawing layers. (_Version added: 1.14.0_)|
 |<h5>`enabledLanguages`</h5>|String|false|`cs, lv`|<details><summary markdown="span">Used for setting available languages for the application...</summary>, that can later be switched to inside the "Change language" panel. (_Version added: 3.1.0_)</details>|||[Example](#enabledLanguages-example)|
-|<h5>`language`</h5>|String|false|`en`|Used for setting application language on load. (_Version added: 2.5.0_)|||[Example](#language-example)|
+|<h5>`language`</h5>|String|false|`en`|Used for setting application language on load. (_Version added: 2.5.0_)|||[Example](#_additionalLanguages-example)|
+|<h5>`additionalLanguages`</h5>|[key: string]: string|false||Allows adding natively not supported languages. (_Version added: 2.5.0_)|||[Example](#language-example)|
 |<h5>`preserveLastSketchPoint`</h5>|Boolean|false|`false`|<details><summary markdown="span">Determines whether the last point of drawn (sketch) feature...</summary> should be preserved or not. If yes, minimum of 3 saved vertices are necessary to finish drawing of polygon (2 otherwise). (_Version added: 2.4.0_)</details>|
 |<h5>`proxyPrefix`</h5>|String|false|`/cgi-bin/hsproxy.cgi?`|<details><summary markdown="span">Url to use for proxy in which case url=...</summary> parameter is added to the get request. If other proxy service is used non-encoded url will be added directly to the proxyPrefix specified e.g. "/proxy/https://www.google.com" in case of "/proxy/".</details>|
 |<h5>`useProxy`</h5>|Boolean|false|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
@@ -450,6 +453,15 @@ translationOverrides: {
 
 ```
 enabledLanguages: "lv, cs",
+```
+### _additionalLanguages example:_
+```
+ //Use together with `enabledLanguages` and `translationOverrides`.
+  "language": "esp",
+  "enabledLanguages": "esp,en,lv",
+  "additionalLanguages": {
+   "esp": "Espanol"
+   }
 ```
 
 ### _language example:_
