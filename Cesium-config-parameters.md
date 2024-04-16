@@ -35,7 +35,7 @@ function hslayersCesiumConfig() {
 |<h5>`cesiumBingKey`</h5>|String|true||API key for Bing maps used as Cesium base layer. See: https://www.bingmapsportal.com/.|
 |<h5>`cesiumDebugShowFramesPerSecond`</h5>|Boolean|false|false|Turn on or off FPS counter which is used for performance benchmarking.|
 |<h5>`cesiumFullscreenButton`</h5>|Boolean|false|true|Show full screen button.|
-|<h5>`cesiumGeocoder`</h5>|Boolean or an array of [Geocoder](https://cesium.com/learn/cesiumjs/ref-doc/Geocoder.html)|false|false|Can be used to display Cesium's geocoder widget instead of (or in addition to) hslayers' search toolbar|
+|<h5>`cesiumGeocoder`</h5>|Boolean or an array of [GeocoderService](https://cesium.com/learn/cesiumjs/ref-doc/GeocoderService.html)s|false|false|Can be used to display Cesium's geocoder widget instead of (or in addition to) hslayers' search toolbar|
 |<h5>`cesiumInfoBox`</h5>|Boolean|false|false|Show 'get feature info' results in Cesium interface.|
 |<h5>`cesiumShadows`</h5>|Number|false|0|Show shadows for objects and terrain. Values match the enum https://cesium.com/learn/cesiumjs/ref-doc/global.html?classFilter=shadow#ShadowMode|
 |<h5>`cesiumTime`</h5>|Cesium.JulianDate|false||<details><summary class="span">Cesium.JulianDate class object which specifies default time value...</summary> to set Cesium viewer.clockViewModel.currentTime to. See: https://cesiumjs.org/Cesium/Build/Documentation/JulianDate.html.</details>|
