@@ -37,7 +37,7 @@ List of useful config parameters for the save map panel can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -57,7 +57,7 @@ export class YourAppComponent {
 
 Add HsSaveMapModule import:
 ```
-import {HsSaveMapModule} from 'hslayers-ng';
+import {HsSaveMapModule} from 'hslayers-ng/components/save-map';
 @NgModule({
   imports: [HsSaveMapModule],
 })
@@ -66,7 +66,9 @@ export class YourAppModule {}
 
 Add HsSaveMapComponent component:
 ```
-import {HsLayoutService, HsSaveMapComponent} from 'hslayers-ng';
+import {HsSaveMapModule} from 'hslayers-ng/components/save-map';
+import {HsLayoutService } from 'hslayers-ng/core';
+
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

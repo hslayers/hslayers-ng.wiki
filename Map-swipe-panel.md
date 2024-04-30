@@ -19,7 +19,7 @@ List of useful config parameters for the compositions panel can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -39,7 +39,7 @@ export class YourAppComponent {
 
 Add HsMapSwipeModule import:
 ```
-import {HsMapSwipeModule} from 'hslayers-ng';
+import {HsMapSwipeModule} from 'hslayers-ng/components/map-swipe';
 @NgModule({
   imports: [HsMapSwipeModule],
 })
@@ -48,7 +48,8 @@ export class YourAppModule {}
 
 Add HsMapSwipeComponent component:
 ```
-import {HsLayoutService, HsMapSwipeComponent} from 'hslayers-ng';
+import {HsMapSwipeModule} from 'hslayers-ng/components/map-swipe';
+import {HsLayoutService } from 'hslayers-ng/core';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

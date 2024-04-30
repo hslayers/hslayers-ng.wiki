@@ -27,7 +27,7 @@ List of useful config parameters for the compositions panel can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -47,7 +47,7 @@ export class YourAppComponent {
 
 Add HsCompositionsModule import:
 ```
-import {HsCompositionsModule} from 'hslayers-ng';
+import {HsCompositionsModule} from 'hslayers-ng/components/compositions';
 @NgModule({
   imports: [HsCompositionsModule],
 })
@@ -56,7 +56,8 @@ export class YourAppModule {}
 
 Add HsCompositionsComponent component:
 ```
-import {HsLayoutService, HsCompositionsComponent} from 'hslayers-ng';
+import {HsLayoutService} from 'hslayers-ng/core';
+import {HsCompositionsModule} from 'hslayers-ng/components/compositions';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

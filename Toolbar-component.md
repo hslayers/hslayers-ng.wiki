@@ -11,7 +11,7 @@ List of useful config parameters for the toolbar component can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -35,7 +35,7 @@ export class YourAppComponent {
 
 Add HsToolbarModule import:
 ```
-import {HsToolbarModule} from 'hslayers-ng';
+import {HsToolbarModule} from 'hslayers-ng/components/toolbar';
 @NgModule({
   imports: [HsToolbarModule],
 })
@@ -44,7 +44,8 @@ export class YourAppModule {}
 
 Add HsToolbarComponent component:
 ```
-import {HsLayoutService, HsToolbarComponent} from 'hslayers-ng';
+import {HsToolbarModule} from 'hslayers-ng/components/toolbar';
+import {HsLayoutService } from 'hslayers-ng/core';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

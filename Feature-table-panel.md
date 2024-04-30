@@ -79,7 +79,7 @@ _In this example features are created only for show purposes_!
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -99,7 +99,7 @@ export class YourAppComponent {
 
 Add HsFeatureTableModule import:
 ```
-import {HsFeatureTableModule} from 'hslayers-ng';
+import {HsFeatureTableModule} from 'hslayers-ng/components/feature-table';
 @NgModule({
   imports: [HsFeatureTableModule],
 })
@@ -108,7 +108,8 @@ export class YourAppModule {}
 
 Add HsFeatureTableComponent component:
 ```
-import {HsLayoutService, HsFeatureTableComponent} from 'hslayers-ng';
+import {HsLayoutService } from 'hslayers-ng/core';
+import {HsFeatureTableModule} from 'hslayers-ng/components/feature-table';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

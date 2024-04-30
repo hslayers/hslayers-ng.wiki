@@ -5,7 +5,7 @@
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -30,7 +30,7 @@ export class YourAppComponent {
 
 Add HsMeasureModule import:
 ```
-import {HsMeasureModule} from 'hslayers-ng';
+import {HsMeasureModule} from 'hslayers-ng/components/measure';
 @NgModule({
   imports: [HsMeasureModule],
 })
@@ -39,7 +39,9 @@ export class YourAppModule {}
 
 Add HsMeasureToolbarComponent component:
 ```
-import {HsLayoutService, HsMeasureToolbarComponent} from 'hslayers-ng';
+import {HsMeasureToolbarComponent} from 'hslayers-ng/components/measure';
+import {HsLayoutService } from 'hslayers-ng/core';
+
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

@@ -11,7 +11,7 @@ List of useful config parameters for the trip planner panel can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -31,7 +31,7 @@ export class YourAppComponent {
 
 Add HsTripPlannerModule import:
 ```
-import {HsTripPlannerModule} from 'hslayers-ng';
+import {HsTripPlannerModule} from 'hslayers-ng/components/trip-planner';
 @NgModule({
   imports: [HsTripPlannerModule],
 })
@@ -40,7 +40,8 @@ export class YourAppModule {}
 
 Add HsTripPlannerComponent component:
 ```
-import {HsLayoutService, HsTripPlannerComponent} from 'hslayers-ng';
+import {HsTripPlannerModule} from 'hslayers-ng/components/trip-planner';
+import {HsLayoutService } from 'hslayers-ng/core';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

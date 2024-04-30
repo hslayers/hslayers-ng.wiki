@@ -5,7 +5,7 @@ Legend panel gathers legends from all layers added to map and displays them in a
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -25,7 +25,7 @@ export class YourAppComponent {
 
 Add HsLegendModule import:
 ```
-import {HsLegendModule} from 'hslayers-ng';
+import {HsLegendModule} from 'hslayers-ng/components/legend';
 @NgModule({
   imports: [HsLegendModule],
 })
@@ -34,7 +34,8 @@ export class YourAppModule {}
 
 Add HsLegendPanel component:
 ```
-import {HsLayoutService, HsLegendComponent} from 'hslayers-ng';
+import {HsLayoutService } from 'hslayers-ng/core';
+import {HsLegendModule} from 'hslayers-ng/components/legend';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

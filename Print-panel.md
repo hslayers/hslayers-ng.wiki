@@ -7,7 +7,7 @@ The print panel allows the user to print the rendered map and specify its name i
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -27,7 +27,7 @@ export class YourAppComponent {
 
 Add HsPrintModule import:
 ```
-import {HsPrintModule} from 'hslayers-ng';
+import {HsPrintModule} from 'hslayers-ng/modules/print';
 @NgModule({
   imports: [HsPrintModule],
 })
@@ -36,7 +36,8 @@ export class YourAppModule {}
 
 Add HsPrintComponent component:
 ```
-import {HsLayoutService, HsPrintComponent} from 'hslayers-ng';
+import {HsPrintModule} from 'hslayers-ng/modules/print';
+import {HsLayoutService } from 'hslayers-ng/core';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

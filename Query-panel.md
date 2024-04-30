@@ -7,7 +7,7 @@ The Query info panel is designed to view and edit (if possible) detailed informa
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -27,7 +27,7 @@ export class YourAppComponent {
 
 Add HsQueryModule import:
 ```
-import {HsQueryModule} from 'hslayers-ng';
+import {HsQueryModule} from 'hslayers-ng/components/query';
 @NgModule({
   imports: [HsQueryModule],
 })
@@ -36,7 +36,8 @@ export class YourAppModule {}
 
 Add HsQueryComponent component:
 ```
-import {HsLayoutService, HsQueryComponent} from 'hslayers-ng';
+import {HsQueryModule} from 'hslayers-ng/components/query';
+import {HsLayoutService } from 'hslayers-ng/core';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

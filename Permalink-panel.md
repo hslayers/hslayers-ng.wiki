@@ -23,7 +23,7 @@ List of useful config parameters for the permalink panel can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -43,7 +43,7 @@ export class YourAppComponent {
 
 Add HsShareModule import:
 ```
-import {HsShareModule} from 'hslayers-ng';
+import {HsShareModule} from 'hslayers-ng/components/share';
 @NgModule({
   imports: [HsShareModule],
 })
@@ -52,7 +52,8 @@ export class YourAppModule {}
 
 Add HsShareComponent component:
 ```
-import {HsLayoutService, HsShareComponent} from 'hslayers-ng';
+import {HsShareModule} from 'hslayers-ng/components/share';
+import {HsLayoutService } from 'hslayers-ng/core';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

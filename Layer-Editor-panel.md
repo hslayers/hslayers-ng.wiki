@@ -20,7 +20,7 @@ The widgets provided by hslayers-ng are:
 New widgets can be created by extending `HsLayerEditorWidgetBaseComponent` class or implementing `HsPanelComponent` interface and providing your own html template.
 The widget can be added to the DOM by:
 ```
-import {HsLayerEditorWidgetContainerService} from 'hslayers-ng';
+import {HsLayerEditorWidgetContainerService} from 'hslayers-ng/components/layer-manager';
 ...
 this.hsLayerEditorWidgetContainerService.create(
     HsYourWidgetComponent,

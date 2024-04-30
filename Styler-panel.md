@@ -7,7 +7,7 @@ The Layer styler panel provides the user with a wide range of options for stylin
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -27,7 +27,7 @@ export class YourAppComponent {
 
 Add HsStylerModule import:
 ```
-import {HsStylerModule} from 'hslayers-ng';
+import {HsStylerModule} from 'hslayers-ng/components/styler';
 @NgModule({
   imports: [HsStylerModule],
 })
@@ -36,7 +36,9 @@ export class YourAppModule {}
 
 Add HsStylerComponent component:
 ```
-import {HsLayoutService, HsStylerComponent} from 'hslayers-ng';
+import {HsStylerModule} from 'hslayers-ng/components/styler';
+import {HsLayoutService } from 'hslayers-ng/core';
+
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

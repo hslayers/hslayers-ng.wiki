@@ -11,7 +11,7 @@ List of useful config parameters for the info component can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -31,7 +31,7 @@ export class YourAppComponent {
 
 Add HsInfoModule import:
 ```
-import {HsInfoModule} from 'hslayers-ng';
+import {HsInfoModule} from 'hslayers-ng/components/info';
 @NgModule({
   imports: [HsInfoModule],
 })
@@ -40,7 +40,8 @@ export class YourAppModule {}
 
 Add HsInfoComponent component:
 ```
-import {HsLayoutService, HsInfoComponent} from 'hslayers-ng';
+import {HsLayoutService } from 'hslayers-ng/core';
+import {HsInfoModule} from 'hslayers-ng/components/info';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

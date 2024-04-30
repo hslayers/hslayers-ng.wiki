@@ -15,7 +15,7 @@ List of useful config parameters for the search panel can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -35,7 +35,7 @@ export class YourAppComponent {
 
 Add HsSearchModule import:
 ```
-import {HsSearchModule} from 'hslayers-ng';
+import {HsSearchModule} from 'hslayers-ng/components/search';
 @NgModule({
   imports: [HsSearchModule],
 })
@@ -44,7 +44,9 @@ export class YourAppModule {}
 
 Add HsSearchComponent component:
 ```
-import {HsLayoutService, HsSearchComponent} from 'hslayers-ng';
+import {HsSearchModule} from 'hslayers-ng/components/search';
+import {HsLayoutService } from 'hslayers-ng/core';
+
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

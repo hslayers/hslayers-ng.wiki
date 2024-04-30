@@ -31,7 +31,7 @@ this.HsConfig.update({
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -51,7 +51,7 @@ export class YourAppComponent {
 
 Add HsLanguageModule import:
 ```
-import {HsLanguageModule} from 'hslayers-ng';
+import {HsLanguageModule} from 'hslayers-ng/components/language';
 @NgModule({
   imports: [HsLanguageModule ],
 })
@@ -60,7 +60,8 @@ export class YourAppModule {}
 
 Add HsLanguageComponent component:
 ```
-import {HsLayoutService, HsLanguageComponent} from 'hslayers-ng';
+import {HsLayoutService } from 'hslayers-ng/core';
+import {HsLanguageModule} from 'hslayers-ng/components/language';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',

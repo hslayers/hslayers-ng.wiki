@@ -3,7 +3,7 @@ Creating custom panels in the sidebar is possible in the Angular part of the app
 Your custom panel's component must extend `HsPanelBaseComponent` like this:
 
 ```
-import {HsPanelBaseComponent} from 'hslayers-ng';
+import {HsPanelBaseComponent} from 'hslayers-ng/common/panels';
 export class MyCoolComponent extends HsPanelBaseComponent implements OnInit {
   name = 'cool';
   constructor(private hsLayoutService: HsLayoutService, private hsSidebarService: HsSidebarService) { 
@@ -30,8 +30,8 @@ And then in your `main.service.ts`:
 
 ```
 import { Injectable } from '@angular/core';
-import { HsSidebarService } from 'hslayers-ng/components/sidebar/sidebar.service';
-import { HsPanelContainerService } from 'hslayers-ng/components/layout/panels/panel-container.service';
+import {HsSidebarService} from 'hslayers-ng/services/sidebar';
+import {HsPanelContainerService} from 'hslayers-ng/services/panels';
 import { MyCoolComponent } from './cool.component';
 
 @Injectable({providedIn: 'root'})
