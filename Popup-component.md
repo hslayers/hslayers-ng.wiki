@@ -23,7 +23,7 @@ List of useful config parameters for the feature popup component can be found he
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -40,7 +40,7 @@ export class YourAppComponent {
 ## If not using HslayersModule containing all components 
 Add HsQueryModule import:
 ```
-import {HsQueryModule} from 'hslayers-ng';
+import {HsQueryModule} from 'hslayers-ng/components/query';
 @NgModule({
   imports: [HsQueryModule],
 })
@@ -49,14 +49,16 @@ export class YourAppModule {}
 
 Add HsQueryFeaturePopupComponent component:
 ```
-import {HsLayoutService, HsQueryFeaturePopupComponent} from 'hslayers-ng';
+import {HsLayoutService} from 'hslayers-ng/core';
+import {HsQueryPopupComponent} from 'hslayers-ng/core';
+
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
 })
 export class YourAppComponent {
   constructor(hsLayoutService: HsLayoutService) {
-    hsLayoutService.createOverlay(HsQueryFeaturePopupComponent, {});
+    hsLayoutService.createOverlay(HsQueryPopupComponent, {});
   }
 }
 ```
@@ -100,7 +102,7 @@ popup-widget.html:
 AppComponent:
 
 ```
-import {HsQueryPopupWidgetContainerService} from 'hslayers-ng/src/public-api';
+import {HsQueryPopupWidgetContainerService} from 'hslayers-ng/common/query-popup';
 import {PopupWidgetComponent} from './popup-widget.component';
 ...
 export class AppComponent {
