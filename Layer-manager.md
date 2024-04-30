@@ -20,7 +20,7 @@ List of useful config parameters for the layer manager panel can be found here:
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -39,7 +39,7 @@ export class YourAppComponent {
 ## If not using HslayersModule containing all components 
 Add HsLayerManagerModule import:
 ```
-import {HsLayerManagerModule} from 'hslayers-ng';
+import {HsLayerManagerModule} from 'hslayers-ng/components/layer-manager';
 @NgModule({
   imports: [HsLayerManagerModule],
 })
@@ -48,7 +48,9 @@ export class YourAppModule {}
 
 Add HsLayerManagerComponent:
 ```
-import {HsLayoutService, HsLayerManagerComponent} from 'hslayers-ng';
+import {HsLayoutService} from 'hslayers-ng/core';
+import {HsLayerManagerComponent} from 'hslayers-ng/components/layer-manager';
+
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
