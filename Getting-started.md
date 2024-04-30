@@ -89,7 +89,7 @@ Add peer dependencies:
 
 Once installed you need to import our main HslayersModule in your AppModule
 ```
-import {HslayersModule} from 'hslayers-ng';
+import {HslayersModule} from 'hslayers-ng/core';
 @NgModule({
   imports: [BrowserModule, HslayersModule],
   declarations: [AppComponent],
