@@ -53,7 +53,7 @@ To upload data, select a file from your system or drag and drop files into the d
 # Enable/disable
 
 ```
-import {HsConfig} from 'hslayers-ng';
+import {HsConfig} from 'hslayers-ng/config';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
@@ -73,7 +73,7 @@ export class YourAppComponent {
 
 Add HsAddDataModule import:
 ```
-import {HsAddDataModule} from 'hslayers-ng';
+import {HsAddDataModule} from 'hslayers-ng/components/add-data';
 @NgModule({
   imports: [HsAddDataModule],
 })
@@ -82,7 +82,8 @@ export class YourAppModule {}
 
 Add HsAddDataComponent component:
 ```
-import {HsLayoutService, HsAddDataComponent} from 'hslayers-ng';
+import {HsLayoutService} from 'hslayers-ng/core';
+import {HsAddDataModule} from 'hslayers-ng/components/add-data';
 @Component({
   selector: 'your-app-component',
   templateUrl: 'your-app-component.html',
