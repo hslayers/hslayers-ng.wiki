@@ -297,7 +297,7 @@ theme: 'dark'
 |<h5>`customQueryPopupWidgets`</h5>|Array&#60;WidgetItem&#62;|false||Allows the user to add custom widgets to query popup.|
 |<h5>`openQueryPanelOnDrawEnd`</h5>|Boolean|false||Specifies if query panel should be opened when finished drawing.|
 |<h5>`popUpDisplay`</h5>|'none' , 'click' , 'hover'|false|`none`|When the feature pop-ups should be displayed. (_Version added: 1.23.0_)|||[Example](#popUpDisplay-example)|
-|<h5>`queryPoint`</h5>|String|false||<details><summary markdown="span">How to display point clicked on the map...</summary> Possible values are: 'hidden', 'notWithin'.</details>|
+|<h5>`queryPoint`</h5>| 'notWithin' | 'hidden'|false||<details><summary markdown="span">How to display point clicked on the map...</summary> `'notWithin'` - Hides clicked point feature in case it would overlap with other features `'hidden'` - Hides clicked point feature at all times</details>|
 |<h5>`query`</h5>|Object|false||Object for setting query options.|
 |<h5>`query.multi`</h5>|Boolean|false|`false`|Allow selecting and displaying info about multiple vector layer features.|
 |<h5>`queryPopupWidgets`</h5>|<details><summary markdown="span">Show</summary>Array&#60;QueryPopupWidgetsType&#62; &#124; Array&#60;string&#62;</details>|false|<details><summary markdown="span">Show</summary>`['layer-name', 'feature-info', 'clear-layer']`</details>|<details><summary markdown="span">Configures query popup widgets...</summary>, the order in which they are generated, and visibility.</details>|
