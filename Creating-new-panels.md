@@ -3,7 +3,8 @@ Creating custom panels in the sidebar is possible in the Angular part of the app
 Your custom panel's component must extend `HsPanelBaseComponent` like this:
 
 ```
-import {HsPanelBaseComponent} from 'hslayers-ng/common/panels';
+import { HsPanelBaseComponent } from 'hslayers-ng/common/panels';
+
 export class MyCoolComponent extends HsPanelBaseComponent implements OnInit {
   name = 'cool';
   constructor(private hsLayoutService: HsLayoutService, private hsSidebarService: HsSidebarService) { 
@@ -30,8 +31,8 @@ And then in your `main.service.ts`:
 
 ```
 import { Injectable } from '@angular/core';
-import {HsSidebarService} from 'hslayers-ng/services/sidebar';
-import {HsPanelContainerService} from 'hslayers-ng/services/panels';
+import { HsSidebarService } from 'hslayers-ng/services/sidebar';
+import { HsPanelContainerService } from 'hslayers-ng/services/panels';
 import { MyCoolComponent } from './cool.component';
 
 @Injectable({providedIn: 'root'})
@@ -82,12 +83,13 @@ Your new panel's template then can use structure like follows:
 
 Just don't forget to 
 * add `[ngClass]="panelWidthClass"` which makes sure value set in `HsConfig.panelWidths` is reflected (panelWidths key and name property of your component should match)
-* add `*ngIf="isVisible$ | async"` to make sure your panel visiblity is controlled by value of` HsLayoutService.mainpanel$` subject (controled by sidebar buttons)
+* add `*ngIf="isVisible$ | async"` to make sure your panel visibility is controlled by value of `HsLayoutService.mainpanel$` subject (controlled by sidebar buttons)
 
-To learn more about panel-header component see 'Panel header' page.
+To learn more about panel-header component see [[Panel header]] page.
+
 ## Icon
 
-For the new panel you will need to have an icon set to be displayed in the sidebar. In the above example 'icon-dotlist' was used which is one of the predefined icons present in whhg.css files which is automatically included with hslayers-ng.
+For the new panel you will need to have an icon set to be displayed in the sidebar. In the above example 'icon-dotlist' was used, which is one of the predefined icons present in whhg.css files which is automatically included with hslayers-ng.
 
 If you would like to have a custom icon such as in this example:
 ```
@@ -104,7 +106,7 @@ this.hsSidebarService.addButton(
 ```
 
  you will need to provide a font and icon definition in a separate [css file](https://github.com/hslayers/hslayers-ng/blob/develop/projects/test-statistics-app/css/whhg-font/css/whhg.css).
-It provides `WebHostingHub-GlyphsStatistics` font not to conflict with `WebHostingHub-Glyphs` which is already included in hslayers-ng. Notice also that icon class is different:  `statistics-icon-barchartasc` instead of `icon-barchartasc`.
+It provides `WebHostingHub-GlyphsStatistics` font not to conflict with `WebHostingHub-Glyphs` which is already included in hslayers-ng. Notice also that icon class is different: `statistics-icon-barchartasc` instead of `icon-barchartasc`.
 The fonts *.ttf file is encoded into base64 string using [https://www.giftofspeed.com/base64-encoder/](https://www.giftofspeed.com/base64-encoder/). 
 
 Angular.json for the project would have content similar to:
