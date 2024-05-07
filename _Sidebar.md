@@ -49,8 +49,8 @@
 + [Layer config parameters](https://github.com/hslayers/hslayers-ng/wiki/Layer-parameters)
 
 ### Layers
-[Interpolated layer](https://github.com/hslayers/hslayers-ng/wiki/Interpolated-layer)
-
++ [Interpolated layer](https://github.com/hslayers/hslayers-ng/wiki/Interpolated-layer)
++ [Handling layer additions](https://github.com/hslayers/hslayers-ng/wiki/Handling-layer-additions)
 
 ### Other
 [Composition schema](https://github.com/hslayers/hslayers-ng/wiki/Composition-schema)
