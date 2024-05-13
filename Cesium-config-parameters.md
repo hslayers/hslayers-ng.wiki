@@ -43,7 +43,7 @@ function hslayersCesiumConfig() {
 |<h5>`creditContainer`</h5>|Element &#124; String|false||<details><summary class="span">The DOM element or ID that will contain the CreditDisplay...</summary> If not specified, the credits are added to the bottom of the widget itself.</details>|
 |<h5>`imageryProvider`</h5>|Cesium.ImageryProvider|false||<details><summary class="span">The imagery provider to use instead of default Bing maps.</summary> This value is only valid if Cesium's options.baseLayerPicker is set to false. See: https://cesiumjs.org/Cesium/Build/Documentation/ImageryProvider.html.</details>|
 |<h5>`terrainLayers`</h5>|Array&#60;[Terrain Layer](#Terrain-layer-type)&#62;|false||<details><summary class="span">Terrains between which user will be able to choose in layer manager...</summary> The config object must have structure as in the example at the top of the page. Supported terrain formats are CesiumTerrainProvider ([QunatizedMesh](https://github.com/CesiumGS/quantized-mesh) or [HeightMap](https://github.com/CesiumGS/cesium/wiki/heightmap-1.0)) and ArcGISTiledElevationTerrainProvider (esriImageServiceDataTypeElevation).</details> |
-|<h5>`terrainExaggeration`</h5>|Number|false||<details><summary class="span">A scalar used to exaggerate the terrain...</summary> Default value is 1.0. Note that terrain exaggeration will not modify any other primitive as they are positioned relative to the ellipsoid.</details>|
+|<h5>`verticalExaggeration`</h5>|Number|false||<details><summary class="span">A scalar used to exaggerate the terrain and 3D tiles...</summary> Default value is 1.0. Note that vertical exaggeration will not modify other primitives as they are positioned relative to the ellipsoid.</details>|
 
 ### _Terrain layer type_
 ```{
