@@ -4,6 +4,8 @@ HSLayers-NG should follow the Angular style guide:
 
 https://angular.io/guide/styleguide
 
+Add return types to functions as hslayers-ng is a library ([[see here]](https://www.totaltypescript.com/tips/use-extends-keyword-to-narrow-the-value-of-a-generic)).
+
 ## Git workflow ([detailed explanation](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow))
 * two main branches - _master_ and _develop_ - and _feature_ branches
   * master for stable releases only
