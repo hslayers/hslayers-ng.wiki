@@ -105,4 +105,9 @@ Additionally, we extend OpenLayers' [Feature](https://openlayers.org/en/latest/a
 
 ## Source
 Additionally, we extend OpenLayers' [Source](https://openlayers.org/en/latest/apidoc/module-ol_source_Source-Source.html) with these parametres:
-* `loaded: Boolean`
+* `legendCategories: Array<Object>` - an array, where each item represents one category. Each category must conform to an object of type
+  * `name: String` - a (unique) name of the category
+  * `color: String` - rgb(a) or hex code of the color display (optional)
+  * `path: String` - relative path or URL to the icon image that shall be displayed instead of the color (optional)
+  * `height: number` - a height of the icon image in pixels, defaults to 32 px.
+* ~`loaded: Boolean`~ - removed, use OL events or related HsEventBusService subjects instead
