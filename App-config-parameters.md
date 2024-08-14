@@ -206,20 +206,19 @@ mapSwipeOptions: {
 ```
 {
     compositions: true,
-    query: true
-    toolbar: false,
+    query: true, // info panel showing query layer results
+    info: true, // REMOVED in 14.0, renamed to 'query'
+    toolbar: false, // REMOVED in 14.0, moved to componentsEnabled
     draw: false,
     addData: true,
     layerManager: true,
     legend: true,
-    info: true,
     print: true,
     saveMap: true,
     language: true,
     share: true,
     feature_crossfilter: true,
     featureTable: true,
-    info: false,
     tracking: false,
     tripPlanner: false,
     mapSwipe: false, //A component for splitting a map into two parts with a slider, allowing the user to display the contents of different layers in 
@@ -252,16 +251,16 @@ In discontinued HSLayers-NG versions 1 and 2 this was set via:
     guiOverlay: true, //all GUI components at once
     sidebar: true, //REMOVED in 3.0. REPLACED BY sidebarPosition: 'invisible' //sidebar with UI panels. Visible panels can be set with panelsEnabled 
                    //object,
-    info: true,
+    info: true, //composition status / loading info
     toolbar: true, //all toolbars at once: draw, search and measure
     drawToolbar: true, //toolbar to draw/edit features
     searchToolbar: true, //toolbar with search field
     measureToolbar: true, //toolbar to measure distances/areas
     geolocationButton: true, //button which allows to geolocate the user and optionally follow his/her position
     defaultViewButton: true, //button to zoom and pan to an initial extent
-    mapControls: true //buttons to zoom in/out and the scale
-    basemapGallery: false //Move basemaps list into separate GUI component located in the map
-    mapSwipe: false //Enables map-swipe right after app starts
+    mapControls: true, //buttons to zoom in/out and the scale
+    basemapGallery: false, //Move basemaps list into separate GUI component located in the map
+    mapSwipe: false, //Enables map-swipe right after app starts
     queryPopup: true, //Enables queryPopup functionality
 }
 ```
