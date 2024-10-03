@@ -1,3 +1,6 @@
+* https://publish.lesprojekt.cz/attractiveness-clustering/
+* https://fieldcalc.lesprojekt.cz
+* https://pluschange.plan4all.eu/maps/nbs/
 * http://ng.hslayers.org/examples/produce-3d/
 * http://app.hslayers.org/project-rostenice
 * http://app.hslayers.org/3d-olu
