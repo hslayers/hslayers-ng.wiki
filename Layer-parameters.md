@@ -90,7 +90,15 @@ layer.set('virtualAttributes', {
         })
 ```
 * `workspace: string`: - Currently logged in Layman user workspace
-* `wfsUrl: string`: - External WFS url
+* `wfsAttributes: Array<WfsFeatureAttribute>`: - A list of attributes of related WFS service. Each attribute has form:
+  * `name: string`
+  * `type: string`
+  * `isNumeric: boolean`
+  * `values?: string[] | number[]`
+  * `range?`
+    * `min: number`
+    * `max: number`
+* `wfsUrl: string`: - External WFS URL
 
 ## Feature
 Additionally, we extend OpenLayers' [Feature](https://openlayers.org/en/latest/apidoc/module-ol_Feature-Feature.html) with these parametres:
