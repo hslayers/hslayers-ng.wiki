@@ -1,8 +1,4 @@
-# Loading Translations via APP_INITIALIZER
-
-Using APP_INITIALIZER allows us to perform tasks before the app is fully initialized. In this case, we're using it to load both configuration and translations, ensuring they're available as soon as the app starts.
-
-## Implementation
+### Using APP_INITIALIZER allows us to perform tasks before the app is fully initialized. In this case, we're using it to load both configuration and translations, ensuring they're available as soon as the app starts.
 
 ### 1. Configuration Service
 
