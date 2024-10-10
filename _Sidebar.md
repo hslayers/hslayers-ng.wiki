@@ -4,8 +4,6 @@
 
 [Getting started](https://github.com/hslayers/hslayers-ng/wiki/Getting-started)
 
-[Loading Translations via APP_INITIALIZER](https://github.com/hslayers/hslayers-ng/wiki/HS-App-initialization)
-
 [Building with Angular CLI](https://github.com/hslayers/hslayers-ng/wiki/Building-with-Angular-CLI)
 
 ### Panels
@@ -62,6 +60,8 @@
 [Set up a dev environment](https://github.com/hslayers/hslayers-ng/wiki/Set-up-a-dev-environment)
 
 [Development Guidelines](https://github.com/hslayers/hslayers-ng/wiki/Development-Guidelines)
+
+[Loading Translations via APP_INITIALIZER](https://github.com/hslayers/hslayers-ng/wiki/HS-App-initialization)
 
 [Working with WHHG icons](https://github.com/hslayers/hslayers-ng/wiki/Working-with-WHHG-icons)
 
