@@ -4,7 +4,7 @@
 
 [Getting started](https://github.com/hslayers/hslayers-ng/wiki/Getting-started)
 
-[HS App initialization](https://github.com/hslayers/hslayers-ng/wiki/HS-App-initialization)
+[Loading Translations via APP_INITIALIZER](https://github.com/hslayers/hslayers-ng/wiki/HS-App-initialization)
 
 [Building with Angular CLI](https://github.com/hslayers/hslayers-ng/wiki/Building-with-Angular-CLI)
 
