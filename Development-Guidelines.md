@@ -43,7 +43,7 @@ git merge --ff-only feature_branch
   * or by creating a **pull request** for your branch if you want to have your work approved by others
 
 ***
-## Pre-commit hooks
+## Git hooks
 To prevent an accidental push of [focused tests](https://jasmine.github.io/api/5.4/global.html#fdescribe) within the projects/hslayers/test directory, we have a pre-commit hook.
 To set-up this pre-commit hook you have to:
 
