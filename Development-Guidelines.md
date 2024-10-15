@@ -43,6 +43,26 @@ git merge --ff-only feature_branch
   * or by creating a **pull request** for your branch if you want to have your work approved by others
 
 ***
+## Pre-commit hooks
+To prevent an accidental push of [focused tests](https://jasmine.github.io/api/5.4/global.html#fdescribe) within the projects/hslayers/test directory, we have a pre-commit hook.
+To set-up this pre-commit hook you have to:
+
+1. Locate .git folder. It might be hidden so in vscode it can be 'fixed' by adding this to your settings
+
+```
+"files.exclude": {
+    "**/.git": false
+  },
+  "search.exclude": {
+    "**/.git": true
+  }
+```
+
+1. Copy `.githooks/pre-commit` file into `.git/hooks`
+
+... can be disabled by adding -n or --no-verify to commit command
+
+***
 ## Commit messages
 
 We follow the **[conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)** guidelines.
