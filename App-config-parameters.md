@@ -185,9 +185,9 @@ mapSwipeOptions: {
 | Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed in | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :--------: | :------ |
 |<h5>`assetsPath`</h5>|String|true||Configures assets location.|||[Example](#assetsPath-example)|
-|<h5>`componentsEnabled`</h5>|Object|false||Allows to display/hide individual GUI components. (_Version added: 1.15.0_)|||[Example](#componentsEnabled-example)|
-|<h5><del>`createExtraMenu`</del></h5>|Function|false||Manipulates sidebar items and creates extra menu items by using AngularJS $compile function.||3.0|[Example](#createExtraMenu-example)|
-|<h5><del>`design`</del></h5>|String|false||Set this to 'md' to use Material Design instead of Bootstrap. (Experimental)||3.0|
+|<h5>`componentsEnabled`</h5>|Object|false||Allows to display/hide individual GUI components. Also possible to control order of tools in toolbar. (_Version added: 1.15.0_)|||[Example](#componentsEnabled-example)|
+|<h5><del>`createExtraMenu`</del></h5>|Function|false||Manipulated sidebar items and created extra menu items by using AngularJS $compile function.||3.0||
+|<h5><del>`design`</del></h5>|String|false||Value 'md' used to switch to Material Design instead of Bootstrap.||3.0|
 |<h5><del>`draggable_windows`</del></h5>|Boolean|false||Specify if panels can be dragged out of side-panel.||yes|
 |<h5><del>`importCss`</del></h5>|Boolean|false|`true`|<details><summary markdown="span">Specify if import css files...</summary> (openlayers.css, bootstrap.min.css, icon fonts). Set this to false for webpack usage where css is imported/required specifically outside HSL.</details>|yes|yes|
 |<h5><del>`locationButtonVisible`</del></h5>|Boolean|false||Use `componentsEnabled.geolocationButton` parameter instead.|yes|3.0|
@@ -246,6 +246,9 @@ In discontinued HSLayers-NG versions 1 and 2 this was set via:
 ` window.HSL_PATH + 'assets',`
 
 ### _componentsEnabled example:_
+
+Since version 15.0 you can use `componentsEnabled` to control the order of tools in the toolbar -- it is the same as the order of "xToolbar" keywords (if set to `true`) in the `componentsEnabled` object.
+
 ```
 {
     guiOverlay: true, //all GUI components at once
@@ -265,18 +268,6 @@ In discontinued HSLayers-NG versions 1 and 2 this was set via:
 }
 ```
 
-### _createExtraMenu example:_
-```
-function ($compile, $scope, element) {
-    $scope.uploadClicked = function () {
-        alert("UPLOAD!")
-    }
-    var el = angular.element("<li class=\"sidebar-item\" ng-click=\"uploadClicked()\" ><a href=\"#\"><span class=\"menu-icon glyphicon icon-cloudupload\"></span><span class=\"sidebar-item-title\">Upload</span></a></li>");
-    element.find('ul').append(el);
-    $compile(el)($scope);
-}
-```
-
 ### _panelWidths example:_
 ```
 {
@@ -284,11 +275,6 @@ function ($compile, $scope, element) {
 }
 ```
 
-
-### _theme example:_
-```
-theme: 'dark'
-```
 ## Query
 
 | Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
