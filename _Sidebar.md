@@ -64,6 +64,6 @@
 
 [Loading Translations via APP_INITIALIZER](https://github.com/hslayers/hslayers-ng/wiki/HS-App-initialization)
 
-[Working with WHHG icons](https://github.com/hslayers/hslayers-ng/wiki/Working-with-WHHG-icons)
+[Working with WHHG icons](https://github.com/hslayers/hslayers-ng/wiki/Working-with-icons)
 
 [Testing](https://github.com/hslayers/hslayers-ng/wiki/Testing)
