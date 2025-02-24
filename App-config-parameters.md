@@ -411,6 +411,8 @@ function(url) {
 |<h5>`useProxy`</h5>|Boolean|false|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
 |<h5>`translationOverrides`</h5>|Object|false||(_Version added: 2.5.0_)|||[Example](#translationOverrides-example)|
 |<h5>`errorToastDuration`</h5>| Number| false | <h5>`1000`</h5> | Duration of toast error message visibility [ms]| | | |
+|<h5>`toastAnchor`</h5>| String| false |map |  Controls where toast notifications are anchored to | | | |
+|<h5>`toastPosition`</h5>| String| false | bottom-center |  Controls the position of toast notifications | | | |
 
 ### _translationOverrides example:_
 
