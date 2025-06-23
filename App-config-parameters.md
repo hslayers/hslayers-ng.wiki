@@ -401,6 +401,7 @@ function(url) {
 
 | Property | Type | Mandatory | Default Value | Description            | Deprecated | Removed | Example |
 | :-----   | :-:  | :--------:| :-----------: | :--------------------- | :--------: | :-----: | :------ |
+|<h5>`configValidationRules`</h5>|Array&#60;Object&#62;|false||Custom rules to validate the app config. See also `useDefaultValidationRules`. (_Version added: 16.0.0_)||
 |<h5><del>`crossfilterable_layers`</del></h5>|Array&#60;Object&#62;|false||<details><summary markdown="span">Layers to be crossfilterable...</summary> Each element is an object which contains layer indexes and feature property to group/count the features.</details>|yes|yes|[Example](#crossfilterable_layers-example)|
 |<h5>`defaultDrawLayerPath`</h5>|String|false|`User generated`|Default layer path (container) for newly added drawing layers. (_Version added: 1.14.0_)|
 |<h5>`enabledLanguages`</h5>|String|false|`cs, lv`|<details><summary markdown="span">Used for setting available languages for the application...</summary>, that can later be switched to inside the "Change language" panel. (_Version added: 3.1.0_)</details>|||[Example](#enabledLanguages-example)|
@@ -411,8 +412,21 @@ function(url) {
 |<h5>`useProxy`</h5>|Boolean|false|`true`|Whether to use proxy or not. Might be useful in Cordova apps, where proxying is not needed.|
 |<h5>`translationOverrides`</h5>|Object|false||(_Version added: 2.5.0_)|||[Example](#translationOverrides-example)|
 |<h5>`errorToastDuration`</h5>| Number| false | <h5>`1000`</h5> | Duration of toast error message visibility [ms]| | | |
-|<h5>`toastAnchor`</h5>| String| false |map |  Controls where toast notifications are anchored to | | | |
-|<h5>`toastPosition`</h5>| String| false | bottom-center |  Controls the position of toast notifications | | | |
+|<h5>`toastAnchor`</h5>| String | false |map |  Controls where toast notifications are anchored to | | | |
+|<h5>`toastPosition`</h5>| String | false | bottom-center |  Controls the position of toast notifications | | | |
+|<h5>`useDefaultValidationRules`</h5>| Boolean | false | true | Whether the app shall perform the default validations of app config. See also `configValidationRules`. (_Version added: 16.0.0_) | | | |
+
+### _configValidationRules example:_
+```
+configValidationRules: [
+  {
+    condition(config) {
+      return !config.social_hashtag;
+    },
+    message: 'Social hashtag must be provided!',
+  },
+],
+```
 
 ### _translationOverrides example:_
 
