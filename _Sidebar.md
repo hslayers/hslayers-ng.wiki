@@ -62,7 +62,7 @@
 
 [Development Guidelines](https://github.com/hslayers/hslayers-ng/wiki/Development-Guidelines)
 
-[Loading Translations via APP_INITIALIZER](https://github.com/hslayers/hslayers-ng/wiki/HS-App-initialization)
+[Loading Translations via APP_INITIALIZER](https://github.com/hslayers/hslayers-ng/wiki/Loading-Translations-via-APP_INITIALIZER)
 
 [Working with icons](https://github.com/hslayers/hslayers-ng/wiki/Working-with-icons)
 
