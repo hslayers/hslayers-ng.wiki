@@ -17,15 +17,15 @@ HSLayers-NG exposes some aspects of its state in the URL parametres. These param
 |-
 | hs-puremap || When set to `true`, the application will load in a minimalistic form without any panels or toolbars
 |-
-| hs-view
+| hs-view ||
 |-
-| hs-permalink
+| hs-permalink ||
 |-
 | hs-composition || Link to a map composition file. The map composition will be parsed and opened after the startup.
 |-
-| hs-search
+| hs-search ||
 |-
-| hs-layer-selected
+| hs-layer-selected ||
 |-
 | hs-wms-to-connect || Link to a WMS service, from which a layer can be loaded during startup and added to map and LayerManager
 |-
@@ -39,15 +39,15 @@ HSLayers-NG exposes some aspects of its state in the URL parametres. These param
 |-
 | hs-arcgis-to-connect || Link to a ArcGIS Rest service, from which a layer can be loaded during startup and added to map and LayerManager
 |-
-| hs-wms-layers
+| hs-wms-layers ||
 |-
-| hs-wfs-layers
+| hs-wfs-layers ||
 |-
-| hs-wmts-layers
+| hs-wmts-layers ||
 |-
-| hs-kml-layers
+| hs-kml-layers ||
 |-
-| hs-geojson-layers
+| hs-geojson-layers ||
 |-
-| hs-arcgis-layers
+| hs-arcgis-layers ||
 |}
