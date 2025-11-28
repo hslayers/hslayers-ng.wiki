@@ -46,6 +46,7 @@
 + [Cesium config parameters](https://github.com/hslayers/hslayers-ng/wiki/Cesium-config-parameters)
 + [Layer config parameters](https://github.com/hslayers/hslayers-ng/wiki/Layer-parameters)
 + [SCSS variables](https://github.com/hslayers/hslayers-ng/wiki/SCSS-variables)
++ [URL parameters](https://github.com/hslayers/hslayers-ng/wiki/URL-parametres)
 
 ### Layers
 + [Interpolated layer](https://github.com/hslayers/hslayers-ng/wiki/Interpolated-layer)
