@@ -7,9 +7,14 @@ Check out the examples to get an idea:
 * [[Sample HSLayers‐ng applications]]
 
 # Most Important Features
-| Map   | Layer Manager and Legend | OGC Web Services |
-| -------- | ------- | ------- |
-| The map functionality is provided by OpenLayers and/or Cesium and extended by some controls like search bar, GPS and compass tracking etc. It supports multi-touch gestures. | Layer manager is used for listing all the map layers, displaying or hiding them and setting the transparency. The user can view layers metadata and attribution by clicking on it. | This is used for GetCapabilities requests to different map servers and parsing the response. It can then be used for automatic or user initiated generation of map layers only by knowing the URL to the specific OGC standardised map service. |
+## Map
+The map functionality is provided by OpenLayers and/or Cesium and extended by some controls like search bar, GPS and compass tracking etc. It supports multi-touch gestures.
+
+## Layer Manager and Legend
+Layer manager is used for listing all the map layers, displaying or hiding them and setting the transparency. The user can view layers metadata and attribution by clicking on it.
+
+## OGC Web Services
+This is used for GetCapabilities requests to different map servers and parsing the response. It can then be used for automatic or user initiated generation of map layers only by knowing the URL to the specific OGC standardised map service.
 
 # Wiki Pages
 1. [Get started](Getting-started)
