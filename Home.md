@@ -1,4 +1,5 @@
 # HSLayers-NG mapping library
+![HSLayers-NG logo](https://github.com/hslayers/hslayers-ng/blob/develop/projects/hslayers/assets/img/hslayers-ng-logo.png)
 
 HSLayers-NG is a library which extends OpenLayers functionality by providing a foundation to build map GUI and extra components such as layer manager, permalink generating, styling of vector features, including OpenGIS® Web Map Service Interface Standard (WMS) layers to the map in an user friendly way etc.  
 
